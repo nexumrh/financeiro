@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0A1733">
 <title>NexumCell</title>
+<script>
+
+/* fase 8: ícones no lugar dos emojis (traço, mesma cor do texto) */
+function ic8(n,c){ var P=ic8.P||(ic8.P={"voltar": "<path d=\"M19 20 9 12l10-8z\"/><path d=\"M5 19V5\"/>", "avancar": "<path d=\"m5 4 10 8-10 8z\"/><path d=\"M19 5v14\"/>", "pausar": "<path d=\"M8 5v14M16 5v14\"/>", "tocar": "<path d=\"M7 4v16l13-8z\"/>", "ok": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 12 3 3 5-6\"/>", "erro": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m15 9-6 6M9 9l6 6\"/>", "alerta": "<path d=\"M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z\"/><path d=\"M12 9v4M12 17h.01\"/>", "vazio": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"3\"/>", "ponto": "<circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>", "medalha": "<circle cx=\"12\" cy=\"15\" r=\"6\"/><path d=\"M8.2 10.4 5 3h4l3 6 3-6h4l-3.2 7.4\"/>", "camera": "<path d=\"M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/>", "celular": "<rect x=\"7\" y=\"2\" width=\"10\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/>", "dinheiro": "<rect x=\"2\" y=\"6\" width=\"20\" height=\"12\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/><path d=\"M6 12h.01M18 12h.01\"/>", "dica": "<path d=\"M9 18h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z\"/>", "megafone": "<path d=\"M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1z\"/><path d=\"M16 9a4 4 0 0 1 0 6\"/>", "mapa": "<path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/>", "som": "<path d=\"M11 5 6 9H3v6h3l5 4z\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13\"/>", "mudo": "<path d=\"M11 5 6 9H3v6h3l5 4z\"/><path d=\"m22 9-6 6M16 9l6 6\"/>", "olho": "<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "robo": "<rect x=\"4\" y=\"8\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M12 4v4M9 13h.01M15 13h.01M9 17h6\"/>", "trofeu": "<path d=\"M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z\"/><path d=\"M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3\"/>", "escudo": "<path d=\"M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6z\"/>", "fone": "<path d=\"M4 14v-2a8 8 0 0 1 16 0v2\"/><rect x=\"3\" y=\"14\" width=\"4\" height=\"6\" rx=\"1.5\"/><rect x=\"17\" y=\"14\" width=\"4\" height=\"6\" rx=\"1.5\"/>", "sinal": "<path d=\"M4 20v-3M9 20v-7M14 20V9M19 20V4\"/>", "estrela": "<path d=\"m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z\"/>", "alvo": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/>", "mundo": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>", "cartao": "<rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M2 10h20M6 15h4\"/>", "editar": "<path d=\"M4 20h4L19 9l-4-4L4 16z\"/><path d=\"m13.5 6.5 4 4\"/>", "chat": "<path d=\"M4 5h16v11H9l-5 4z\"/>", "grafico": "<path d=\"M4 20V10M10 20V4M16 20v-7M2 20h20\"/>", "cadeado": "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>", "recibo": "<path d=\"M6 3h12v18l-3-2-3 2-3-2-3 2z\"/><path d=\"M9 8h6M9 12h6\"/>", "documento": "<path d=\"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z\"/><path d=\"M14 3v6h6\"/>", "acordo": "<path d=\"m11 17 2 2a1.4 1.4 0 0 0 2-2\"/><path d=\"m14 14 2.5 2.5a1.4 1.4 0 0 0 2-2L15 11l-3 1-3-3 4-4 7 7\"/><path d=\"M3 9l5-5 4 4\"/><path d=\"m7 13 4 4\"/>", "casa": "<path d=\"M3 11 12 4l9 7\"/><path d=\"M5 10v10h14V10\"/>", "email": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m3 7 9 6 9-6\"/>", "relogio": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>", "video": "<rect x=\"3\" y=\"6\" width=\"13\" height=\"12\" rx=\"2\"/><path d=\"m16 10 5-3v10l-5-3z\"/>", "raio": "<path d=\"M13 2 4 14h7l-1 8 9-12h-7z\"/>", "lua": "<path d=\"M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z\"/>", "baixar": "<path d=\"M12 4v11M7 10l5 5 5-5M5 20h14\"/>", "clipe": "<path d=\"m21 11-8.5 8.5a5 5 0 0 1-7-7L14 4a3.3 3.3 0 0 1 4.7 4.7L10.2 17a1.7 1.7 0 0 1-2.4-2.4L15.5 7\"/>", "bloqueio": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M5.6 5.6l12.8 12.8\"/>", "apagar": "<path d=\"M21 5H9l-6 7 6 7h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1z\"/><path d=\"m16 9-5 6M11 9l5 6\"/>", "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v6M12 7.5h.01\"/>", "ferramenta": "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.8-.7-.7-2.8z\"/>"});
+  var p=String(n).split(' '), k=p.shift(), cl=p.join(' ');
+  return '<span class="ic8'+(cl?' '+cl:'')+(c?' '+c:'')+'" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(P[k]||P.ponto)+'</svg></span>'; }
+</script>
 <script src="nexumcell-config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -446,6 +453,7 @@ details summary{cursor:pointer}
 .sf-box h3 svg{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:2}
 .sf-fotos{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}.sf-fotos figure{margin:0;width:170px}.sf-fotos img{width:170px;height:200px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}.sf-fotos figcaption{font-size:12px;color:var(--mut);margin-top:4px}
 .lv-lista{max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.ic8{display:inline-flex;width:1.1em;height:1.1em;vertical-align:-.18em;margin-right:.3em;flex:none}.ic8 svg{width:100%;height:100%}.ic8.ok{color:#15803D}.ic8.erro,.ic8.bad{color:#B91C1C}.ic8.alerta{color:#B45309}.ic8.ouro{color:#B8901A}.ic8.prata{color:#7C8796}.ic8.bronze{color:#A0612B}.ic8.vazio{color:#9AA3B2}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="data:image/png;base64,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"><link rel="icon" href="favicon.ico" sizes="any"><link rel="apple-touch-icon" href="icon-192.png">
 </head>
@@ -1101,7 +1109,7 @@ async function atualizarSino(forcar){
   const ant=S._notif, l=await notificacoes(); S._notif=l;
   const tot=l.reduce((s,x)=>s+(x.sempre?1:x.q),0), b=$('#sinoN'); if(b){ b.hidden=!tot; b.textContent=tot>99?'99+':tot; }
   if(ant){ const q=(a,k)=>a.find(x=>x.k===k)?.q||0;
-    if(q(l,'aprovada')>q(ant,'aprovada')) avisarSistema('Crédito aprovado ✅','Uma proposta sua foi aprovada. Escolha o aparelho e gere o contrato.');
+    if(q(l,'aprovada')>q(ant,'aprovada')) avisarSistema('Crédito aprovado','Uma proposta sua foi aprovada. Escolha o aparelho e gere o contrato.');
     if(q(l,'reprovada')>q(ant,'reprovada')) avisarSistema('Crédito reprovado','Uma proposta sua foi reprovada. Veja o motivo em Vendas.');
     if(q(l,'recibo')>q(ant,'recibo')) avisarSistema('Comissão paga','O gerente registrou sua comissão. Assine o recibo no portal.'); }
   if($('#sinoP')&&!$('#sinoP').hidden) desenharSino();
@@ -1109,7 +1117,7 @@ async function atualizarSino(forcar){
 }
 function desenharSino(){ const l=S._notif||[];
   $('#sinoP').innerHTML=`<div style="padding:14px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center"><b>Notificações</b><button class="btn link sm" data-act="sinoAtualizar">Atualizar</button></div>
-    ${l.map(x=>`<button data-act="sinoIr" data-tab="${x.tab}" style="display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:12px 16px;border:0;border-bottom:1px solid var(--line);background:#fff;cursor:pointer;font:inherit;color:inherit"><span style="min-width:30px;height:30px;border-radius:50%;background:var(--pri-s,#E8F0FF);color:var(--pri,#1A5CFF);font-weight:700;display:grid;place-items:center">${x.q}</span><span><b style="display:block">${esc(x.t)}</b><span class="small muted">${esc(x.d)}</span></span></button>`).join('')||'<div style="padding:26px 16px;text-align:center;color:#6B7389">Tudo em dia. Nada esperando por você. 🎉</div>'}`; }
+    ${l.map(x=>`<button data-act="sinoIr" data-tab="${x.tab}" style="display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:12px 16px;border:0;border-bottom:1px solid var(--line);background:#fff;cursor:pointer;font:inherit;color:inherit"><span style="min-width:30px;height:30px;border-radius:50%;background:var(--pri-s,#E8F0FF);color:var(--pri,#1A5CFF);font-weight:700;display:grid;place-items:center">${x.q}</span><span><b style="display:block">${esc(x.t)}</b><span class="small muted">${esc(x.d)}</span></span></button>`).join('')||'<div style="padding:26px 16px;text-align:center;color:#6B7389">Tudo em dia. Nada esperando por você.</div>'}`; }
 document.addEventListener('click',e=>{ const p=$('#sinoP'); if(p&&!p.hidden&&!e.target.closest('#sinoP')&&!e.target.closest('#sino')) p.hidden=true; });
 /* Avisos do sistema neste aparelho (portal aberto em segundo plano ou instalado como app) */
 function avisarSistema(titulo,corpo){
@@ -1207,8 +1215,8 @@ PAGES.painel = async () => {
     <div class="kpi ${venceHoje?'':''}"><small>Vencem hoje</small><b>${venceHoje}</b><span>${brl(venceHojeV)}</span></div>
     <div class="kpi ${travados?'alert':''}"><small>Travados agora</small><b>${travados}</b></div>
   </div>
-  ${sumidos?`<div class="aviso-alerta" style="background:#FEF2F2;border:1px solid #FCA5A5;color:#7F1D1D;border-radius:10px;padding:10px 14px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:10px"><span>⚠ <b>${sumidos} aparelho(s) sumido(s)</b> — sem dar sinal há mais de ${maxOff} dias. Pode ser tentativa de burlar a trava.</span><button class="btn sm red" data-act="semSinal">Ver quais</button></div>`:''}
-  ${quietos?`<div class="aviso-alerta" style="background:#FFFBEB;border:1px solid #FCD34D;color:#92400E;border-radius:10px;padding:10px 14px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:10px"><span>👁 <b>${quietos} aparelho(s) ficando offline</b> — pararam de sincronizar há mais de ${Math.floor(maxOff/3)} dias, mas ainda não bloquearam. Fique de olho: pode ser alguém isolando o aparelho da internet.</span><button class="btn sm" data-act="go" data-tab="aparelhos">Ver aparelhos</button></div>`:''}
+  ${sumidos?`<div class="aviso-alerta" style="background:#FEF2F2;border:1px solid #FCA5A5;color:#7F1D1D;border-radius:10px;padding:10px 14px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:10px"><span>${ic8('alerta')}<b>${sumidos} aparelho(s) sumido(s)</b> — sem dar sinal há mais de ${maxOff} dias. Pode ser tentativa de burlar a trava.</span><button class="btn sm red" data-act="semSinal">Ver quais</button></div>`:''}
+  ${quietos?`<div class="aviso-alerta" style="background:#FFFBEB;border:1px solid #FCD34D;color:#92400E;border-radius:10px;padding:10px 14px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:10px"><span>${ic8('olho')}<b>${quietos} aparelho(s) ficando offline</b> — pararam de sincronizar há mais de ${Math.floor(maxOff/3)} dias, mas ainda não bloquearam. Fique de olho: pode ser alguém isolando o aparelho da internet.</span><button class="btn sm" data-act="go" data-tab="aparelhos">Ver aparelhos</button></div>`:''}
   <h2 class="mt" style="margin-bottom:8px">No mês</h2>
   <div class="grid g4">
     <div class="kpi"><small>Vendas no mês</small><b>${doMes.length}</b><span>${brl(doMes.reduce((s,v)=>s+v.valor,0))} em aparelhos</span></div>
@@ -1226,7 +1234,7 @@ PAGES.painel = async () => {
       ${rankLoja.map(([k,o],i)=>`<tr><td><b>${i+1}º</b></td><td>${esc(lojaNome(k))}</td><td class="right">${o.vendas}</td><td class="right">${brl(o.receb)}</td><td class="right">${brl(o.atraso)}</td><td class="right">${o.inad.toFixed(0)}%</td><td class="right">${badge(String(o.nota),o.nota>=80?'green':o.nota>=60?'amber':'red')}</td></tr>`).join('')||'<tr><td colspan="4" class="empty">Sem dados</td></tr>'}
     </table></div></div>
     <div class="card"><h2>Ranking dos vendedores no mês</h2><div class="tablewrap"><table><tr><th>#</th><th>Vendedor</th><th class="right">Vendas</th><th class="right">Valor</th></tr>
-      ${Object.entries(porVend).sort((a,b)=>b[1].v-a[1].v).map(([k,o],i)=>`<tr><td>${['🥇','🥈','🥉'][i]||(i+1)+'º'}</td><td>${esc(k)}</td><td class="right">${o.q}</td><td class="right">${brl(o.v)}</td></tr>`).join('')||'<tr><td colspan="4" class="empty">Nenhuma venda assinada neste mês</td></tr>'}
+      ${Object.entries(porVend).sort((a,b)=>b[1].v-a[1].v).map(([k,o],i)=>`<tr><td>${[ic8('medalha ouro'),ic8('medalha prata'),ic8('medalha bronze')][i]||(i+1)+'º'}</td><td>${esc(k)}</td><td class="right">${o.q}</td><td class="right">${brl(o.v)}</td></tr>`).join('')||'<tr><td colspan="4" class="empty">Nenhuma venda assinada neste mês</td></tr>'}
     </table></div></div>
   </div>`;
 };
@@ -1459,7 +1467,7 @@ async function docOk(){
   if(vs.length){ toast(`Este CPF já tem uma proposta em andamento (nº ${vs[0].numero}).`,'err'); return; }
   const ln=await naListaNegra(d.cpf,[]);
   if(ln.length){ await log('Tentativa de venda para cliente da lista negra',d.cpf,`${d.nome} · ${ln.map(x=>x.motivo).join(', ')}`); bloqueadoLN(); return; }
-  try{ const pre=(await DB.get('clientes',d.cpf))?.preAprovado; if(pre&&pre.ate>=hoje()&&pre.valor>0){ w.preAprovado=pre; toast(`🎉 Cliente PRÉ-APROVADO até ${brl(pre.valor)} (bom pagador). A análise sai mais rápida.`,'ok'); } }catch(e){}
+  try{ const pre=(await DB.get('clientes',d.cpf))?.preAprovado; if(pre&&pre.ate>=hoje()&&pre.valor>0){ w.preAprovado=pre; toast(`Cliente PRÉ-APROVADO até ${brl(pre.valor)} (bom pagador). A análise sai mais rápida.`,'ok'); } }catch(e){}
   irPasso(2);
 }
 
@@ -1468,6 +1476,15 @@ let camStream=null;
 function pararCamera(){ if(camStream){ camStream.getTracks().forEach(t=>t.stop()); camStream=null; } }
 async function passoBio(){
   const w=S.w;
+  if(!w.consentBio){ pararCamera(); $('#wz').innerHTML=`<div class="card"><h2><span class="step">2</span>Biometria facial</h2>
+    <p class="muted" style="margin-top:-6px">Antes da selfie, leia para o cliente:</p>
+    <div class="msg"><b>Uso da biometria facial (LGPD)</b><br><span class="small">A foto do rosto serve só para confirmar que o cliente é o dono do documento e evitar fraude. Ela é comparada com a foto do documento e com outros cadastros (para impedir o uso de outro CPF) por um serviço de inteligência artificial, e fica guardada com segurança junto do contrato. Depois que o contrato terminar, o cliente pode pedir a exclusão.</span></div>
+    <label class="check mt"><input type="checkbox" id="bioOk"> O cliente leu (ou ouviu) e autorizou o uso da biometria facial</label>
+    <div class="row mt" style="justify-content:space-between"><button class="btn" data-act="irPasso" data-n="1">Voltar</button>
+      <button class="btn gold lg" id="bioOkBt" disabled>Continuar para a selfie</button></div></div>`;
+    $('#bioOk').onchange=e=>{ $('#bioOkBt').disabled=!e.target.checked; };
+    $('#bioOkBt').onclick=()=>{ w.consentBio={em:Date.now(),por:S.me?.nome||''}; passoBio(); };
+    return; }
   $('#wz').innerHTML=`<div class="card"><h2><span class="step">2</span>Biometria facial</h2>
     <p class="muted" style="margin-top:-6px">Peça ao cliente para tirar óculos e boné e ficar num lugar iluminado. Ao tocar em Capturar, siga as instruções na tela: <b>olhar para a câmera, virar o rosto e sorrir</b> (prova de vida — impede o uso de foto).</p>
     <div class="bio">
@@ -1477,7 +1494,7 @@ async function passoBio(){
         <div class="row mt">
           ${w.selfie?`<button class="btn" data-act="bioRefazer">Tirar de novo</button>`:`<button class="btn gold lg" data-act="bioCapturar">${svg('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>')}Capturar</button>
           <label class="btn" id="bioAlt" hidden>Abrir câmera<input type="file" accept="image/*" capture="user" data-selfie hidden></label>
-          <button class="btn" data-act="bioCelular">📱 Fazer pelo celular (QR Code)</button>`}
+          <button class="btn" data-act="bioCelular">Fazer pelo celular (QR Code)</button>`}
         </div>
         <p class="foto-erro" id="bioErro"></p>
         <div id="bioQr"></div>
@@ -1629,7 +1646,7 @@ async function enviarAnalise(btn){
     await DB.batch([
       {c:'clientes',id:d.cpf,data:{...cli,atualizadoEm:agora}},
       {c:'vendas',id,data:venda},
-      {c:'docs',id,data:{vendaId:id,cpf:d.cpf,docTipo:w.docTipo,docDigital:!!w.digital,frente:w.fotos.frente.ver,verso:w.fotos.verso?.ver||'',selfie:w.selfie,comprRenda:w.compr?.renda?.foto||'',comprEndereco:w.compr?.endereco?.foto||'',criadoEm:agora,vendedorUid:S.me.uid}}]);
+      {c:'docs',id,data:{vendaId:id,cpf:d.cpf,docTipo:w.docTipo,docDigital:!!w.digital,frente:w.fotos.frente.ver,verso:w.fotos.verso?.ver||'',selfie:w.selfie,consentimentoBiometria:w.consentBio||null,comprRenda:w.compr?.renda?.foto||'',comprEndereco:w.compr?.endereco?.foto||'',criadoEm:agora,vendedorUid:S.me.uid}}]);
     await log('Proposta enviada para análise',id,`Nº ${numero} — ${d.nome}`);
     if(fb&&servLigado()) apiServ('motor',{vendaId:id}).catch(e=>console.warn('motor',e.message));
     w.vendaId=id; irPasso(4);
@@ -1707,7 +1724,7 @@ async function passoAparelho(){
       <label>Valor do aparelho<input value="${brl(item.preco)}" readonly title="Valor definido pela NexumCell — não pode ser alterado"></label>
       ${S.w.vip?.descontoJuros?`<label>Cliente VIP<input value="VIP ${esc(S.w.vip.nivel)} — condição especial" readonly></label>`:''}
       ${item.semTrava?`<label>Número de série (opcional)<input id="nSerie" value="${esc(w.sel.serie||'')}"></label>`:''}
-      <label ${item.semTrava?'hidden':''}><span style="display:flex;gap:8px;align-items:center">IMEI 1 * <span id="nImeiOk"></span><button type="button" class="btn sm" style="margin-left:auto;padding:2px 8px" data-act="lerImei" title="Ler o código de barras com a câmera">📷 Ler</button></span><input id="nImei" inputmode="numeric" maxlength="15" placeholder="Disque *#06#" value="${esc(w.sel.imei||'')}" ${exigeEst?'list="dlImei"':''}>${exigeEst?`<datalist id="dlImei">${est.filter(e=>e.catalogoId===item.id).map(e=>`<option value="${e.imei}">${esc(e.cor||'')}</option>`).join('')}</datalist>`:''}</label>
+      <label ${item.semTrava?'hidden':''}><span style="display:flex;gap:8px;align-items:center">IMEI 1 * <span id="nImeiOk"></span><button type="button" class="btn sm" style="margin-left:auto;padding:2px 8px" data-act="lerImei" title="Ler o código de barras com a câmera">${ic8('camera')}Ler</button></span><input id="nImei" inputmode="numeric" maxlength="15" placeholder="Disque *#06#" value="${esc(w.sel.imei||'')}" ${exigeEst?'list="dlImei"':''}>${exigeEst?`<datalist id="dlImei">${est.filter(e=>e.catalogoId===item.id).map(e=>`<option value="${e.imei}">${esc(e.cor||'')}</option>`).join('')}</datalist>`:''}</label>
       <label ${item.semTrava?'hidden':''}><span style="display:flex;gap:8px;align-items:center">IMEI 2 (se for dual chip) <span id="nImei2Ok"></span></span><input id="nImei2" inputmode="numeric" maxlength="15" value="${esc(w.sel.imei2||'')}"></label>
       ${(()=>{ const pe=item.semTrava?(Number(S.cfg.entradaSemTravaPct)||50):pct; return `<label>Entrada total (mín. ${pe}%)<input id="nEntrada" type="number" step="0.01" min="${r2(item.preco*pe/100)}" value="${w.sel.entrada||r2(item.preco*pe/100)}"></label>`; })()}
       ${quinzenalAtivo()&&!item.semTrava?`<label>Pagamento<select id="nFreq"><option value="MENSAL" ${freq==='MENSAL'?'selected':''}>Mensal</option><option value="QUINZENAL" ${freq==='QUINZENAL'?'selected':''}>Quinzenal (a cada 15 dias)</option></select></label>`:''}
@@ -2090,7 +2107,7 @@ PAGES.inicio = async () => {
     <button class="btn gold lg" data-act="novaProposta">${svg(IC.nova)}Nova venda</button></div>
   <div class="kpis">
     <div class="kpi"><small>Vendas no mês</small><b>${doMes.length}</b><span>${brl(doMes.reduce((s,v)=>s+v.valor,0))} em aparelhos</span></div>
-    ${S._metaVend!=null?`<div class="kpi"><small>Meta do mês</small><b>${S._metaVend?Math.round(doMes.reduce((s,v)=>s+v.valor,0)/S._metaVend*100)+'%':'—'}</b>${S._metaVend&&doMes.reduce((s,v)=>s+v.valor,0)<S._metaVend?`<span>faltam ${brl(S._metaVend-doMes.reduce((s,v)=>s+v.valor,0))}</span>`:S._metaVend?`<span style="color:var(--ok)">meta batida! 🎉</span>`:''}<div class="barra"><i style="width:${S._metaVend?Math.min(100,doMes.reduce((s,v)=>s+v.valor,0)/S._metaVend*100):0}%"></i></div><span>${S._metaVend?brl(doMes.reduce((s,v)=>s+v.valor,0))+' de '+brl(S._metaVend):'meta não definida'}</span></div>`:''}
+    ${S._metaVend!=null?`<div class="kpi"><small>Meta do mês</small><b>${S._metaVend?Math.round(doMes.reduce((s,v)=>s+v.valor,0)/S._metaVend*100)+'%':'—'}</b>${S._metaVend&&doMes.reduce((s,v)=>s+v.valor,0)<S._metaVend?`<span>faltam ${brl(S._metaVend-doMes.reduce((s,v)=>s+v.valor,0))}</span>`:S._metaVend?`<span style="color:var(--ok)">meta batida!</span>`:''}<div class="barra"><i style="width:${S._metaVend?Math.min(100,doMes.reduce((s,v)=>s+v.valor,0)/S._metaVend*100):0}%"></i></div><span>${S._metaVend?brl(doMes.reduce((s,v)=>s+v.valor,0))+' de '+brl(S._metaVend):'meta não definida'}</span></div>`:''}
     <div class="kpi"><small>Comissão do mês</small><b style="color:var(--ok)">${brl(comissaoDe(vendas,mes))}</b><span>${S.cfg.comissaoPct||0}% das parcelas pagas</span></div>
     <div class="kpi"><small>Em análise</small><b>${analise.length}</b><span>aguardando aprovação</span></div>
     <div class="kpi"><small>Aprovadas</small><b style="color:${aprovadas.length?'var(--pri)':''}">${aprovadas.length}</b><span>escolher aparelho / assinar</span></div>
@@ -2158,7 +2175,7 @@ async function verVenda(id){
     ${a?`<h3>Análise de crédito</h3><div class="msg"><small>${esc(a.porNome)} · ${fmtDT(a.em)}</small><b>${a.resultado==='APROVADA'?'Aprovada':'Reprovada'}</b> · score ${a.score||'—'}${a.obs?' · '+esc(a.obs):''}</div>`:''}
     ${['ATIVA','QUITADA','RETOMADA'].includes(v.status)?`<h3>Parcelas</h3>${parcelasTabela(v,podeBaixar)}`:''}
     ${(v.acordos||[]).length?`<h3>Renegociações</h3>${v.acordos.map(a=>`<div class="msg"><small>${fmtDT(a.em)} · ${esc(a.por)}</small>Saldo ${brl(a.saldo)} → entrada ${brl(a.entrada)} + ${a.n}x ${brl(a.valorParcela)} (juros ${a.juros}%)${a.obs?' · '+esc(a.obs):''}</div>`).join('')}`:''}
-    ${v.status==='ATIVA'&&asaasLigado()&&can('DONO','FINANCEIRO','GERENTE')?`<div class="row mt"><span class="small">${v.pixAutomatico?.status==='ATIVO'?'✅ Débito automático no PIX ativo':v.asaas?`Cobranças no Asaas sincronizadas ${relT(v.asaas.sincronizadoEm||v.asaas.geradoEm)}`:'Sem cobranças no Asaas'}</span><button class="btn sm" data-act="sincAsaas" data-id="${v.id}">${v.asaas?'Sincronizar com o Asaas':'Gerar cobranças no Asaas'}</button></div>`:''}
+    ${v.status==='ATIVA'&&asaasLigado()&&can('DONO','FINANCEIRO','GERENTE')?`<div class="row mt"><span class="small">${v.pixAutomatico?.status==='ATIVO'?'Débito automático no PIX ativo':v.asaas?`Cobranças no Asaas sincronizadas ${relT(v.asaas.sincronizadoEm||v.asaas.geradoEm)}`:'Sem cobranças no Asaas'}</span><button class="btn sm" data-act="sincAsaas" data-id="${v.id}">${v.asaas?'Sincronizar com o Asaas':'Gerar cobranças no Asaas'}</button></div>`:''}
     ${['ATIVA','QUITADA'].includes(v.status)&&can('DONO','FINANCEIRO','GERENTE')?(()=>{ const pt=pontosDe(v); return `<div class="row mt"><span class="small">Pontos do cliente: <b>${pt.saldo}</b> (${brl(pontosEmReais(pt.saldo))})</span>${pt.saldo>0?`<button class="btn sm" data-act="usarPontos" data-id="${v.id}">Usar pontos</button>`:''}${v.status==='QUITADA'?`<button class="btn sm" data-act="termoQuitacao" data-id="${v.id}">Termo de quitação</button>`:''}</div>`; })():''}
     ${can('DONO','FINANCEIRO')&&['ATIVA','QUITADA','RETOMADA'].includes(v.status)?`<div class="row mt"><button class="btn sm" data-act="verEntrega" data-id="${v.id}">Ver foto da entrega</button>${v.cliente?.indicacao?`<span class="small muted">Indicado por ${esc(v.cliente.indicacao)}${v.bonusPago?' · bônus pago':''}</span>`:''}</div>`:''}
     ${blocoNF(v)}${blocoProvas(v)}${v.devolucao?`<h3>Devolução</h3><div class="msg"><small>${fmtDT(v.devolucao.em)} · ${esc(v.devolucao.por)}</small>${esc(v.devolucao.motivo)} · devolvido ${brl(v.devolucao.valor)} (${esc(v.devolucao.forma)})</div>`:''}${(v.trocas||[]).length?`<h3>Trocas de aparelho</h3>${v.trocas.map(t=>`<div class="msg"><small>${fmtDT(t.em)} · ${esc(t.por)}</small>IMEI ${esc(t.imeiAntigo)} → ${esc(t.imeiNovo)} · ${esc(t.motivo)}</div>`).join('')}`:''}
@@ -2233,7 +2250,7 @@ async function reativarBoleto(id,n,btn){
 PAGES.analise = async () => {
   const lista=(await DB.list('vendas',[['status','==','ANALISE']])).sort((a,b)=>a.criadoEm-b.criadoEm);
   $('#view').innerHTML=`<div class="card tablewrap"><table><tr><th>Nº</th><th>Aguardando</th><th>Cliente</th><th>Renda</th><th>Verificação</th><th></th></tr>
-  ${lista.map(v=>{ const vf=v.verificacao||{}, alertas=[(v.alertasFraude||[]).length&&'⚠ fraude entre lojas',!vf.documentoOriginal&&'doc. suspeito',vf.docDigital&&'doc. digital',vf.editados?.length&&'dados editados',vf.face?.mesma_pessoa&&vf.face.mesma_pessoa!=='sim'&&'rosto '+vf.face.mesma_pessoa].filter(Boolean);
+  ${lista.map(v=>{ const vf=v.verificacao||{}, alertas=[(v.alertasFraude||[]).length&&'fraude entre lojas',!vf.documentoOriginal&&'doc. suspeito',vf.docDigital&&'doc. digital',vf.editados?.length&&'dados editados',vf.face?.mesma_pessoa&&vf.face.mesma_pessoa!=='sim'&&'rosto '+vf.face.mesma_pessoa].filter(Boolean);
    return `<tr class="click" data-act="analisar" data-id="${v.id}"><td class="mono">${v.numero}</td><td>${relT(v.criadoEm)}<br><span class="small muted">${esc(v.vendedorNome)} · ${esc(v.lojaNome)}</span></td>
    <td><b>${esc(v.clienteNome)}</b><br><span class="small muted">${fmtCpf(v.clienteCpf)}</span></td><td>${brl(v.cliente.renda)}</td>
    <td>${alertas.length?alertas.map(a=>badge(a,'red')).join(' '):badge('OK','green')}${v.motor?' '+badge('Motor: '+{APROVAR:'aprovar',REPROVAR:'reprovar',MANUAL:'analisar'}[v.motor.resultado],{APROVAR:'green',REPROVAR:'red',MANUAL:'amber'}[v.motor.resultado]):''}</td>
@@ -2253,7 +2270,7 @@ async function analisar(id){
   openModal(`<h2>Análise de crédito — proposta nº ${v.numero}</h2>
     ${ln.length?`<div class="ln-alerta">${svg(IC.listanegra)}<div><b>Cliente na lista negra</b>${ln.map(x=>`${x.tipo==='CPF'?'CPF':'Telefone '+fmtFone(x.valor)} — ${esc(x.motivo)} (${esc(x.nome||'')}, ${fmtD(isoDate(new Date(x.em)))})`).join('<br>')}</div></div>`:''}
     ${blocoMotor(v)}<div id="fraudeBox"></div>
-    <div id="lnFace"></div><div id="serasaBox">${asaasLigado()?(v.serasa?`<div class="msg mt">Serasa consultado ${relT(v.serasa.em)}${v.serasa.link?` · <a href="${esc(v.serasa.link)}" target="_blank" rel="noopener">abrir relatório</a>`:''}</div>`:`<button class="btn sm mt" data-act="consultarSerasa" data-id="${id}">Consultar CPF no Serasa (Asaas, pago por consulta)</button>`):''}</div>${blocoVerificacoesExtra(v)}<div id="iaRev"></div>${docs.comprRenda||docs.comprEndereco?`<div class="row mt">${docs.comprRenda?`<a href="${docs.comprRenda}" target="_blank"><img src="${docs.comprRenda}" style="height:90px;border-radius:8px;border:1px solid var(--line)" title="Comprovante de renda"></a>`:''}${docs.comprEndereco?`<a href="${docs.comprEndereco}" target="_blank"><img src="${docs.comprEndereco}" style="height:90px;border-radius:8px;border:1px solid var(--line)" title="Comprovante de endereço"></a>`:''}</div>`:''}
+    <div id="credPainel"></div><div id="lnFace"></div><div id="serasaBox">${asaasLigado()?(v.serasa?`<div class="msg mt">Serasa consultado ${relT(v.serasa.em)}${v.serasa.link?` · <a href="${esc(v.serasa.link)}" target="_blank" rel="noopener">abrir relatório</a>`:''}</div>`:`<button class="btn sm mt" data-act="consultarSerasa" data-id="${id}">Consultar CPF no Serasa (Asaas, pago por consulta)</button>`):''}</div>${blocoVerificacoesExtra(v)}<div id="iaRev"></div>${docs.comprRenda||docs.comprEndereco?`<div class="row mt">${docs.comprRenda?`<a href="${docs.comprRenda}" target="_blank"><img src="${docs.comprRenda}" style="height:90px;border-radius:8px;border:1px solid var(--line)" title="Comprovante de renda"></a>`:''}${docs.comprEndereco?`<a href="${docs.comprEndereco}" target="_blank"><img src="${docs.comprEndereco}" style="height:90px;border-radius:8px;border:1px solid var(--line)" title="Comprovante de endereço"></a>`:''}</div>`:''}
     ${vipHtml(vip)}<div class="nota nota-${nota.cor}"><div><small>Nota interna do cliente</small><b>${nota.score}</b></div><div><small>Faixa</small><b>${nota.faixa}</b></div><div><small>Limite sugerido</small><b>${brl(nota.limite)}</b></div><div class="nota-txt">${nota.motivos.map(esc).join(' · ')}</div></div>
     <p class="small muted" style="margin-top:-8px">${esc(v.vendedorNome)} · ${esc(v.lojaNome)} · ${fmtDT(v.criadoEm)}</p>
     <div class="docs-grid">${docs.selfie?`<figure><img src="${docs.selfie}"><figcaption>Biometria facial</figcaption></figure>`:''}${docs.frente?`<figure><img src="${docs.frente}"><figcaption>${esc(docs.docTipo||'Documento')} — frente</figcaption></figure>`:''}${docs.verso?`<figure><img src="${docs.verso}"><figcaption>Verso</figcaption></figure>`:''}</div>
@@ -2272,27 +2289,119 @@ async function analisar(id){
     <div class="grid g3 mt"><label>Score (0–1000)<input id="aScore" type="number" min="0" max="1000" value="${nota.score}"></label><label>Valor financiado máximo (R$)<input id="aLimite" type="number" min="0" step="0.01" value="${nota.limite}"></label><label>Entrada mínima (%) <span class="small muted">para contraproposta</span><input id="aEntPct" type="number" min="${Number(S.cfg.entradaPct)||30}" max="90" step="1" value="${Number(S.cfg.entradaPct)||30}"></label></div>
     <p class="small muted">Em vez de reprovar, você pode fazer uma <b>contraproposta</b>: o cliente é aprovado só com entrada maior e/ou valor financiado menor. O vendedor vê as condições e oferece ao cliente.</p>
     <label class="mt">Parecer<textarea id="aObs" rows="2"></textarea></label>
+    ${credMotivoHtml()}
     <label class="check"><input type="checkbox" id="aLN"> Ao reprovar, incluir este cliente (CPF, telefones e rosto) na <b>lista negra</b> — golpe, documento falso ou fraude</label>
     <div class="row mt" style="justify-content:flex-end"><button class="btn red lg" data-act="decidir" data-id="${id}" data-r="REPROVADA">Reprovar</button><button class="btn gold lg" data-act="decidir" data-id="${id}" data-r="CONTRA">Aprovar com contraproposta</button><button class="btn green lg" data-act="decidir" data-id="${id}" data-r="APROVADA">Aprovar cliente</button></div>`, true);
   if(docs.selfie) compararFaceLN(docs.selfie,c.cpf).finally(()=>compararFaceClientes(docs.selfie,c.cpf,id));
   revisaoIA(v,docs);
   fraudeEntreLojas(v).then(h=>{ const b=$('#fraudeBox'); if(b) b.innerHTML=h; }).catch(()=>{});
+  credPainel(id);
 }
 async function decidir(id,r){
-  const ck={}; ['cpf','bio','doc'].forEach(k=>ck[k]=$('#ck_'+k).checked);
+  const r0=r; const ck={}; ['cpf','bio','doc'].forEach(k=>ck[k]=$('#ck_'+k).checked);
   let contra=null; const pctBase=Number(S.cfg.entradaPct)||30;
   if(r==='CONTRA'){ const ep=Math.round(+$('#aEntPct').value||0), lm=+$('#aLimite').value||0;
     if(ep<=pctBase&&!lm) return toast(`Para a contraproposta, aumente a entrada mínima (acima de ${pctBase}%) ou defina o valor financiado máximo.`,'err');
     if(ep>90) return toast('Entrada mínima de no máximo 90%','err');
     contra={entradaPct:Math.max(pctBase,ep),limite:lm||null}; r='APROVADA'; }
   if(r==='APROVADA' && !(ck.cpf&&ck.bio&&ck.doc)){ toast('Para aprovar, marque as três conferências.','err'); return; }
-  if(r==='REPROVADA' && !$('#aObs').value.trim()){ toast('Escreva o motivo da reprovação (fica só para a equipe).','err'); return; }
+  if(r==='REPROVADA' && !$('#aMot')?.value){ toast('Escolha o motivo da reprovação.','err'); return; }
+  if(r==='REPROVADA' && !$('#aObs').value.trim()){ toast('Escreva o parecer da reprovação (fica só para a equipe).','err'); return; }
+  const motR=r==='REPROVADA'?$('#aMot').value:'', zapR=r==='REPROVADA'&&!!$('#aZapRep')?.checked, lnR=r==='REPROVADA'&&!!$('#aLN')?.checked;
   const analise={resultado:r,por:S.me.uid,porNome:S.me.nome,em:Date.now(),motorSugeriu:(await DB.get('vendas',id))?.motor?.resultado||null,score:+$('#aScore').value||null,limite:+$('#aLimite').value||null,obs:$('#aObs').value.trim(),checklist:ck,...(contra?{contraproposta:contra}:{})};
+  if(motR){ const vM=await DB.get('vendas',id); Object.assign(analise,{motivo:motR,motivoNome:(MOTIVOS_REPROVA.find(x=>x[0]===motR)||[])[1]||'',textoCliente:textoReprovaCli(vM,motR),revisaoPossivel:true}); }
+  if(credServ()){
+    try{ const out=await apiServ('credito',{acao:'decidir',vendaId:id,resultado:r0,score:analise.score,limite:analise.limite,entradaPct:+$('#aEntPct')?.value||0,obs:analise.obs,checklist:ck,motivo:motR});
+      if(out.pendente){ toast('Primeira aprovação registrada. Falta outra pessoa confirmar ('+out.motivos.join('; ')+').','ok'); closeModal(); render(); return; }
+      const vD=await DB.get('vendas',id);
+      if(out.status==='APROVADA'){ const vipS=S._vipAnalise?.id===id?S._vipAnalise.vip:await vipDaVenda(vD).catch(()=>null); if(vipS) await DB.set('vendas',id,{vip:vipS}); }
+      if(out.status==='REPROVADA'&&lnR) await adicionarLN(vD,'Fraude na proposta: '+analise.obs);
+      if(out.status==='REPROVADA'&&zapR) await zapCliente(vD,out.textoCliente||textoReprovaCli(vD,motR));
+      toast(out.status==='APROVADA'?(out.segunda?'Segunda aprovação registrada: o vendedor já está vendo':'Cliente aprovado — o vendedor já está vendo na tela'):'Cliente reprovado',out.status==='APROVADA'?'ok':''); closeModal(); render();
+    }catch(e){ toast(e.message,'err'); }
+    return;
+  }
   const vip=r==='APROVADA'?(S._vipAnalise?.id===id?S._vipAnalise.vip:await vipDaVenda(await DB.get('vendas',id))):null;
   await DB.set('vendas',id,{status:r,analise,vip:vip||null}); await log(r==='APROVADA'?(contra?'Aprovado com contraproposta':'Crédito aprovado'):'Crédito reprovado',id,analise.obs+(contra?` · entrada mín. ${contra.entradaPct}%${contra.limite?' · financiado até '+brl(contra.limite):''}`:'')+(vip?` · cliente VIP ${vip.nivel}`:''));
-  if(r==='REPROVADA'&&$('#aLN')?.checked){ const v=await DB.get('vendas',id); await adicionarLN(v,'Fraude na proposta: '+analise.obs); }
+  if(r==='REPROVADA'&&lnR){ const v=await DB.get('vendas',id); await adicionarLN(v,'Fraude na proposta: '+analise.obs); }
+  if(r==='REPROVADA'&&zapR){ const v=await DB.get('vendas',id); await zapCliente(v,analise.textoCliente); }
   toast(r==='APROVADA'?'Cliente aprovado — o vendedor já está vendo na tela':'Cliente reprovado', r==='APROVADA'?'ok':''); closeModal(); render();
 }
+
+/* ======================= FASE 6 (12/12/2026): CRÉDITO — motivo padrão, alçadas e segunda aprovação, revisão humana (LGPD art. 20), painel e relatório =======================
+   Com "Decisão de crédito pelo servidor" desligada (padrão) tudo funciona como antes, só com o motivo padrão da reprovação.
+   Ligada, aprovar e reprovar passam pelo servidor, que aplica a alçada do financeiro e pede a segunda aprovação de outra pessoa. */
+const MOTIVOS_REPROVA=[['RENDA','Renda insuficiente para a parcela','a renda informada não comporta a parcela neste momento'],['DOCUMENTO','Documento ilegível, vencido ou com problema','não conseguimos validar o documento apresentado'],['IDENTIDADE','Identidade não confirmada (biometria ou dados)','não conseguimos confirmar a sua identidade'],['ATRASO','Parcela em atraso em outro contrato','existe uma parcela em aberto em outro contrato com a gente'],['HISTORICO','Histórico de pagamento com a loja','o histórico de pagamentos com a gente não permite um novo crédito agora'],['CONTRATOS','Muitos contratos em andamento','já existem contratos em andamento no seu nome'],['AREA','Fora da área atendida','o endereço está fora da área que atendemos'],['POLITICA','Fora da política de crédito (idade, prazo)','a proposta está fora da nossa política de crédito'],['FRAUDE','Suspeita de fraude','não foi possível aprovar a proposta com os dados apresentados'],['OUTRO','Outro motivo (descrever no parecer)','a proposta não atende aos critérios de crédito neste momento']];
+const credServ=()=>!!(S.cfg?.credito?.peloServidor)&&!!fb&&!DEMO&&servLigado();
+const credApi=()=>!!fb&&!DEMO&&servLigado();
+function credPrimeiroNome(n){ const p=String(n||'').trim().split(/\s+/)[0]||''; return p?p[0].toUpperCase()+p.slice(1).toLowerCase():'cliente'; }
+function textoReprovaCli(v,mot){ const m=MOTIVOS_REPROVA.find(x=>x[0]===mot)||MOTIVOS_REPROVA[MOTIVOS_REPROVA.length-1]; return `Olá, ${credPrimeiroNome(v.clienteNome)}. A sua proposta nº ${v.numero||''} não foi aprovada porque ${m[2]}. Você tem o direito de pedir que uma pessoa da nossa equipe revise esta decisão: é só pedir na loja ou pelo nosso atendimento.`; }
+function textoMantidaCli(v){ return `Olá, ${credPrimeiroNome(v.clienteNome)}. Uma pessoa da nossa equipe revisou a sua proposta nº ${v.numero||''} e a decisão foi mantida. Você pode fazer uma nova proposta mais para frente.`; }
+function credMotivoHtml(){ return `<label class="mt">Motivo da reprovação <span class="small muted">(obrigatório para reprovar; o cliente recebe um texto padrão, sem os detalhes internos)</span><select id="aMot"><option value="">Escolha o motivo</option>${MOTIVOS_REPROVA.map(([k,t])=>`<option value="${k}">${esc(t)}</option>`).join('')}</select></label>
+    <label class="check"><input type="checkbox" id="aZapRep"> Ao reprovar, avisar o cliente no WhatsApp com o texto padrão (inclui o direito de pedir revisão)</label>`; }
+const CRED_TIPO={motor:'Motor de crédito',painel:'Painel aberto',decisao:'Decisão',revisao:'Revisão',biro:'Birô','serasa-asaas':'Serasa (Asaas)',datavalid:'Datavalid'};
+function credPainelHtml(p,id){
+  const b=p.biro, d=p.datavalid, pe=p.pendenteSegunda;
+  const linhaB=b?`${esc(b.nome)}: ${b.score!=null?'score '+b.score:''}${b.situacaoCpf?' · CPF '+esc(b.situacaoCpf):''}${b.nomeConfere===false?' · <b style="color:var(--bad)">nome não confere</b>':''}${b.restricoes!=null?' · '+b.restricoes+' restrição(ões)':''}${b.homologado?'':' · em homologação'} <span class="small muted">(${relT(b.em)}, só informativo)</span>`:'Nenhum birô consultado.';
+  const linhaD=d?(d.confere==null?'Datavalid: sem foto de referência no governo':`Datavalid: ${d.confere?'<b style="color:var(--ok)">rosto confere</b>':'<b style="color:var(--bad)">rosto não confere</b>'} (similaridade ${d.similaridade}, mínimo ${d.limiar})${d.homologado?'':' · em homologação'}`):'Selfie ainda não conferida no Datavalid (Serpro).';
+  return `<div class="card mt" style="background:var(--bg2,#F8FAFC)"><h3 style="margin:0 0 6px">Painel de análise</h3>
+    ${pe?`<div class="msg" style="border-left:4px solid var(--warn,#D97706)"><b>Primeira aprovação de ${esc(pe.nome)}</b> ${relT(pe.em)} · ${esc((pe.motivos||[]).join('; '))}<br><span class="small">Proposta: ${pe.proposta?.contraproposta?`contraproposta, entrada mín. ${pe.proposta.contraproposta.entradaPct}%${pe.proposta.contraproposta.limite?' e até '+brl(pe.proposta.contraproposta.limite):''}`:`aprovar${pe.proposta?.limite?' até '+brl(pe.proposta.limite):''}`}${pe.proposta?.obs?' · '+esc(pe.proposta.obs):''}</span>
+      <div class="row mt">${pe.minha?'<span class="small muted">Falta outra pessoa confirmar.</span>':`<button class="btn sm green" data-act="credSegunda" data-id="${id}">Confirmar segunda aprovação</button>`}<button class="btn sm" data-act="credDesfazer" data-id="${id}">Desfazer primeira aprovação</button></div></div>`:''}
+    <p class="small" style="margin:6px 0">${esc(p.recomendacao||'')}</p>
+    <dl class="kv"><dt>Renda</dt><dd>${brl(p.renda||0)}</dd>${p.parcelaMax?`<dt>Parcela máxima</dt><dd>${brl(p.parcelaMax)} (${p.comprometimentoMax}% da renda)</dd>`:''}<dt>Fraude</dt><dd>${(p.fraude||[]).length?`<b style="color:var(--bad)">${p.fraude.length} alerta(s) entre lojas</b>`:'sem alerta'}</dd><dt>Birô</dt><dd>${linhaB}</dd><dt>Biometria oficial</dt><dd>${linhaD}</dd>${p.alcada?.ligada&&(p.alcada.motivosAgora||[]).length?`<dt>Alçada</dt><dd>Pede segunda aprovação: ${esc(p.alcada.motivosAgora.join('; '))}</dd>`:''}</dl>
+    <div class="row mt"><button class="btn sm" data-act="credBiro" data-id="${id}">Consultar birô</button><button class="btn sm" data-act="credDatavalid" data-id="${id}">Conferir selfie no Datavalid</button></div>
+    ${(p.consultas||[]).length?`<details class="mt"><summary class="small">Histórico deste CPF (${p.consultas.length})</summary><div class="small">${p.consultas.map(c=>`${fmtDT(c.em)} · ${esc(CRED_TIPO[c.tipo]||c.tipo)} · ${esc(c.resultado||'')}${c.porNome?' · '+esc(c.porNome):''}`).join('<br>')}</div></details>`:''}</div>`;
+}
+async function credPainel(id){ const box=$('#credPainel'); if(!box||!credApi()) return;
+  try{ const p=await apiServ('credito',{acao:'painel',vendaId:id}); if($('#credPainel')) $('#credPainel').innerHTML=credPainelHtml(p,id); }
+  catch(e){ if($('#credPainel')) $('#credPainel').innerHTML=`<div class="small muted mt">Painel de análise indisponível: ${esc(e.message)}</div>`; } }
+async function credSegunda(id){ const ck={}; ['cpf','bio','doc'].forEach(k=>ck[k]=!!$('#ck_'+k)?.checked);
+  if(!(ck.cpf&&ck.bio&&ck.doc)) return toast('Para confirmar, marque as três conferências.','err');
+  try{ const out=await apiServ('credito',{acao:'decidir',vendaId:id,resultado:'APROVADA',checklist:ck,obs:$('#aObs')?.value.trim()||''});
+    if(out.pendente) return toast('Ainda falta outra pessoa confirmar.','err');
+    const v=await DB.get('vendas',id); const vip=await vipDaVenda(v).catch(()=>null); if(vip) await DB.set('vendas',id,{vip});
+    toast('Segunda aprovação registrada: o vendedor já está vendo','ok'); closeModal(); render(); }catch(e){ toast(e.message,'err'); } }
+async function credDesfazer(id){ if(!confirm('Desfazer a primeira aprovação? A proposta volta para análise.')) return;
+  try{ await apiServ('credito',{acao:'cancelarSegunda',vendaId:id}); toast('Primeira aprovação desfeita','ok'); credPainel(id); }catch(e){ toast(e.message,'err'); } }
+async function credBiro(id){ try{ const r=await apiServ('credito',{acao:'consultarBiro',vendaId:id}); toast('Birô consultado'+(r.atencao?.length?': '+r.atencao.join('; '):''),r.atencao?.length?'err':'ok'); credPainel(id); }catch(e){ toast(e.message,'err'); } }
+async function credDatavalid(id){ try{ const r=await apiServ('credito',{acao:'datavalid',vendaId:id}); const d=r.datavalid; toast(d.confere==null?'Datavalid: sem foto de referência no governo':d.confere?'Datavalid: rosto confere':'Datavalid: rosto não confere',d.confere===false?'err':'ok'); credPainel(id); }catch(e){ toast(e.message,'err'); } }
+async function credPedirRev(id){ const v=await DB.get('vendas',id); if(!v||v.status!=='REPROVADA') return toast('Esta proposta não está mais reprovada','err');
+  const motivo=prompt(`Pedido de revisão da proposta nº ${v.numero} (${v.clienteNome||''}). O que o cliente disse?`,''); if(motivo===null) return;
+  try{ if(credApi()) await apiServ('credito',{acao:'pedirRevisao',vendaId:id,motivo,canal:'atendimento'});
+    else { await DB.set('vendas',id,{revisaoCredito:{status:'PENDENTE',pedidaEm:Date.now(),pedidaPor:S.me.nome,canal:'atendimento',motivo:String(motivo).slice(0,500)}}); await log('Cliente pediu revisão da reprovação',id,motivo); }
+    toast('Pedido de revisão registrado','ok'); render(); }catch(e){ toast(e.message,'err'); } }
+async function credRev(id){ const v=await DB.get('vendas',id); if(!v||v.status!=='REPROVADA') return toast('Esta proposta não está mais reprovada','err');
+  const a=v.analise||{}, rv=v.revisaoCredito||{}, souQuem=a.por===S.me.uid&&!can('DONO');
+  openModal(`<h2>Revisão humana · proposta nº ${v.numero}</h2>
+    <div class="card" style="background:var(--bg2,#F8FAFC)"><b>Reprovada</b> ${a.em?'em '+fmtD(isoDate(new Date(a.em))):''} por ${esc(a.por==='motor'?'Motor de crédito':(a.porNome||'—'))}${a.motivoNome?' · '+esc(a.motivoNome):''}${a.obs?`<br><span class="small">${esc(a.obs)}</span>`:''}${rv.motivo?`<br><span class="small">O cliente disse: ${esc(rv.motivo)}</span>`:''}</div>
+    ${souQuem?'<p class="msg mt">A revisão precisa ser de outra pessoa, não de quem reprovou.</p>':''}
+    <label class="mt">Motivo da revisão (fica para a equipe)<textarea id="rvT" rows="2"></textarea></label>
+    <label class="chk mt"><input type="checkbox" id="rvZ2" checked> Avisar o cliente no WhatsApp</label>
+    <div class="row mt" style="justify-content:flex-end"><button class="btn" data-act="closeModal">Cancelar</button>${souQuem?'':`<button class="btn red" id="rvManter">Manter a reprovação</button>`}${can('DONO')?`<button class="btn green" data-act="anRev" data-id="${id}">Aprovar</button>`:''}</div>`);
+  const bt=$('#rvManter'); if(bt) bt.onclick=async()=>{ const obs=$('#rvT').value.trim(), zap=$('#rvZ2').checked; if(!obs) return toast('Escreva o motivo da revisão.','err'); bt.disabled=true;
+    try{ if(credApi()) await apiServ('credito',{acao:'revisar',vendaId:id,resultado:'MANTER',obs});
+      else { await DB.set('vendas',id,{revisaoCredito:{...rv,status:'MANTIDA',revisadaEm:Date.now(),revisadaPor:S.me.nome,obs}}); await log('Revisão humana manteve a reprovação',id,obs); }
+      if(zap) await zapCliente(v,textoMantidaCli(v)); closeModal(); toast('Revisão registrada: reprovação mantida','ok'); render(); }catch(e){ bt.disabled=false; toast(e.message,'err'); } };
+}
+async function credPend(){ if(!credApi()) return toast('Configure o endereço do servidor em Configurações.','err');
+  try{ const p=await apiServ('credito',{acao:'pendencias'});
+    openModal(`<h2>Pendências de crédito</h2>
+      <h3>Esperando a segunda aprovação (${p.segunda.length})</h3>${p.segunda.length?p.segunda.map(x=>`<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0"><div><b>Nº ${esc(String(x.numero||''))}</b> · primeira de ${esc(x.nome)} ${relT(x.em)}<br><span class="small muted">${esc((x.motivos||[]).join('; '))}</span></div><button class="btn sm" data-act="credAbrir" data-id="${x.vendaId}">Abrir</button></div>`).join(''):'<p class="small muted">Nenhuma.</p>'}
+      <h3 class="mt">Revisões pedidas pelo cliente (${p.revisoes.length})</h3>${p.revisoes.length?p.revisoes.map(x=>`<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0"><div><b>Nº ${esc(String(x.numero||''))}</b> · ${esc(x.cliente||'')} · ${esc(x.loja)} · ${relT(x.pedidaEm)}<br><span class="small muted">${esc(x.motivo)}</span></div><button class="btn sm" data-act="credRev" data-id="${x.vendaId}">Revisar</button></div>`).join(''):'<p class="small muted">Nenhuma.</p>'}`,true);
+  }catch(e){ toast(e.message,'err'); } }
+async function credRel(){ if(!credApi()) return toast('Configure o endereço do servidor em Configurações.','err');
+  const ate=hoje(), de=isoDate(new Date(Date.now()-29*864e5));
+  openModal(`<h2>Relatório de crédito</h2><div class="row"><label>De<input type="date" id="crDe" value="${de}"></label><label>Até<input type="date" id="crAte" value="${ate}"></label><button class="btn gold" id="crGo" style="align-self:flex-end">Gerar</button></div><p class="small muted">Até 92 dias por vez.</p><div id="crOut"></div>`,true);
+  $('#crGo').onclick=async()=>{ $('#crOut').innerHTML='<p class="small muted">Gerando…</p>';
+    try{ const r=await apiServ('credito',{acao:'relatorio',de:$('#crDe').value,ate:$('#crAte').value}), g=r.geral;
+      const tab=(l)=>`<div class="tablewrap"><table><tr><th>Nome</th><th>Propostas</th><th>Aprovadas</th><th>Reprovadas</th><th>Em análise</th><th>Aprovação</th></tr>${l.slice(0,15).map(x=>`<tr><td>${esc(x.nome)}</td><td>${x.total}</td><td>${x.aprovadas}</td><td>${x.reprovadas}</td><td>${x.emAnalise}</td><td>${x.taxaAprovacao==null?'—':x.taxaAprovacao+'%'}</td></tr>`).join('')}</table></div>`;
+      $('#crOut').innerHTML=`<div class="grid g4 mt"><div class="card"><small>Propostas</small><b style="font-size:22px;display:block">${g.total}</b></div><div class="card"><small>Aprovadas</small><b style="font-size:22px;display:block">${g.aprovadas}</b><span class="small muted">${g.contrapropostas} com contraproposta</span></div><div class="card"><small>Reprovadas</small><b style="font-size:22px;display:block">${g.reprovadas}</b></div><div class="card"><small>Em análise</small><b style="font-size:22px;display:block">${g.emAnalise}</b><span class="small muted">${g.pendentesSegunda} esperando a 2ª aprovação</span></div></div>
+        <p class="small mt">Revisões pedidas: ${g.revisoesPedidas} (aprovadas ${g.revisoesAprovadas}, mantidas ${g.revisoesMantidas}). Decisões humanas contra a sugestão do motor: ${g.divergenciasMotor}.</p>
+        <h3 class="mt">Reprovações por motivo</h3>${r.porMotivo.length?`<div class="small">${r.porMotivo.map(x=>`${esc(x.nome)}: <b>${x.n}</b>`).join('<br>')}</div>`:'<p class="small muted">Nenhuma reprovação no período.</p>'}
+        <h3 class="mt">Por loja</h3>${tab(r.porLoja)}<h3 class="mt">Por vendedor</h3>${tab(r.porVendedor)}`;
+    }catch(e){ $('#crOut').innerHTML=`<p class="msg">${esc(e.message)}</p>`; } };
+}
+Object.assign(ACT,{ credSegunda:d=>credSegunda(d.id), credDesfazer:d=>credDesfazer(d.id), credBiro:d=>credBiro(d.id), credDatavalid:d=>credDatavalid(d.id), credPedirRev:d=>credPedirRev(d.id), credRev:d=>credRev(d.id), credPend:()=>credPend(), credRel:()=>credRel(), credAbrir:d=>{ closeModal(); analisar(d.id); } });
 
 /* ---------- CONTRATO + ASSINATURA ---------- */
 function contratoHTML(v){
@@ -2547,7 +2656,7 @@ async function cadEstoque(){
       <label>Aparelho (do catálogo)<select id="esItem">${cat.map(x=>`<option value="${x.id}">${esc(x.marca+' '+x.modelo+' '+x.capacidade)}</option>`).join('')}</select></label>
       <label>Cor<input id="esCor" placeholder="Preto"></label><label>Nota fiscal (opcional)<input id="esNF"></label>
       <label>Custo de cada aparelho (R$)<input id="esCusto" type="number" step="0.01" placeholder="quanto a loja pagou"></label></div>
-    <button type="button" class="btn sm mt" data-act="lerImeiLista">📷 Ler IMEIs pela câmera (vários seguidos)</button><label class="mt">IMEIs — um aparelho por linha. Se for dual chip, coloque os dois IMEIs na mesma linha separados por espaço.<textarea id="esImeis" rows="6" class="mono" placeholder="356938035643817&#10;356938035643825 356938035643833"></textarea></label>
+    <button type="button" class="btn sm mt" data-act="lerImeiLista">Ler IMEIs pela câmera (vários seguidos)</button><label class="mt">IMEIs — um aparelho por linha. Se for dual chip, coloque os dois IMEIs na mesma linha separados por espaço.<textarea id="esImeis" rows="6" class="mono" placeholder="356938035643817&#10;356938035643825 356938035643833"></textarea></label>
     <p class="small muted">Dica: disque *#06# em cada aparelho ou leia a etiqueta da caixa. O sistema recusa IMEI inválido ou repetido.</p>
     <div id="esMsg" class="small mt"></div>
     <div class="row mt" style="justify-content:flex-end"><button class="btn gold" data-act="salvarEstoque">Cadastrar</button></div>`, true);
@@ -2631,7 +2740,7 @@ function verRoubos(){
   openModal(`<h2>Roubo, furto ou perda comunicados</h2>${l.map(a=>`<div class="pend"><div class="t2"><b>Nº ${a.vendaNumero} · ${esc(a.clienteNome)} · ${esc(a.marca+' '+a.modelo)}</b>
     <span>${esc(a.roubo.tipo)} em ${fmtD(a.roubo.data)} · ${esc(a.roubo.local||'')}${a.roubo.bo?' · B.O. '+esc(a.roubo.bo):' · sem B.O.'} · comunicado ${relT(a.roubo.em)} pelo portal do cliente</span>
     <span>IMEI <span class="mono">${esc(a.imei)}</span> · ${esc(a.lojaNome)} · aparelho travado</span>
-    ${a.roubo.localizar?(a.checkin?.local?`<span><a target="_blank" rel="noopener" href="https://www.google.com/maps?q=${a.checkin.local.lat},${a.checkin.local.lng}">📍 Ver no mapa</a> · ${fmtDT(a.checkin.local.em)} · precisão ${Math.round(a.checkin.local.precisao||0)} m</span>`:'<span class="small muted">Cliente autorizou a localização — aguardando o aparelho se conectar.</span>'):''}</div>
+    ${a.roubo.localizar?(a.checkin?.local?`<span><a target="_blank" rel="noopener" href="https://www.google.com/maps?q=${a.checkin.local.lat},${a.checkin.local.lng}">${ic8('mapa')}Ver no mapa</a> · ${fmtDT(a.checkin.local.em)} · precisão ${Math.round(a.checkin.local.precisao||0)} m</span>`:'<span class="small muted">Cliente autorizou a localização — aguardando o aparelho se conectar.</span>'):''}</div>
     ${can('DONO','FINANCEIRO','SUPORTE','GERENTE')?`<div class="row"><button class="btn sm" data-act="rouboTratado" data-id="${a.id}">Marcar como tratado</button>${can('DONO','FINANCEIRO')&&a.vendaId?`<button class="btn sm navy" data-act="locPedir" data-id="${a.vendaId}">Localizar aparelho</button>`:''}<button class="btn sm" data-act="rouboLiberar" data-id="${a.id}">Foi engano — liberar</button></div>`:''}</div>`).join('')||'<p class="muted">Nada pendente.</p>'}
     <p class="hint">O aparelho continua travado depois de “tratado”. As parcelas continuam valendo: o cliente segue pagando o contrato. Oriente o cliente a bloquear o IMEI no Celular Seguro (celularseguro.mj.gov.br).</p>`);
 }
@@ -2682,7 +2791,7 @@ async function receberEntrega(input){
 }
 async function verEntrega(id){
   const ds=(await DB.list('docs',[['vendaId','==',id]]).catch(()=>[])).filter(d=>d.tipo==='ENTREGA');
-  openModal(`<h2>Foto da entrega</h2>${ds.length?ds.map(d=>`<img src="${d.foto}" style="max-width:100%;border-radius:12px;border:1px solid var(--line)"><p class="small muted">${fmtDT(d.criadoEm)}</p>${d.checklist?`<div class="small">${CHECK_ENTREGA.map(([k,t])=>`${d.checklist[k]?'✅':'⬜'} ${t}`).join('<br>')}</div>`:''}`).join(''):'<p class="muted">Sem foto de entrega (venda feita antes desta função).</p>'}`);
+  openModal(`<h2>Foto da entrega</h2>${ds.length?ds.map(d=>`<img src="${d.foto}" style="max-width:100%;border-radius:12px;border:1px solid var(--line)"><p class="small muted">${fmtDT(d.criadoEm)}</p>${d.checklist?`<div class="small">${CHECK_ENTREGA.map(([k,t])=>`${d.checklist[k]?ic8('ok'):ic8('vazio')} ${t}`).join('<br>')}</div>`:''}`).join(''):'<p class="muted">Sem foto de entrega (venda feita antes desta função).</p>'}`);
 }
 
 /* ======================= FILA DE COBRANÇA E PROMESSAS ======================= */
@@ -2735,13 +2844,13 @@ PAGES.fila = async () => {
   <div class="card" style="padding:0">${lista.map((i,n)=>{ const v=i.v, tel=(v.cliente?.telefones||[])[0]||v.cliente?.tel||'';
     return `<div class="fila-item ${i.contatoHoje?'feito':''}"><div><div><span class="prio">${f==='chamar'?n+1:i.dias||'•'}</span><b>${esc(v.clienteNome)}</b> <span class="small muted">nº ${v.numero} · ${esc(apNome(v))} · ${esc(v.lojaNome)}</span></div>
       <div class="meta">${i.atr.length?`<b style="color:var(--bad)">${i.dias} dia(s) de atraso · ${brl(i.valor)}</b>`:`Vence ${i.lembrete[0].venc===h?'hoje':'amanhã'} · ${brl(i.lembrete[0].valor)}`}
-        ${i.promAberta?` · ${badge('prometeu '+fmtD(i.promAberta.data)+(i.promAberta.valor?' · '+brl(i.promAberta.valor):''),i.promAberta.data<h?'red':'blue')}`:''}${i.quebradas?` · ${badge(i.quebradas+' promessa(s) quebrada(s)','red')}`:''}${v.roboVoz?.ligado?` · ${badge('🤖 robô de voz ligado','blue')}`:''}</div>
+        ${i.promAberta?` · ${badge('prometeu '+fmtD(i.promAberta.data)+(i.promAberta.valor?' · '+brl(i.promAberta.valor):''),i.promAberta.data<h?'red':'blue')}`:''}${i.quebradas?` · ${badge(i.quebradas+' promessa(s) quebrada(s)','red')}`:''}${v.roboVoz?.ligado?` · ${badge('robô de voz ligado','blue')}`:''}</div>
       <div class="meta">${i.ult?`Último contato ${relT(i.ult.em)}: ${esc(i.ult.resultado)} (${esc(i.ult.canal)}, ${esc(i.ult.por)})${i.ult.obs?' — '+esc(i.ult.obs):''}`:'Nenhum contato registrado'}</div></div>
       <div class="row" style="gap:6px;justify-content:flex-end">
         <a class="btn sm green" target="_blank" rel="noopener" href="https://wa.me/${telWa(tel)}?text=${encodeURIComponent(msgCobranca(i))}">WhatsApp</a>
         <a class="btn sm" href="tel:${onlyDig(tel)}">Ligar</a>${servLigado()&&S.cfg.brevoCanal&&S.cfg.brevoCanal!=='nenhum'?`<button class="btn sm" data-act="brevoCliente" data-id="${v.id}" data-t="${i.atr.length?'atraso':'lembrete'}" title="Mensagem automática pelo Brevo">Lembrete automático</button>`:''}
         <button class="btn sm gold" data-act="registrarContato" data-id="${v.id}">Registrar contato</button>
-        ${asaasLigado()&&i.dias>=30&&can('DONO','FINANCEIRO')?(v.negativacao&&v.negativacao.status!=='CANCELADA'?badge('Serasa: '+({PENDING:'pedido',AWAITING_APPROVAL:'em análise',PROCESSED:'negativado'}[v.negativacao.status]||v.negativacao.status||'pedido'),'red'):`${i.dias>=60?`<button class="btn sm red" data-act="negativar" data-id="${v.id}">Negativar</button>`:''}${S.cfg.negativarAuto==='sim'?`<button class="btn sm" data-act="naoNegativar" data-id="${v.id}" title="A rotina automática não negativa este contrato">${v.naoNegativar?'Liberar negativação automática':'Não negativar automático'}</button>`:''}`):''}</div></div>`; }).join('')||'<div class="empty">Nada aqui agora 🎉</div>'}</div>
+        ${asaasLigado()&&i.dias>=30&&can('DONO','FINANCEIRO')?(v.negativacao&&v.negativacao.status!=='CANCELADA'?badge('Serasa: '+({PENDING:'pedido',AWAITING_APPROVAL:'em análise',PROCESSED:'negativado'}[v.negativacao.status]||v.negativacao.status||'pedido'),'red'):`${i.dias>=60?`<button class="btn sm red" data-act="negativar" data-id="${v.id}">Negativar</button>`:''}${S.cfg.negativarAuto==='sim'?`<button class="btn sm" data-act="naoNegativar" data-id="${v.id}" title="A rotina automática não negativa este contrato">${v.naoNegativar?'Liberar negativação automática':'Não negativar automático'}</button>`:''}`):''}</div></div>`; }).join('')||'<div class="empty">Nada aqui agora</div>'}</div>
   <p class="hint">A fila põe primeiro quem deve há mais tempo, deve mais e já quebrou promessa. Quando o cliente promete pagar, ele sai da fila até a data; se não pagar até lá, a promessa vira “quebrada”, volta para a fila e baixa a nota do cliente.</p>`;
 };
 function registrarContato(id){
@@ -3042,7 +3151,7 @@ async function blocoFraude(vendas){
   const [ha,ma]=String(S.cfg.horaAbre||'08:00').split(':').map(Number), [hf,mf]=String(S.cfg.horaFecha||'19:00').split(':').map(Number), lim=Date.now()-60*86400000;
   vs.filter(v=>v.criadoEm>lim).forEach(v=>{ const d=new Date(v.criadoEm), m=d.getHours()*60+d.getMinutes();
     if(m<ha*60+ma||m>hf*60+mf) al.push({tipo:'Proposta fora do horário da loja',txt:`nº ${v.numero} · ${esc(v.clienteNome)} · ${esc(v.vendedorNome)} · ${fmtDT(v.criadoEm)}`}); });
-  return `<div class="card mt"><h2>Alertas de fraude interna</h2>${al.length?al.slice(0,40).map(a=>`<div class="ln-alerta" style="margin:6px 0">${svg(IC.listanegra)}<div><b>${esc(a.tipo)}</b>${a.txt}</div></div>`).join(''):'<p class="muted">Nenhum alerta. 👍</p>'}
+  return `<div class="card mt"><h2>Alertas de fraude interna</h2>${al.length?al.slice(0,40).map(a=>`<div class="ln-alerta" style="margin:6px 0">${svg(IC.listanegra)}<div><b>${esc(a.tipo)}</b>${a.txt}</div></div>`).join(''):'<p class="muted">Nenhum alerta.</p>'}
     <p class="hint">Alerta não é prova: confira o caso antes de tomar qualquer atitude.</p></div>`;
 }
 
@@ -3212,8 +3321,8 @@ function contagemEstoque(){
     await DB.add('contagens',r); await log('Contagem de estoque',lojaId,`${r.contados} contados · ${r.faltam.length} faltando · ${r.sobram.length} sobrando`);
     openModal(`<h2>Resultado da contagem — ${esc(r.lojaNome)}</h2><div class="kpis"><div class="kpi"><small>Contados</small><b>${r.contados}</b></div><div class="kpi"><small>No sistema</small><b>${r.esperados}</b></div>
       <div class="kpi"><small>Faltando</small><b style="color:${r.faltam.length?'var(--bad)':'var(--ok)'}">${r.faltam.length}</b></div><div class="kpi"><small>Sobrando</small><b>${r.sobram.length}</b></div></div>
-      ${r.faltam.length?`<h3>Faltando na prateleira</h3>${r.faltam.map(f=>`<div class="small">❌ <span class="mono">${f.imei}</span> · ${esc(f.modelo)}</div>`).join('')}`:'<p style="color:var(--ok)"><b>✓ Nenhum aparelho faltando.</b></p>'}
-      ${r.sobram.length?`<h3>Na prateleira mas fora do estoque disponível</h3>${r.sobram.map(f=>`<div class="small">⚠️ <span class="mono">${f.imei}</span> · ${esc(f.situacao)}</div>`).join('')}`:''}
+      ${r.faltam.length?`<h3>Faltando na prateleira</h3>${r.faltam.map(f=>`<div class="small">${ic8('erro')}<span class="mono">${f.imei}</span> · ${esc(f.modelo)}</div>`).join('')}`:'<p style="color:var(--ok)"><b>✓ Nenhum aparelho faltando.</b></p>'}
+      ${r.sobram.length?`<h3>Na prateleira mas fora do estoque disponível</h3>${r.sobram.map(f=>`<div class="small">${ic8('alerta')}<span class="mono">${f.imei}</span> · ${esc(f.situacao)}</div>`).join('')}`:''}
       <p class="hint">O dono recebe este resultado no histórico do sistema.</p>`);
   };
 }
@@ -3285,7 +3394,7 @@ PAGES.tv = async () => {
       <div class="row">${can('DONO','FINANCEIRO')?`<select id="tvLoja"><option value="">Todas as lojas</option>${S.lojas.map(l=>`<option value="${l.id}" ${lojaId===l.id?'selected':''}>${esc(l.nome)}</option>`).join('')}</select>`:''}<button class="btn" data-act="tvCheia">Tela cheia</button></div></div>
     <div class="tv-kpis"><div><small>Vendas hoje</small><b>${doDia.filter(filtro).length}</b></div><div><small>Vendido no mês</small><b>${brl(vendMes)}</b></div>
       <div><small>Meta da loja</small><b>${metaLoja?Math.round(vendMes/metaLoja*100)+'%':'—'}</b><div class="barra ${vendMes>=metaLoja&&metaLoja?'ok':''}"><i style="width:${metaLoja?Math.min(100,vendMes/metaLoja*100):0}%"></i></div></div></div>
-    <div class="tv-rank">${lista.map((r,i)=>`<div class="tv-row"><span class="pos">${i<3?['🥇','🥈','🥉'][i]:i+1+'º'}</span><b>${esc(r.nome)}</b><span>${r.qtd} venda(s)</span><span class="val">${brl(r.valor)}</span>
+    <div class="tv-rank">${lista.map((r,i)=>`<div class="tv-row"><span class="pos">${i<3?[ic8('medalha ouro'),ic8('medalha prata'),ic8('medalha bronze')][i]:i+1+'º'}</span><b>${esc(r.nome)}</b><span>${r.qtd} venda(s)</span><span class="val">${brl(r.valor)}</span>
       <div class="barra ${r.meta&&r.valor>=r.meta?'ok':''}" style="grid-column:2/-1"><i style="width:${r.meta?Math.min(100,r.valor/r.meta*100):0}%"></i></div></div>`).join('')||'<p class="muted">Nenhuma venda no mês ainda. Bora!</p>'}</div>
     ${desafioHtml(vendas,'').replace('class="card mt" style="border-color:#F3D98B;background:#FFFBEF"','class="card mt" style="background:rgba(226,179,59,.15);border-color:#E2B33B;color:#fff"')}
     <p class="small muted">Atualiza sozinho a cada minuto · ${new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}</p></div>`;
@@ -3387,7 +3496,7 @@ async function blocoCampanha(itens){
   const alvo=itens.filter(i=>c.vendas.includes(i.v.id)), pagaram=c.vendas.filter(id=>!itens.some(i=>i.v.id===id&&i.atr.length)).length;
   const prox=alvo.find(i=>i.atr.length&&!(c.enviados||[]).includes(i.v.id));
   const msg=i=>{ const tot=i.atr.reduce((s,p)=>s+encargosCampanha(p,c).total,0); return `Olá, ${primeiroNome(i.v.clienteNome)}! Aqui é da ${S.cfg.empresa}. Campanha "${c.nome}": pagando até ${fmtD(c.ate)} você ganha ${c.descontoPct}% de desconto na multa e nos juros. Para regularizar seu ${apNome(i.v)} hoje: ${brl(tot)} (em vez de ${brl(i.valor)}).${S.cfg.chavePix?' PIX: '+S.cfg.chavePix:''}`; };
-  return `<div class="card mb" style="border-color:#F3D98B;background:#FFFBEF"><div class="row" style="justify-content:space-between"><div><b>📣 ${esc(c.nome)}</b> · ${c.descontoPct}% na multa e juros até ${fmtD(c.ate)}<br>
+  return `<div class="card mb" style="border-color:#F3D98B;background:#FFFBEF"><div class="row" style="justify-content:space-between"><div><b>${ic8('megafone')}${esc(c.nome)}</b> · ${c.descontoPct}% na multa e juros até ${fmtD(c.ate)}<br>
     <span class="small muted">${c.vendas.length} cliente(s) na campanha · ${(c.enviados||[]).length} mensagem(ns) enviada(s) · ${pagaram} já regularizaram</span></div>
     <div class="row">${prox?`<a class="btn sm green" target="_blank" rel="noopener" data-act="campEnviada" data-id="${prox.v.id}" href="https://wa.me/${telWa((prox.v.cliente?.telefones||[])[0]||'')}?text=${encodeURIComponent(msg(prox))}">Enviar para o próximo (${esc(primeiroNome(prox.v.clienteNome))})</a>`:'<span class="small">Mensagens enviadas para todos ✓</span>'}
     ${can('DONO')?`<button class="btn sm" data-act="encerrarCampanha" data-id="${c.id}">Encerrar</button>`:''}</div></div></div>`;
@@ -3600,7 +3709,7 @@ function diferenca(a,b){ const W=64,H=48, g=c=>{ const t=document.createElement(
   const x=g(a), y=g(b); let s=0; for(let i=0;i<x.length;i++) s+=Math.abs(x[i]-y[i]); return s/x.length; }
 async function provaDeVida(){
   const v=$('#cam'); if(!v||!v.videoWidth){ toast('Câmera ainda não está pronta','err'); return null; }
-  const passos=['Olhe para a câmera','Vire o rosto devagar para o lado','Agora sorria 🙂'], quadros=[];
+  const passos=['Olhe para a câmera','Vire o rosto devagar para o lado','Agora sorria'], quadros=[];
   let ov=document.querySelector('.bio-cam .vida'); if(!ov){ ov=document.createElement('div'); ov.className='vida'; document.querySelector('.bio-cam').appendChild(ov); }
   for(const p of passos){ ov.textContent=p; await new Promise(o=>setTimeout(o,1700)); quadros.push(quadro(v)); }
   ov.remove();
@@ -3653,7 +3762,7 @@ function guardarContato(){ const w=S.w; if(!$('#cTel1')) return; w.contatoRasc={
 function blocoCompr(){
   const w=S.w, c=w.compr||{}, item=(t,nome)=>{ const x=c[t];
     return `<div class="compr"><b>${nome}</b><span class="small muted">opcional — ajuda a aprovar</span>
-      ${x?.status==='LENDO'?'<div class="small"><span class="spin sm"></span> Lendo…</div>':x?`<div class="small" style="color:${x.ok&&!x.alerta?'var(--ok)':'var(--bad)'}">${x.ok&&!x.alerta?'✓':'⚠'} ${esc(x.msg||'')}</div>`:''}
+      ${x?.status==='LENDO'?'<div class="small"><span class="spin sm"></span> Lendo…</div>':x?`<div class="small" style="color:${x.ok&&!x.alerta?'var(--ok)':'var(--bad)'}">${x.ok&&!x.alerta?'✓':ic8('alerta')} ${esc(x.msg||'')}</div>`:''}
       <label class="btn sm">${x?'Trocar foto':'Fotografar'}<input type="file" accept="image/*" capture="environment" data-compr="${t}" hidden></label></div>`; };
   return `<h3>Comprovantes</h3><div class="grid g2">${item('renda','Comprovante de renda')}${item('endereco','Comprovante de endereço')}</div>`;
 }
@@ -3677,7 +3786,7 @@ async function revisaoIA(v,docs){
 }
 function blocoVerificacoesExtra(v){
   const vd=v.verificacao?.vida, cp=v.verificacao?.comprovantes||{};
-  const linha=(t,ok,txt)=>`<div class="small">${ok===true?'✅':ok===false?'⚠️':'⬜'} <b>${t}:</b> ${esc(txt)}</div>`;
+  const linha=(t,ok,txt)=>`<div class="small">${ok===true?ic8('ok'):ok===false?ic8('alerta'):ic8('vazio')} <b>${t}:</b> ${esc(txt)}</div>`;
   return `<div class="mt">${linha('Prova de vida',vd?vd.ok:null,vd?(vd.ok?(vd.metodo==='IA'?'confirmada pela IA':'movimento do rosto confirmado'):'recusada'):'não feita (foto enviada por arquivo)')}
     ${linha('Comprovante de renda',cp.renda?(cp.renda.ok&&!cp.renda.alerta):null,cp.renda?cp.renda.msg:'não enviado')}
     ${linha('Comprovante de endereço',cp.endereco?(cp.endereco.ok&&!cp.endereco.alerta):null,cp.endereco?cp.endereco.msg:'não enviado')}</div>`;
@@ -3768,7 +3877,7 @@ const QUIZ=[
  ['O usado do cliente ainda está com a conta Google. Você:',['Aceita e remove depois','Pede para ele remover na sua frente antes de avaliar','Recusa qualquer usado'],1]];
 PAGES.treinamento = async () => {
   const t=S.me.treinamento;
-  $('#view').innerHTML=`<div class="card"><h2>Treinamento NexumCell</h2><p class="muted" style="margin-top:-6px">${t?.aprovado?`✅ Você foi aprovado(a) em ${fmtDT(t.em)} com ${t.nota}% de acertos.`:'Leia as lições e responda a prova. É preciso acertar 80% para começar a vender.'}</p>
+  $('#view').innerHTML=`<div class="card"><h2>Treinamento NexumCell</h2><p class="muted" style="margin-top:-6px">${t?.aprovado?`Você foi aprovado(a) em ${fmtDT(t.em)} com ${t.nota}% de acertos.`:'Leia as lições e responda a prova. É preciso acertar 80% para começar a vender.'}</p>
     ${TREINO.map(([ti,tx],i)=>`<div class="msg"><small>Lição ${i+1}</small><b>${esc(ti)}</b><br>${esc(tx)}</div>`).join('')}
     ${S.cfg.urlTreinamento?`<p><a class="btn" target="_blank" rel="noopener" href="${esc(S.cfg.urlTreinamento)}">Assistir aos vídeos do treinamento</a></p>`:''}</div>
   <div class="card mt"><h2>Prova</h2>${QUIZ.map(([q,ops],i)=>`<div class="mt"><b>${i+1}. ${esc(q)}</b>${ops.map((o,k)=>`<label class="check"><input type="radio" name="q${i}" value="${k}"> <span>${esc(o)}</span></label>`).join('')}</div>`).join('')}
@@ -3788,18 +3897,18 @@ function medalhasDe(vendas,avals,uid){
   const h=hoje(), mes=h.slice(0,7), sem=addDays(h,-7), conc=vendas.filter(v=>['ATIVA','QUITADA','RETOMADA'].includes(v.status)&&v.entradaPaga);
   const dt=v=>isoDate(new Date(v.entradaPaga.em)), meus=conc.filter(v=>v.vendedorUid===uid), mesV=meus.filter(v=>dt(v).startsWith(mes)), m=[];
   const porV={}; conc.filter(v=>dt(v)>=sem).forEach(v=>porV[v.vendedorUid]=(porV[v.vendedorUid]||0)+1); const top=Object.entries(porV).sort((a,b)=>b[1]-a[1])[0];
-  if(top&&top[0]===uid&&top[1]>0) m.push(['🏆','Vendedor da semana',`${top[1]} vendas em 7 dias`]);
-  const p1=mesV.filter(v=>(v.parcelas||[])[0]?.venc<h); if(mesV.length>=3&&p1.every(v=>v.parcelas[0].pago&&v.parcelas[0].pagoEm<=v.parcelas[0].venc)) m.push(['🛡️','Zero calote','clientes do mês pagaram a 1ª parcela em dia']);
-  if(mesV.filter(v=>(v.acessorios||[]).length).length>=3) m.push(['🎧','Rei dos acessórios',`${mesV.filter(v=>(v.acessorios||[]).length).length} vendas com acessório`]);
-  if(mesV.filter(v=>v.chip).length>=3) m.push(['📶','Rei do chip',`${mesV.filter(v=>v.chip).length} chips no mês`]);
-  const av=avals.filter(a=>meus.some(v=>v.id===a.vendaId)); if(av.length>=3&&av.reduce((s,a)=>s+a.nota,0)/av.length>=9) m.push(['⭐','Cliente feliz','média 9+ nas avaliações']);
+  if(top&&top[0]===uid&&top[1]>0) m.push([ic8('trofeu'),'Vendedor da semana',`${top[1]} vendas em 7 dias`]);
+  const p1=mesV.filter(v=>(v.parcelas||[])[0]?.venc<h); if(mesV.length>=3&&p1.every(v=>v.parcelas[0].pago&&v.parcelas[0].pagoEm<=v.parcelas[0].venc)) m.push([ic8('escudo'),'Zero calote','clientes do mês pagaram a 1ª parcela em dia']);
+  if(mesV.filter(v=>(v.acessorios||[]).length).length>=3) m.push([ic8('fone'),'Rei dos acessórios',`${mesV.filter(v=>(v.acessorios||[]).length).length} vendas com acessório`]);
+  if(mesV.filter(v=>v.chip).length>=3) m.push([ic8('sinal'),'Rei do chip',`${mesV.filter(v=>v.chip).length} chips no mês`]);
+  const av=avals.filter(a=>meus.some(v=>v.id===a.vendaId)); if(av.length>=3&&av.reduce((s,a)=>s+a.nota,0)/av.length>=9) m.push([ic8('estrela'),'Cliente feliz','média 9+ nas avaliações']);
   return m;
 }
 function desafioHtml(vendas,uid){
   const meta=+S.cfg.desafioMeta||0; if(!meta||!S.cfg.desafioTexto) return '';
   const sem=segundaDe(hoje()), qtd=vendas.filter(v=>['ATIVA','QUITADA'].includes(v.status)&&v.entradaPaga&&isoDate(new Date(v.entradaPaga.em))>=sem&&(!uid||v.vendedorUid===uid)).length;
-  return `<div class="card mt" style="border-color:#F3D98B;background:#FFFBEF"><b>🎯 Desafio da semana:</b> ${esc(S.cfg.desafioTexto)}${S.cfg.desafioPremio?` · Prêmio: <b>${esc(S.cfg.desafioPremio)}</b>`:''}
-    <div class="barra ${qtd>=meta?'ok':''}"><i style="width:${Math.min(100,qtd/meta*100)}%"></i></div><span class="small">${qtd} de ${meta} vendas${uid?'':' (todos)'}${qtd>=meta?' — conquistado! 🎉':''}</span></div>`;
+  return `<div class="card mt" style="border-color:#F3D98B;background:#FFFBEF"><b>${ic8('alvo')}Desafio da semana:</b> ${esc(S.cfg.desafioTexto)}${S.cfg.desafioPremio?` · Prêmio: <b>${esc(S.cfg.desafioPremio)}</b>`:''}
+    <div class="barra ${qtd>=meta?'ok':''}"><i style="width:${Math.min(100,qtd/meta*100)}%"></i></div><span class="small">${qtd} de ${meta} vendas${uid?'':' (todos)'}${qtd>=meta?' — conquistado!':''}</span></div>`;
 }
 async function blocoMedalhas(vendas){
   const avals=await DB.list('avaliacoes').catch(()=>[]), us=(await DB.list('users').catch(()=>[])).filter(u=>u.role==='VENDEDOR'&&u.ativo!==false);
@@ -3930,7 +4039,7 @@ async function enviarAcessoEmail(email,assunto,corpo){
   if(!servLigado()){ el.innerHTML='<span class="muted">Dica: com o servidor e o Brevo configurados, este e-mail sai sozinho.</span>'; return; }
   el.innerHTML='<span class="spin"></span> Enviando o e-mail automático…';
   try{ const r=await apiServ('avisos',{acao:'email',para:email,assunto,titulo:'Seu acesso à '+(S.cfg.empresa||'NexumCell'),texto:corpo});
-    el.innerHTML=`<span style="color:var(--ok)">✅ E-mail com o ID e a senha enviado para ${esc(email)}${r.simulado?' (simulado)':''}.</span>`; }
+    el.innerHTML=`<span style="color:var(--ok)">${ic8('ok')}E-mail com o ID e a senha enviado para ${esc(email)}${r.simulado?' (simulado)':''}.</span>`; }
   catch(e){ el.innerHTML=`<span style="color:var(--bad)">O e-mail automático falhou (${esc(e.message)}). Use os botões abaixo.</span>`; }
 }
 
@@ -3999,10 +4108,10 @@ async function blocoResumo(){
   if(!can('DONO')) return '';
   const h=hoje(), ontem=addDays(h,-1);
   const r=await DB.get('notificacoes','resumo-'+h).catch(()=>null)||await DB.get('notificacoes','resumo-'+ontem).catch(()=>null);
-  if(!r) return `<div class="card mb"><div class="row" style="justify-content:space-between"><div><b>🌙 Resumo do dia</b><br><span class="small muted">Todo dia às 19h o servidor manda o resumo das vendas, recebimentos e atrasos ${S.cfg.resumoEmail!=='nao'?'por e-mail ':''}e aparece aqui.</span></div>
+  if(!r) return `<div class="card mb"><div class="row" style="justify-content:space-between"><div><b>${ic8('lua')}Resumo do dia</b><br><span class="small muted">Todo dia às 19h o servidor manda o resumo das vendas, recebimentos e atrasos ${S.cfg.resumoEmail!=='nao'?'por e-mail ':''}e aparece aqui.</span></div>
     <button class="btn sm" data-act="rodarRotina" data-q="noite">Gerar o resumo agora</button></div></div>`;
   const n=r.numeros||{};
-  return `<div class="card mb" style="border-color:#C9D6F2;background:#F6F9FF"><div class="row" style="justify-content:space-between"><b>🌙 ${esc(r.titulo)}</b><span class="small muted">${fmtDT(r.em)}</span></div>
+  return `<div class="card mb" style="border-color:#C9D6F2;background:#F6F9FF"><div class="row" style="justify-content:space-between"><b>${ic8('lua')}${esc(r.titulo)}</b><span class="small muted">${fmtDT(r.em)}</span></div>
     <div class="kpis mt" style="margin-bottom:0"><div class="kpi"><small>Vendas</small><b>${n.vendas??'-'}</b><span>entradas ${brl(n.entradas||0)}</span></div><div class="kpi"><small>Parcelas recebidas</small><b style="color:var(--ok)">${brl(n.recebido||0)}</b><span>${n.parcelas||0} parcela(s)</span></div>
     <div class="kpi"><small>Em atraso</small><b style="color:var(--bad)">${n.atrasados||0}</b><span>${brl(n.atrasoValor||0)}</span></div><div class="kpi"><small>Esperando análise</small><b>${n.analise||0}</b><span>propostas</span></div></div>
     <div class="row mt"><button class="btn sm" data-act="rodarRotina" data-q="noite">Atualizar agora</button></div></div>`;
@@ -4024,7 +4133,7 @@ function vipDe(hist,nota){
 const jurosVip = (base,vip) => { const d=+(vip?.descontoJuros)||0; return d<=base?base-d:0; };
 function vipHtml(vip){
   if(!vip) return '';
-  return `<div class="msg mb" style="border-color:#F3D98B;background:#FFFBEF"><b>${vip.nivel==='Ouro'?'🥇':'🥈'} Cliente VIP ${vip.nivel}</b> · ${vip.quitados} contrato(s) quitado(s), ${vip.emDia} parcela(s) paga(s) em dia.${vip.descontoJuros?` Ao aprovar, os juros desta compra caem <b>${vip.descontoJuros} pontos</b> (benefício do programa VIP).`:''}</div>`;
+  return `<div class="msg mb" style="border-color:#F3D98B;background:#FFFBEF"><b>${vip.nivel==='Ouro'?ic8('medalha ouro'):ic8('medalha prata')} Cliente VIP ${vip.nivel}</b> · ${vip.quitados} contrato(s) quitado(s), ${vip.emDia} parcela(s) paga(s) em dia.${vip.descontoJuros?` Ao aprovar, os juros desta compra caem <b>${vip.descontoJuros} pontos</b> (benefício do programa VIP).`:''}</div>`;
 }
 async function vipDaVenda(v){
   const hist=(await DB.list('vendas',[['clienteCpf','==',v.clienteCpf]]).catch(()=>[])).filter(x=>x.id!==v.id);
@@ -4034,10 +4143,10 @@ function blocoVip(vendas){
   const porCpf={}; vendas.forEach(v=>{ if(v.clienteCpf) (porCpf[v.clienteCpf]=porCpf[v.clienteCpf]||[]).push(v); });
   const vips=Object.values(porCpf).map(h=>{ const nota=notaCliente(h,h[0].cliente?.renda||0), vip=vipDe(h,nota); return vip?{vip,v:h.sort((a,b)=>(b.criadoEm||0)-(a.criadoEm||0))[0],ativo:h.some(x=>['ATIVA','INSTALANDO','ANALISE','APROVADA'].includes(x.status))}:null; }).filter(Boolean);
   const livres=vips.filter(x=>!x.ativo).sort((a,b)=>(a.vip.nivel==='Ouro'?0:1)-(b.vip.nivel==='Ouro'?0:1));
-  const msg=x=>`Olá, ${primeiroNome(x.v.clienteNome)}! Aqui é da ${S.cfg.empresa}. Você é cliente VIP ${x.vip.nivel} 🎉${x.vip.descontoJuros?` e tem juros ${x.vip.descontoJuros} pontos menores`:''} na sua próxima compra. Que tal trocar de celular? Passe na loja!`;
+  const msg=x=>`Olá, ${primeiroNome(x.v.clienteNome)}! Aqui é da ${S.cfg.empresa}. Você é cliente VIP ${x.vip.nivel} ${x.vip.descontoJuros?` e tem juros ${x.vip.descontoJuros} pontos menores`:''} na sua próxima compra. Que tal trocar de celular? Passe na loja!`;
   return `<div class="card tablewrap mt"><h2 style="padding:16px 16px 0">Programa cliente VIP</h2><p class="small muted" style="padding:0 16px;margin:0">Ouro: nota alta e já quitou um contrato (ou ${+S.cfg.vipOuroParcelas||6}+ parcelas em dia) — juros ${+S.cfg.vipOuroJuros||0} pontos menores. Prata: ${+S.cfg.vipPrataJuros||0} pontos menores. ${vips.filter(x=>x.vip.nivel==='Ouro').length} Ouro · ${vips.filter(x=>x.vip.nivel==='Prata').length} Prata.</p>
     <table><tr><th>Cliente</th><th>Nível</th><th>Histórico</th><th></th></tr>${livres.slice(0,15).map(x=>{ const tel=(x.v.cliente?.telefones||[])[0]||'';
-      return `<tr><td><b>${esc(x.v.clienteNome)}</b><br><span class="small muted">${esc(x.v.lojaNome||'')}</span></td><td>${badge((x.vip.nivel==='Ouro'?'🥇 ':'🥈 ')+x.vip.nivel,x.vip.nivel==='Ouro'?'amber':'gray')}</td><td class="small">${x.vip.quitados} quitado(s) · ${x.vip.emDia} em dia</td>
+      return `<tr><td><b>${esc(x.v.clienteNome)}</b><br><span class="small muted">${esc(x.v.lojaNome||'')}</span></td><td>${badge((x.vip.nivel==='Ouro'?'':'')+x.vip.nivel,x.vip.nivel==='Ouro'?'amber':'gray')}</td><td class="small">${x.vip.quitados} quitado(s) · ${x.vip.emDia} em dia</td>
       <td class="right">${tel?`<a class="btn sm green" target="_blank" rel="noopener" href="https://wa.me/${telWa(tel)}?text=${encodeURIComponent(msg(x))}">Chamar para nova compra</a>`:''}</td></tr>`; }).join('')||'<tr><td colspan="4" class="empty">Nenhum cliente VIP sem contrato aberto agora</td></tr>'}</table></div>`;
 }
 
@@ -4246,8 +4355,8 @@ async function novoTokenWebhook(){
 async function testarAsaas(btn){
   btn.disabled=true; $('#asRes').innerHTML='<span class="spin"></span> Testando…';
   try{ const r=DEMO?{ok:true,ambiente:S.cfg.asaasInfo?.ambiente||'sandbox',conta:'Conta de demonstração'}:await apiServ('avisos',{acao:'testarAsaas'});
-    $('#asRes').innerHTML=r.ok?`<div class="msg" style="border-color:#BFE3CC">✅ Chave funcionando · ${r.ambiente==='producao'?'PRODUÇÃO':'Testes (sandbox)'}${r.conta?' · conta '+esc(r.conta):''}</div>`
-      :`<div class="warn">❌ ${esc(r.erro||'falhou')}${/invalid_environment|ambiente/.test(r.erro||'')?'<br>A chave é de um ambiente e o seletor está no outro: troque o Ambiente e salve de novo.':''}</div>`; }
+    $('#asRes').innerHTML=r.ok?`<div class="msg" style="border-color:#BFE3CC">${ic8('ok')}Chave funcionando · ${r.ambiente==='producao'?'PRODUÇÃO':'Testes (sandbox)'}${r.conta?' · conta '+esc(r.conta):''}</div>`
+      :`<div class="warn">${ic8('erro')}${esc(r.erro||'falhou')}${/invalid_environment|ambiente/.test(r.erro||'')?'<br>A chave é de um ambiente e o seletor está no outro: troque o Ambiente e salve de novo.':''}</div>`; }
   catch(e){ $('#asRes').innerHTML=`<div class="warn">${esc(e.message)}</div>`; }
   btn.disabled=false;
 }
@@ -4650,7 +4759,7 @@ function apCard(a){
   const ativo=a.status==='ATIVO'&&!a.quitado;
   const gerencia=can('DONO','SUPORTE','FINANCEIRO');
   return `<div class="card ap"><div>
-    <div class="row"><b style="font-size:15px">${esc(a.marca+' '+a.modelo)}</b>${badge(st,cor)}${a.modo!=='AUTO'&&ativo?badge(a.modo==='TRAVAR'?'Trava manual':'Liberação manual','navy'):''}${imeiDiverge?badge('IMEI diferente do contrato!','red'):''}${foraDoPais(a)?badge('🌎 '+foraDoPais(a)+(a.foraDesde?' há '+Math.max(0,Math.round((Date.now()-a.foraDesde)/86400000))+' dia(s)':''),'amber'):''}</div>
+    <div class="row"><b style="font-size:15px">${esc(a.marca+' '+a.modelo)}</b>${badge(st,cor)}${a.modo!=='AUTO'&&ativo?badge(a.modo==='TRAVAR'?'Trava manual':'Liberação manual','navy'):''}${imeiDiverge?badge('IMEI diferente do contrato!','red'):''}${foraDoPais(a)?badge(''+foraDoPais(a)+(a.foraDesde?' há '+Math.max(0,Math.round((Date.now()-a.foraDesde)/86400000))+' dia(s)':''),'amber'):''}</div>
     <div class="small muted mt" style="margin-top:4px">IMEI <span class="mono">${esc(a.imei)}</span> · chave <span class="mono">${chaveTrava(a.id)}</span> · contrato <a href="#" data-act="verVenda" data-id="${a.vendaId}">nº ${a.vendaNumero}</a> · ${esc(a.clienteNome)} · ${esc(a.lojaNome)}</div>
     <div class="small mt" style="margin-top:6px">Regra: <b>${esc(av.motivo)}</b>${ck.em?` · último contato <b>${relT(ck.em)}</b> (bateria ${ck.bateria??'—'}%, Android ${esc(ck.android||'—')}, app ${esc(ck.versao||'—')})`:''}
       ${reportDiverge?`<br><span style="color:var(--amber)">O aparelho ainda está ${ck.travado?'travado':'liberado'} — muda no próximo contato.</span>`:''}${ck.imei&&imeiDiverge?`<br><span style="color:var(--red)">Aparelho informou IMEI ${esc(ck.imei)}.</span>`:''}</div>
@@ -4891,7 +5000,7 @@ PAGES.config = async () => {
   <div class="card mt"><h2>Vídeos de instalação da trava</h2><p class="hint" style="margin-top:-6px">Link do YouTube ou de um arquivo .mp4 por marca. Em branco, o vendedor vê o passo a passo animado.</p>
     <div class="grid g4 mt">${MARCAS.map(m=>`<label>${m}<input data-video="${m}" value="${esc((c.videos||{})[m]||'')}" placeholder="https://youtu.be/..."></label>`).join('')}</div></div>
   <div class="card mt"><h2>Trava</h2><div class="grid g4">
-    ${f('etapaParcialDias','Limitar funções (redes sociais) com X dias de atraso','number','min="1"')}${f('etapaTotalDias','Bloqueio total com X dias de atraso','number','min="1"')}<label>Liberação de confiança (24 h, 1 vez por mês)<select data-cfg="confiancaMensal"><option value="sim" ${c.confiancaMensal!=='nao'?'selected':''}>Permitir</option><option value="nao" ${c.confiancaMensal==='nao'?'selected':''}>Não permitir</option></select></label>${f('appsParcial','Apps extras bloqueados na etapa parcial (pacotes separados por vírgula)')}${f('bonusIndicacao','Bônus por indicação de amigo (R$ de desconto na parcela)','number','step="0.01"')}${f('pontosPorParcela','Pontos por parcela paga em dia','number','min="0"')}${f('pontosValor','Valor de 100 pontos (R$)','number','step="0.01"')}${f('limiteDescontoPct','Desconto máximo sem aprovação do dono (%)','number','step="0.5"')}${f('urlPonto','Link do ponto no NEXUM RH')}${f('usadoMaxPct','Usado na entrada: máximo (% do aparelho novo)','number')}${f('protecaoMensal','Proteção NexumCell (R$ por parcela, 0 = desligada)','number','step="0.01"')}${f('protecaoCobertura','O que a proteção cobre')}${f('chipComissoes','Comissão de chip (Tipo:R$, separados por vírgula)')}${f('entradaSemTravaPct','Entrada mínima de produtos sem trava (%)','number')}<label>Treinamento obrigatório para vendedor novo<select data-cfg="treinamentoObrigatorio"><option value="sim" ${c.treinamentoObrigatorio!=='nao'?'selected':''}>Sim</option><option value="nao" ${c.treinamentoObrigatorio==='nao'?'selected':''}>Não</option></select></label>${f('urlTreinamento','Link dos vídeos de treinamento (ELEVARE, YouTube…)')}${f('desafioTexto','Desafio da semana (texto)')}${f('desafioMeta','Desafio: vendas na semana','number')}${f('desafioPremio','Desafio: prêmio')}${f('horaAbre','Loja abre às','time')}${f('horaFecha','Loja fecha às','time')}${f('maxDiasOffline','Trava se ficar X dias sem internet','number','min="1"')}${f('telefoneSuporte','Telefone do suporte')}${f('frpContas','IDs das contas Google de proteção (FRP) — o ID numérico, não o e-mail')}${f('knoxChave','Chave de licença Knox (KPE) — opcional, só se usar o Samsung Knox')}<div class="row mt" style="grid-column:1/-1"><button class="btn sm" data-act="pegarIdGoogle">Pegar o ID da conta Google da loja</button><span class="small muted" id="frpMsg">Proteção contra formatação: depois de um reset, o celular só passa da primeira tela com esta conta.</span></div><p class="hint" style="grid-column:1/-1">🔒 <b>Proteção contra restauração de fábrica:</b> com um ID aqui, se o cliente zerar o aparelho (QR ou computador), ele só volta a funcionar entrando com a conta Google da loja. Para pegar o ID: entre no Chrome com a conta Google da loja, abra <a href="https://developers.google.com/people/api/rest/v1/people/get" target="_blank" rel="noopener">esta página do Google</a>, em “Try it” coloque <b>resourceName</b> = <span class="mono">people/me</span> e <b>personFields</b> = <span class="mono">names</span>, clique em Execute e copie o número que aparece em <span class="mono">"resourceName": "people/<b>123456…</b>"</span>. Vários IDs: separe por vírgula. Use uma conta só da loja, com senha guardada com segurança.</p>
+    ${f('etapaParcialDias','Limitar funções (redes sociais) com X dias de atraso','number','min="1"')}${f('etapaTotalDias','Bloqueio total com X dias de atraso','number','min="1"')}<label>Liberação de confiança (24 h, 1 vez por mês)<select data-cfg="confiancaMensal"><option value="sim" ${c.confiancaMensal!=='nao'?'selected':''}>Permitir</option><option value="nao" ${c.confiancaMensal==='nao'?'selected':''}>Não permitir</option></select></label>${f('appsParcial','Apps extras bloqueados na etapa parcial (pacotes separados por vírgula)')}${f('bonusIndicacao','Bônus por indicação de amigo (R$ de desconto na parcela)','number','step="0.01"')}${f('pontosPorParcela','Pontos por parcela paga em dia','number','min="0"')}${f('pontosValor','Valor de 100 pontos (R$)','number','step="0.01"')}${f('limiteDescontoPct','Desconto máximo sem aprovação do dono (%)','number','step="0.5"')}${f('urlPonto','Link do ponto no NEXUM RH')}${f('usadoMaxPct','Usado na entrada: máximo (% do aparelho novo)','number')}${f('protecaoMensal','Proteção NexumCell (R$ por parcela, 0 = desligada)','number','step="0.01"')}${f('protecaoCobertura','O que a proteção cobre')}${f('chipComissoes','Comissão de chip (Tipo:R$, separados por vírgula)')}${f('entradaSemTravaPct','Entrada mínima de produtos sem trava (%)','number')}<label>Treinamento obrigatório para vendedor novo<select data-cfg="treinamentoObrigatorio"><option value="sim" ${c.treinamentoObrigatorio!=='nao'?'selected':''}>Sim</option><option value="nao" ${c.treinamentoObrigatorio==='nao'?'selected':''}>Não</option></select></label>${f('urlTreinamento','Link dos vídeos de treinamento (ELEVARE, YouTube…)')}${f('desafioTexto','Desafio da semana (texto)')}${f('desafioMeta','Desafio: vendas na semana','number')}${f('desafioPremio','Desafio: prêmio')}${f('horaAbre','Loja abre às','time')}${f('horaFecha','Loja fecha às','time')}${f('maxDiasOffline','Trava se ficar X dias sem internet','number','min="1"')}${f('telefoneSuporte','Telefone do suporte')}${f('frpContas','IDs das contas Google de proteção (FRP) — o ID numérico, não o e-mail')}${f('knoxChave','Chave de licença Knox (KPE) — opcional, só se usar o Samsung Knox')}<div class="row mt" style="grid-column:1/-1"><button class="btn sm" data-act="pegarIdGoogle">Pegar o ID da conta Google da loja</button><span class="small muted" id="frpMsg">Proteção contra formatação: depois de um reset, o celular só passa da primeira tela com esta conta.</span></div><p class="hint" style="grid-column:1/-1">${ic8('cadeado')}<b>Proteção contra restauração de fábrica:</b> com um ID aqui, se o cliente zerar o aparelho (QR ou computador), ele só volta a funcionar entrando com a conta Google da loja. Para pegar o ID: entre no Chrome com a conta Google da loja, abra <a href="https://developers.google.com/people/api/rest/v1/people/get" target="_blank" rel="noopener">esta página do Google</a>, em “Try it” coloque <b>resourceName</b> = <span class="mono">people/me</span> e <b>personFields</b> = <span class="mono">names</span>, clique em Execute e copie o número que aparece em <span class="mono">"resourceName": "people/<b>123456…</b>"</span>. Vários IDs: separe por vírgula. Use uma conta só da loja, com senha guardada com segurança.</p>
   </div><label class="mt">Mensagem padrão na tela de bloqueio<textarea data-cfg="mensagemTrava" rows="2">${esc(c.mensagemTrava)}</textarea></label>
   <p class="small muted">Alterações de tolerância, mensagem e FRP valem para os próximos contratos. Para contratos existentes, altere pelo aparelho (Mensagem) ou peça ao suporte.</p></div>
   <div class="card mt"><h2>Instalação do app (QR code)</h2><div class="grid g2">
@@ -5049,10 +5158,10 @@ Object.assign(ACT,{
 { const _p=PAGES.painel; PAGES.painel=async()=>{ await _p(); if(!can('DONO')) return; const h=await blocoResumo(); if(h&&$('#view')) $('#view').insertAdjacentHTML('afterbegin',h); }; }
 { const _r=PAGES.relatorios; PAGES.relatorios=async()=>{ await _r(); const vw=$('#view'); if(!vw) return;
   const bt=vw.querySelector('[data-act="csvContador"]'); if(bt&&servLigado()) bt.insertAdjacentHTML('afterend',`<button class="btn" data-act="emailContador">Enviar ao contador por e-mail</button>`);
-  if(S.cfg.splitComissao==='sim') vw.insertAdjacentHTML('afterbegin','<div class="msg mb small">💸 Comissão paga por <b>split no Asaas</b>: cai direto na conta do vendedor que tem Wallet ID cadastrado (Equipe → Comissão) quando o cliente paga a parcela. Os valores abaixo servem de conferência.</div>');
+  if(S.cfg.splitComissao==='sim') vw.insertAdjacentHTML('afterbegin','<div class="msg mb small">'+ic8('dinheiro')+'Comissão paga por <b>split no Asaas</b>: cai direto na conta do vendedor que tem Wallet ID cadastrado (Equipe → Comissão) quando o cliente paga a parcela. Os valores abaixo servem de conferência.</div>');
   if(can('DONO','FINANCEIRO')) vw.insertAdjacentHTML('beforeend',blocoVip(await loadVendas())); }; }
 { const _e=PAGES.equipe; PAGES.equipe=async()=>{ await _e(); if(!can('DONO')) return;
-  const us=await DB.list('users'); document.querySelectorAll('#view [data-act="toggleUser"]').forEach(b=>{ const u=us.find(x=>x.id===b.dataset.id); if(u&&['VENDEDOR','GERENTE'].includes(u.role)) b.insertAdjacentHTML('beforebegin',`<button class="btn sm" data-act="editarComissao" data-id="${u.id}">${u.asaasWalletId?'💸 ':''}Comissão</button> `); }); }; }
+  const us=await DB.list('users'); document.querySelectorAll('#view [data-act="toggleUser"]').forEach(b=>{ const u=us.find(x=>x.id===b.dataset.id); if(u&&['VENDEDOR','GERENTE'].includes(u.role)) b.insertAdjacentHTML('beforebegin',`<button class="btn sm" data-act="editarComissao" data-id="${u.id}">${u.asaasWalletId?ic8('dinheiro')+' ':''}Comissão</button> `); }); }; }
 { const _c=PAGES.config; PAGES.config=async()=>{ await _c(); const c=S.cfg, vw=$('#view'); if(!vw) return;
   const f=(k,l,t='text',x='')=>`<label>${l}<input data-cfg="${k}" type="${t}" value="${esc(c[k]??'')}" ${x}></label>`;
   const sel=(k,l,ops,pad)=>`<label>${l}<select data-cfg="${k}">${ops.map(([v,t])=>`<option value="${v}" ${(c[k]??pad)===v?'selected':''}>${t}</option>`).join('')}</select></label>`;
@@ -5254,7 +5363,7 @@ async function aprovarLoja(id){
       let cob='';
       if(feitos.length&&servLigado()&&(filial||cobrar)){ try{ const r=await apiServ('saas',{acao:filial?'atualizar':'assinar',empresaId}); cob=r.semAssinatura||!r.valor?'':`Cobrança mensal: ${brl(r.valor)}${r.vencimento?` (1º vencimento ${fmtD(r.vencimento)})`:''}.`; }catch(e){ cob='Não consegui gerar a cobrança no Asaas: '+e.message+'. Use “Gerar cobrança mensal” depois.'; } }
       closeModal();
-      openModal(`<h2>${feitos.length?'Aprovado ✅':'Nada aprovado'}</h2>${feitos.length?`<p>Logins criados e enviados por e-mail:</p><ul>${feitos.map(x=>`<li class="mono small">${esc(x)}</li>`).join('')}</ul>`:''}${erros.length?`<div class="warn">${erros.map(esc).join('<br>')}</div>`:''}${cob?`<p class="small">${esc(cob)}</p>`:''}`);
+      openModal(`<h2>${feitos.length?'Aprovado':'Nada aprovado'}</h2>${feitos.length?`<p>Logins criados e enviados por e-mail:</p><ul>${feitos.map(x=>`<li class="mono small">${esc(x)}</li>`).join('')}</ul>`:''}${erros.length?`<div class="warn">${erros.map(esc).join('<br>')}</div>`:''}${cob?`<p class="small">${esc(cob)}</p>`:''}`);
       render();
     }catch(e){ toast(e.message,'err'); b.disabled=false; b.textContent='Aprovar e enviar os logins'; }
   };
@@ -5340,7 +5449,7 @@ async function pessoasLoja(lojaId){
     <div class="tablewrap"><table><tr><th>Nome</th><th>ID</th><th>Perfil</th><th>E-mail</th><th>Situação</th><th></th></tr>
     ${us.map(u=>`<tr><td><b>${esc(u.nome)}</b>${u.atualizacaoPedida?'<br><span class="badge b-amber">atualização pedida</span>':''}</td><td class="mono">${esc(u.codigo||'')}</td><td>${esc(ROLES[u.role])}</td><td class="small">${esc(u.email)}</td>
       <td>${l.bloqueada?badge('Loja bloqueada','red'):u.ativo?badge('Ativo','green'):badge(u.bloqueadoPeloDono?'Bloqueado':'Inativo',u.bloqueadoPeloDono?'red':'gray')}${u.motivoBloqueio&&u.bloqueadoPeloDono?`<div class="small muted">${esc(u.motivoBloqueio)}</div>`:''}</td>
-      <td class="right"><button class="btn sm" data-act="reenviarAcesso" data-id="${u.id}">Reenviar login</button> <button class="btn sm" data-act="senhaPadrao" data-id="${u.id}">Senha provisória</button> <button class="btn sm" data-act="editarComissao" data-id="${u.id}">${u.asaasWalletId?'💸 ':''}Comissão</button> ${u.ativo?`<button class="btn sm" style="color:var(--bad)" data-act="bloquearPessoa" data-id="${u.id}">Bloquear</button>`:`<button class="btn sm" data-act="desbloquearPessoa" data-id="${u.id}">Desbloquear</button>`}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">Ninguém</td></tr>'}</table></div>`,true);
+      <td class="right"><button class="btn sm" data-act="reenviarAcesso" data-id="${u.id}">Reenviar login</button> <button class="btn sm" data-act="senhaPadrao" data-id="${u.id}">Senha provisória</button> <button class="btn sm" data-act="editarComissao" data-id="${u.id}">${u.asaasWalletId?ic8('dinheiro')+' ':''}Comissão</button> ${u.ativo?`<button class="btn sm" style="color:var(--bad)" data-act="bloquearPessoa" data-id="${u.id}">Bloquear</button>`:`<button class="btn sm" data-act="desbloquearPessoa" data-id="${u.id}">Desbloquear</button>`}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">Ninguém</td></tr>'}</table></div>`,true);
 }
 /* Reenviar login: manda o ID e um e-mail de redefinição de senha (recadastra o acesso). */
 async function senhaPadrao(uid,btn){
@@ -5545,7 +5654,7 @@ PAGES.comissoes = async () => {
     return {l,dev,pago:r2(p.reduce((a,x)=>a+(+x.valor||0),0)),conf:r2(p.filter(x=>x.confirmado).reduce((a,x)=>a+(+x.valor||0),0)),semCompr:p.filter(x=>!x.confirmado&&!x.contestado).length,cont:p.filter(x=>x.contestado).length,v,p}; });
   const alertas=pg.filter(p=>p.contestado);
   $('#view').innerHTML=head+`<p class="muted" style="margin-top:-4px">Quem paga a comissão dos vendedores é o gerente de cada loja. O vendedor assina o recibo no portal dele. Aqui você confere o que era devido, o que foi pago e o que já tem recibo assinado.</p>
-  ${alertas.length?`<div class="msg mb" style="border-color:var(--bad)"><b>⚠️ ${alertas.length} pagamento(s) com problema</b> (o vendedor diz que não recebeu). Veja abaixo.</div>`:''}
+  ${alertas.length?`<div class="msg mb" style="border-color:var(--bad)"><b>${ic8('alerta')}${alertas.length} pagamento(s) com problema</b> (o vendedor diz que não recebeu). Veja abaixo.</div>`:''}
   <div class="card tablewrap"><table><tr><th>Loja</th><th>Comissão devida</th><th>Pago pelo gerente</th><th>Com recibo assinado</th><th>Saldo</th><th>Problemas</th><th></th></tr>
   ${linhas.map(x=>{ const sal=r2(x.dev-x.pago); return `<tr><td><b>${esc(x.l.nome)}</b>${x.l.bloqueada?' '+badge('bloqueada','red'):''}</td><td>${brl(x.dev)}</td><td>${brl(x.pago)}</td><td>${brl(x.conf)}</td><td>${sal>0.009?`<b style="color:var(--bad)">${brl(sal)}</b>`:badge('em dia','green')}</td>
     <td>${x.semCompr?badge(x.semCompr+' aguardando assinatura','amber')+' ':''}${x.cont?badge(x.cont+' contestado(s)','red'):''}${!x.semCompr&&!x.cont?'<span class="muted">—</span>':''}</td><td class="right"><button class="btn sm" data-act="comLoja" data-id="${x.l.id}">Detalhar</button></td></tr>`; }).join('')||'<tr><td colspan="7" class="empty">Nenhuma loja</td></tr>'}</table></div>
@@ -5657,7 +5766,7 @@ function telaCredenciamento(){
       const serv=String(window.NEXUMCELL_SERVIDOR||'').replace(/\/$/,'');
       if(DEMO||!serv.startsWith('https://')){ demoInit(false); fb=null; await DB.set('solicitacoesLoja','cnpj_'+onlyDig(d.cnpj),{...d,acao:undefined,cnpj:onlyDig(d.cnpj),respCpf:onlyDig(d.respCpf),telefone:onlyDig(d.telefone),respTelefone:onlyDig(d.respTelefone),respEmail:d.respEmail.trim().toLowerCase(),status:'PENDENTE',criadoEm:Date.now()}); }
       else { const r=await fetch(serv+'/api/credenciamento',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}); const j=await r.json().catch(()=>({})); if(!r.ok) throw new Error(j.erro||('Erro '+r.status)); }
-      $('#credPg').innerHTML=`<div class="card"><h1 style="margin-top:0">Pedido enviado ✅</h1><p>Recebemos o pedido da <b>${esc(d.fantasia)}</b>. A ${MARCA} vai analisar e, se aprovado, o ID e a senha do Portal do Gerente chegam em <b>${esc(d.respEmail)}</b>.</p><p class="muted">Depois de entrar, cadastre os seus vendedores em Equipe. A ${MARCA} aprova cada um e manda o acesso por e-mail.</p></div>`;
+      $('#credPg').innerHTML=`<div class="card"><h1 style="margin-top:0">Pedido enviado</h1><p>Recebemos o pedido da <b>${esc(d.fantasia)}</b>. A ${MARCA} vai analisar e, se aprovado, o ID e a senha do Portal do Gerente chegam em <b>${esc(d.respEmail)}</b>.</p><p class="muted">Depois de entrar, cadastre os seus vendedores em Equipe. A ${MARCA} aprova cada um e manda o acesso por e-mail.</p></div>`;
     }catch(err){ msg.textContent=err.message; btn.disabled=false; }
   });
   return true;
@@ -5925,9 +6034,9 @@ const AT_ST={BOT:'Com o assistente',HUMANO:'Com o atendente',CONCLUIDO:'Concluí
 const CH={id:null,doc:null,unsub:null,tela:'inicio',dig:false};
 const atHora=t=>new Date(t).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
 const atMsg=(de,t,botoes)=>({de,t:String(t).slice(0,3000),em:Date.now(),por:de==='user'?S.me.nome:de==='atendente'?S.me.nome:'',...(botoes?{botoes}:{})});
-const MENU_AT=[{id:'faturas',t:'💳 Faturas'},{id:'bloqueado',t:'🔒 Aparelho bloqueado'},{id:'cadastro',t:'📝 Alterações cadastrais'},{id:'suporte',t:'💬 Suporte'},
-  {id:'proposta',t:'📊 Situação da proposta'},{id:'quitacao',t:'🧾 Valor para quitar'},{id:'contrato',t:'📄 2ª via do contrato'},{id:'trava',t:'📲 Instalar a trava'},
-  {id:'acordo',t:'🤝 Renegociar / acordo'},{id:'cancelar',t:'❌ Cancelar venda'},{id:'comissao',t:'💰 Minha comissão'},{id:'erro',t:'⚠️ Erro no sistema'}];
+const MENU_AT=[{id:'faturas',t:'Faturas'},{id:'bloqueado',t:'Aparelho bloqueado'},{id:'cadastro',t:'Alterações cadastrais'},{id:'suporte',t:'Suporte'},
+  {id:'proposta',t:'Situação da proposta'},{id:'quitacao',t:'Valor para quitar'},{id:'contrato',t:'2ª via do contrato'},{id:'trava',t:'Instalar a trava'},
+  {id:'acordo',t:'Renegociar / acordo'},{id:'cancelar',t:'Cancelar venda'},{id:'comissao',t:'Minha comissão'},{id:'erro',t:'Erro no sistema'}];
 const AT_CAT={faturas:'Faturas',bloqueado:'Aparelho bloqueado',cadastro:'Alterações cadastrais',proposta:'Situação da proposta',quitacao:'Quitação',contrato:'2ª via do contrato',acordo:'Renegociação',cancelar:'Cancelamento de venda'};
 const BUSCA_AT=Object.keys(AT_CAT);
 const horarioAtendimento=()=>{ const ini=+(S.cfg.atendHoraIni??8), fim=+(S.cfg.atendHoraFim??20), h=+new Intl.DateTimeFormat('en-GB',{timeZone:'America/Sao_Paulo',hour:'2-digit',hour12:false}).format(new Date()), dom=new Date().getDay()===0&&S.cfg.atendDomingo!=='sim'; return {ini,fim,aberto:!dom&&h>=ini&&h<fim}; };
@@ -6013,7 +6122,7 @@ async function atAbrir(id){ CH.id=id; CH.tela='chat'; CH.doc=await DB.get('atend
 async function atNovo(){
   const protocolo=await novoProtocolo(), agora=Date.now();
   const d={protocolo,abertoPor:S.me.uid,nome:S.me.nome,role:S.me.role,lojaId:S.me.lojaId||'',lojaNome:lojaNome(S.me.lojaId),status:'BOT',categoria:'',fluxo:{},criadoEm:agora,atualizadoEm:agora,naoLidoSuporte:false,naoLidoUser:false,
-    msgs:[atMsg('bot',`Olá, ${primeiroNome(S.me.nome)}! Seja bem-vindo(a) ao atendimento da ${MARCA}. 😊\nSeu protocolo é ${protocolo}.\n\nComo posso ajudar?`,MENU_AT)]};
+    msgs:[atMsg('bot',`Olá, ${primeiroNome(S.me.nome)}! Seja bem-vindo(a) ao atendimento da ${MARCA}. \nSeu protocolo é ${protocolo}.\n\nComo posso ajudar?`,MENU_AT)]};
   const id=await DB.add('atendimentos',d); CH.id=id; CH.doc={id,...d}; CH.tela='chat'; atOuvir(id); atRender();
   setTimeout(()=>$('#atT')?.focus(),50);
 }
@@ -6041,14 +6150,14 @@ async function atBotao(id,rotulo){
   await atUser(rotulo.replace(/^\W+\s*/,''));
   if(id==='menu') return atBot('Certo! Sobre o que você quer falar?',MENU_AT,{fluxo:{}});
   if(BUSCA_AT.includes(id)) return atBot('Informe o **CPF do cliente** ou o **número do contrato**.',VOLTAR,{categoria:AT_CAT[id],fluxo:{passo:id}});
-  if(id==='trava') return atBot('Para instalar a trava:\n1. O celular precisa estar restaurado de fábrica (sem conta Google).\n2. Na tela de boas-vindas, toque 6 vezes no mesmo lugar vazio da tela: abre o leitor de QR.\n3. Leia o QR code que aparece na venda (passo “Trava”).\n4. Conecte no Wi-Fi e aguarde: o celular baixa e instala o app sozinho.\n5. A tela da venda confirma quando a trava estiver ativa.\n\nSe o leitor não abrir: confira se o celular foi mesmo restaurado e se é Android 7 ou mais novo.',[{id:'resolvido',t:'✅ Resolveu'},{id:'trava_erro',t:'Deu erro'},...VOLTAR],{categoria:'Instalação da trava',fluxo:{passo:'trava'}});
+  if(id==='trava') return atBot('Para instalar a trava:\n1. O celular precisa estar restaurado de fábrica (sem conta Google).\n2. Na tela de boas-vindas, toque 6 vezes no mesmo lugar vazio da tela: abre o leitor de QR.\n3. Leia o QR code que aparece na venda (passo “Trava”).\n4. Conecte no Wi-Fi e aguarde: o celular baixa e instala o app sozinho.\n5. A tela da venda confirma quando a trava estiver ativa.\n\nSe o leitor não abrir: confira se o celular foi mesmo restaurado e se é Android 7 ou mais novo.',[{id:'resolvido',t:'Resolveu'},{id:'trava_erro',t:'Deu erro'},...VOLTAR],{categoria:'Instalação da trava',fluxo:{passo:'trava'}});
   if(id==='trava_erro') return atBot('Qual erro apareceu? Escreva a mensagem que aparece na tela (ou descreva). Se puder, diga a marca e o modelo do celular.',VOLTAR,{fluxo:{passo:'ia',ia:1}});
   if(id==='comissao') return atComissao();
   if(id==='erro') return atBot('Descreva o erro: em qual tela aconteceu, o que você tocou e a mensagem que apareceu.',VOLTAR,{categoria:'Erro no sistema',fluxo:{passo:'ia',ia:1}});
   if(id.startsWith('nota:')) return atNota(+id.slice(5));
   if(id==='suporte') return atBot('Pode escrever a sua dúvida (ex.: “como instalo a trava?”, “o QR code não abre”, “como faço uma venda?”).',VOLTAR,{categoria:'Suporte',fluxo:{passo:'ia',ia:0}});
   if(id.startsWith('ct:')){ const [,acao,vid]=id.split(':'); return atContrato(acao,vid); }
-  if(id==='resolvido') return atSalvar({status:'CONCLUIDO',concluidoEm:Date.now(),msgs:[...d.msgs,atMsg('bot','Que bom que deu certo! Atendimento encerrado. Se precisar, é só abrir um novo chat. 👋')]});
+  if(id==='resolvido') return atSalvar({status:'CONCLUIDO',concluidoEm:Date.now(),msgs:[...d.msgs,atMsg('bot','Que bom que deu certo! Atendimento encerrado. Se precisar, é só abrir um novo chat.')]});
   if(id==='atendente') return atHumano('Pediu um atendente depois das respostas do assistente.');
   if(id==='enviar_cliente') return atEnviarCliente();
   if(id.startsWith('lib:')) return atPedirLiberacao(id.slice(4));
@@ -6071,34 +6180,34 @@ async function atContrato(passo,vid){
   if(passo==='bloqueado') return atBloqueado(v);
   if(passo==='proposta') return atProposta(v);
   if(passo==='quitacao'){ if(v.status!=='ATIVA') return atBot(`O contrato nº ${v.numero} não está ativo (${v.status}).`,VOLTAR); const q=calcQuitacao(v);
-    return atBot(`Contrato nº ${v.numero} · ${v.clienteNome}\nValor para quitar hoje: **${brl(q.total)}**${q.desconto>0?` (já com ${brl(q.desconto)} de desconto dos juros futuros)`:''}\nParcelas em aberto: ${q.linhas.length}.\n\nO cliente pode quitar pelo PIX no app ${MARCA} → “Quitar o contrato”. Pagando, a trava sai sozinha.`,[{id:'enviar_cliente',t:'📲 Enviar ao cliente'},{id:'resolvido',t:'✅ Resolvido'},...VOLTAR]); }
-  if(passo==='contrato') return atBot(`O contrato nº ${v.numero}${v.assinadoEm?` foi assinado em ${fmtDT(v.assinadoEm)}`:' ainda não foi assinado'}.\n\nO cliente baixa a 2ª via no app ${MARCA} ou no portal: ${urlCliente()} (entra com o CPF).\nNa loja: Vendas → abrir o contrato nº ${v.numero} → Imprimir contrato.`,[{id:'resolvido',t:'✅ Resolvido'},...VOLTAR]);
+    return atBot(`Contrato nº ${v.numero} · ${v.clienteNome}\nValor para quitar hoje: **${brl(q.total)}**${q.desconto>0?` (já com ${brl(q.desconto)} de desconto dos juros futuros)`:''}\nParcelas em aberto: ${q.linhas.length}.\n\nO cliente pode quitar pelo PIX no app ${MARCA} → “Quitar o contrato”. Pagando, a trava sai sozinha.`,[{id:'enviar_cliente',t:'Enviar ao cliente'},{id:'resolvido',t:'Resolvido'},...VOLTAR]); }
+  if(passo==='contrato') return atBot(`O contrato nº ${v.numero}${v.assinadoEm?` foi assinado em ${fmtDT(v.assinadoEm)}`:' ainda não foi assinado'}.\n\nO cliente baixa a 2ª via no app ${MARCA} ou no portal: ${urlCliente()} (entra com o CPF).\nNa loja: Vendas → abrir o contrato nº ${v.numero} → Imprimir contrato.`,[{id:'resolvido',t:'Resolvido'},...VOLTAR]);
   if(passo==='acordo'||passo==='cancelar') return atBot(passo==='acordo'?`Contrato nº ${v.numero} · ${v.clienteNome}. Conte o que o cliente propõe (ex.: “pagar R$ 200 hoje e o resto em 3x”).`:`Contrato nº ${v.numero} · ${v.clienteNome}. Qual o motivo do cancelamento? (O cancelamento só vale até 7 dias da compra e com o aparelho devolvido.)`,VOLTAR,{fluxo:{passo:'motivo',tipo:passo}});
-  if(passo==='cadastro') return atBot(`Contrato nº ${v.numero} · ${v.clienteNome}. O que precisa mudar?`,[{id:'cad:Telefone',t:'📱 Telefone'},{id:'cad:Endereço',t:'🏠 Endereço'},{id:'cad:E-mail',t:'✉️ E-mail'},{id:'cad:Outro dado',t:'Outro dado'},...VOLTAR],{fluxo:{passo:'cad_campo'}});
+  if(passo==='cadastro') return atBot(`Contrato nº ${v.numero} · ${v.clienteNome}. O que precisa mudar?`,[{id:'cad:Telefone',t:'Telefone'},{id:'cad:Endereço',t:'Endereço'},{id:'cad:E-mail',t:'E-mail'},{id:'cad:Outro dado',t:'Outro dado'},...VOLTAR],{fluxo:{passo:'cad_campo'}});
 }
 function textoFaturas(v){
   const ab=(v.parcelas||[]).filter(p=>!p.pago);
   const linhas=ab.slice(0,8).map(p=>{ const e=encargos(p,S.cfg); return `• ${p.n}/${v.nParcelas} · vence ${fmtD(p.venc)} · ${brl(e.total)}${e.dias?` (atrasada ${e.dias} dia(s))`:e.desconto?' (com desconto se pagar até o vencimento)':''}`; });
   const atr=ab.map(p=>encargos(p,S.cfg)).filter(e=>e.dias), tot=r2(atr.reduce((s,e)=>s+e.total,0));
-  return {ab,txt:`Contrato nº ${v.numero} · ${v.clienteNome}\n${ab.length?linhas.join('\n')+(ab.length>8?`\n… e mais ${ab.length-8} parcela(s)`:''):'Nenhuma parcela em aberto. ✅'}${tot?`\n\nTotal em atraso hoje: **${brl(tot)}**`:''}\n\nPagar pelo PIX: app ${MARCA} no celular do cliente ou ${urlCliente()}${S.cfg.chavePix?`\nChave PIX: ${S.cfg.chavePix}`:''}`};
+  return {ab,txt:`Contrato nº ${v.numero} · ${v.clienteNome}\n${ab.length?linhas.join('\n')+(ab.length>8?`\n… e mais ${ab.length-8} parcela(s)`:''):'Nenhuma parcela em aberto.'}${tot?`\n\nTotal em atraso hoje: **${brl(tot)}**`:''}\n\nPagar pelo PIX: app ${MARCA} no celular do cliente ou ${urlCliente()}${S.cfg.chavePix?`\nChave PIX: ${S.cfg.chavePix}`:''}`};
 }
 async function atFaturas(v){
   const {ab,txt}=textoFaturas(v);
-  return atBot(txt,[...(ab.length?[{id:'enviar_cliente',t:'📲 Enviar ao cliente (WhatsApp)'}]:[]),{id:'resolvido',t:'✅ Resolvido'},...VOLTAR],{fluxo:{passo:'faturas_ok'}});
+  return atBot(txt,[...(ab.length?[{id:'enviar_cliente',t:'Enviar ao cliente (WhatsApp)'}]:[]),{id:'resolvido',t:'Resolvido'},...VOLTAR],{fluxo:{passo:'faturas_ok'}});
 }
 async function atEnviarCliente(){
   const c=CH.doc.contrato; if(!c) return; const v=await DB.get('vendas',c.vendaId); const {txt}=textoFaturas(v);
   const tel=onlyDig(c.tel||''); const msg=`Olá, ${primeiroNome(v.clienteNome)}! Aqui é da ${v.lojaNome||MARCA}. Seguem as suas faturas:\n\n${txt.replace(/\*\*/g,'')}`;
   window.open(`https://wa.me/${tel?'55'+tel:''}?text=${encodeURIComponent(msg)}`,'_blank','noopener');
-  return atBot('Abri o WhatsApp com as faturas prontas para enviar ao cliente. Posso ajudar em mais alguma coisa?',[{id:'resolvido',t:'✅ Resolvido'},...VOLTAR]);
+  return atBot('Abri o WhatsApp com as faturas prontas para enviar ao cliente. Posso ajudar em mais alguma coisa?',[{id:'resolvido',t:'Resolvido'},...VOLTAR]);
 }
 async function atBloqueado(v){
   const ap=v.aparelhoToken?await DB.get('aparelhos',v.aparelhoToken).catch(()=>null):null;
   if(!ap) return atBot(`O contrato nº ${v.numero} não tem trava instalada.`,[{id:'atendente',t:'Falar com atendente'},...VOLTAR]);
   const av=avaliar(ap), ck=ap.checkin||{}, {txt}=textoFaturas(v);
-  if(!av.travar) return atBot(`No sistema, o aparelho de ${v.clienteNome} está **liberado** (${av.motivo}).${ck.travado?'\n\nO celular ainda não recebeu a liberação. Peça ao cliente:\n1. Ligar o Wi-Fi ou os dados móveis.\n2. Na tela de bloqueio, tocar em “Já paguei — verificar agora”.\nEm poucos minutos ele libera.':''}`,[{id:'resolvido',t:'✅ Resolvido'},{id:'lib:naoliberou',t:'Continua travado'},...VOLTAR],{fluxo:{passo:'bloq'}});
+  if(!av.travar) return atBot(`No sistema, o aparelho de ${v.clienteNome} está **liberado** (${av.motivo}).${ck.travado?'\n\nO celular ainda não recebeu a liberação. Peça ao cliente:\n1. Ligar o Wi-Fi ou os dados móveis.\n2. Na tela de bloqueio, tocar em “Já paguei — verificar agora”.\nEm poucos minutos ele libera.':''}`,[{id:'resolvido',t:'Resolvido'},{id:'lib:naoliberou',t:'Continua travado'},...VOLTAR],{fluxo:{passo:'bloq'}});
   return atBot(`O aparelho de ${v.clienteNome} está **travado**: ${av.motivo}.\n\n${txt}\n\nQuando o cliente paga pelo PIX do app, o aparelho libera sozinho em poucos minutos. A liberação manual é feita só pelo suporte.`,
-    [{id:'lib:pagou',t:'Cliente já pagou'},{id:'lib:24h',t:'Pedir liberação de 24 h'},{id:'lib:codigo',t:'Cliente sem internet'},{id:'enviar_cliente',t:'📲 Enviar faturas ao cliente'},...VOLTAR],{fluxo:{passo:'bloq'}});
+    [{id:'lib:pagou',t:'Cliente já pagou'},{id:'lib:24h',t:'Pedir liberação de 24 h'},{id:'lib:codigo',t:'Cliente sem internet'},{id:'enviar_cliente',t:'Enviar faturas ao cliente'},...VOLTAR],{fluxo:{passo:'bloq'}});
 }
 async function atPedirLiberacao(tipo){
   const nomes={pagou:'Liberação: cliente diz que já pagou (conferir comprovante)','24h':'Liberação de 24 h',codigo:'Código de liberação sem internet',naoliberou:'Aparelho continua travado mesmo liberado no sistema'};
@@ -6108,8 +6217,8 @@ async function atPedirLiberacao(tipo){
 }
 async function atProposta(v){
   const st={ANALISE:'em **análise de crédito**. A resposta sai em poucos minutos no horário de atendimento.',APROVADA:'**aprovada**. Próximo passo: escolher o aparelho e gerar o contrato.',AGUARDANDO_ENTRADA:'aprovada, **aguardando a entrada**.',
-    REPROVADA:'**reprovada**'+(v.motivoReprovacao?`: ${v.motivoReprovacao}`:'.')+' O cliente pode tentar de novo em 30 dias.',ATIVA:'**ativa** (contrato assinado e trava instalada).',QUITADA:'**quitada**. ✅',CANCELADA:'**cancelada**.',RASCUNHO:'em rascunho (não foi enviada).'};
-  return atBot(`Proposta nº ${v.numero} · ${v.clienteNome}: ${st[v.status]||v.status}`,[{id:'resolvido',t:'✅ Resolvido'},...(v.status==='ANALISE'?[{id:'atendente',t:'Está demorando'}]:[]),...VOLTAR]);
+    REPROVADA:'**reprovada**'+(v.motivoReprovacao?`: ${v.motivoReprovacao}`:'.')+' O cliente pode tentar de novo em 30 dias.',ATIVA:'**ativa** (contrato assinado e trava instalada).',QUITADA:'**quitada**.',CANCELADA:'**cancelada**.',RASCUNHO:'em rascunho (não foi enviada).'};
+  return atBot(`Proposta nº ${v.numero} · ${v.clienteNome}: ${st[v.status]||v.status}`,[{id:'resolvido',t:'Resolvido'},...(v.status==='ANALISE'?[{id:'atendente',t:'Está demorando'}]:[]),...VOLTAR]);
 }
 async function atMotivo(t){
   const f=CH.doc.fluxo||{}, c=CH.doc.contrato||{};
@@ -6119,11 +6228,11 @@ async function atComissao(){
   const mes=mesHoje(), vendas=await loadVendas().catch(()=>[]);
   let txt;
   if(S.me.role==='VENDEDOR'){ const dev=comissaoVend(vendas,S.me.uid,mes,S.me), pg=await DB.list('comissoesPagas',[['vendedorUid','==',S.me.uid]]).catch(()=>[]), pago=r2(pg.filter(p=>p.mes===mes).reduce((a,p)=>a+(+p.valor||0),0)), pend=pg.filter(p=>!p.confirmado&&!p.contestado).length;
-    txt=`Sua comissão de ${mes.slice(5)}/${mes.slice(0,4)}: **${brl(dev)}**\nPago pelo gerente: ${brl(pago)}\nFalta receber: ${brl(Math.max(0,r2(dev-pago)))}${pend?`\n\n⚠️ ${pend} pagamento(s) esperando você confirmar em Comissões.`:''}`; }
+    txt=`Sua comissão de ${mes.slice(5)}/${mes.slice(0,4)}: **${brl(dev)}**\nPago pelo gerente: ${brl(pago)}\nFalta receber: ${brl(Math.max(0,r2(dev-pago)))}${pend?`\n\n${pend} pagamento(s) esperando você confirmar em Comissões.`:''}`; }
   else { const us=(await DB.list('users',[['lojaId','==',S.me.lojaId]]).catch(()=>[])).filter(u=>u.role==='VENDEDOR'), pg=await DB.list('comissoesPagas',[['lojaId','==',S.me.lojaId]]).catch(()=>[]);
     const dev=r2(us.reduce((a,u)=>a+comissaoVend(vendas,u.id,mes,u),0)), pago=r2(pg.filter(p=>p.mes===mes).reduce((a,p)=>a+(+p.valor||0),0));
     txt=`Comissões da loja em ${mes.slice(5)}/${mes.slice(0,4)}: **${brl(dev)}**\nVocê já pagou: ${brl(pago)}\nSaldo a pagar: ${brl(Math.max(0,r2(dev-pago)))}\n\nRegistre cada pagamento com comprovante em Comissões.`; }
-  return atBot(txt,[{id:'resolvido',t:'✅ Resolvido'},...VOLTAR],{categoria:'Comissão'});
+  return atBot(txt,[{id:'resolvido',t:'Resolvido'},...VOLTAR],{categoria:'Comissão'});
 }
 async function atNota(n){
   const d=CH.doc; if(!d||d.pesquisa) return;
@@ -6137,7 +6246,7 @@ async function atCadastroValor(t){
 async function atHumano(resumo,pedido={},extra=''){
   const d=CH.doc;
   await atSalvar({status:'HUMANO',naoLidoSuporte:true,encaminhadoEm:Date.now(),pedido:{...pedido,resumo},
-    msgs:[...(d.msgs||[]),atMsg('bot',`${FRASE_HUMANO}\n\nSeu protocolo é **${d.protocolo}**. Um atendente responde por aqui, mesmo se você fechar e abrir o chat.${(()=>{ const h=horarioAtendimento(); return h.aberto?'':`\n\n🕗 Agora estamos fora do horário de atendimento (${h.ini}h às ${h.fim}h${S.cfg.atendDomingo==='sim'?'':', de segunda a sábado'}). Sua solicitação fica na fila e é respondida assim que abrirmos.`; })()}${extra}`)]});
+    msgs:[...(d.msgs||[]),atMsg('bot',`${FRASE_HUMANO}\n\nSeu protocolo é **${d.protocolo}**. Um atendente responde por aqui, mesmo se você fechar e abrir o chat.${(()=>{ const h=horarioAtendimento(); return h.aberto?'':`\n\nAgora estamos fora do horário de atendimento (${h.ini}h às ${h.fim}h${S.cfg.atendDomingo==='sim'?'':', de segunda a sábado'}). Sua solicitação fica na fila e é respondida assim que abrirmos.`; })()}${extra}`)]});
 }
 
 /* ---- IA: assistente de autoajuda (Groq). Só chama humano em último caso. ---- */
@@ -6146,7 +6255,7 @@ Como o sistema funciona: Nova venda (cadastro do cliente, foto do documento, sel
 Se o pedido exigir alguém da equipe (liberar aparelho, mudar dado de contrato, erro no sistema que você não sabe resolver, reclamação, cancelamento, estorno), ou se o usuário insistir que não resolveu, responda só: [ATENDENTE] e um resumo de uma linha do problema.`;
 async function atIA(t){
   const d=CH.doc, n=(d.fluxo?.ia||0)+1;
-  if(!iaChave()) return n>=2?atHumano('Dúvida: '+t.slice(0,200)):atBot(atFaq(t),[{id:'resolvido',t:'✅ Resolveu'},{id:'atendente',t:'Não resolveu'},...VOLTAR],{fluxo:{passo:'ia',ia:n}});
+  if(!iaChave()) return n>=2?atHumano('Dúvida: '+t.slice(0,200)):atBot(atFaq(t),[{id:'resolvido',t:'Resolveu'},{id:'atendente',t:'Não resolveu'},...VOLTAR],{fluxo:{passo:'ia',ia:n}});
   CH.dig=true; atRender(); let r='';
   try{
     const hist=(d.msgs||[]).slice(-10).map(m=>({role:m.de==='user'?'user':'assistant',content:m.t}));
@@ -6157,7 +6266,7 @@ async function atIA(t){
   CH.dig=false;
   if(!r) return atBot('Não consegui responder agora. Tente de novo em instantes.',[{id:'atendente',t:'Falar com atendente'},...VOLTAR]);
   if(/\[ATENDENTE\]/.test(r)) return atHumano(r.replace('[ATENDENTE]','').trim()||t.slice(0,200));
-  return atBot(r,[{id:'resolvido',t:'✅ Resolveu'},...(n>=2?[{id:'atendente',t:'Ainda não resolveu'}]:[]),...VOLTAR],{fluxo:{passo:'ia',ia:n}});
+  return atBot(r,[{id:'resolvido',t:'Resolveu'},...(n>=2?[{id:'atendente',t:'Ainda não resolveu'}]:[]),...VOLTAR],{fluxo:{passo:'ia',ia:n}});
 }
 function atFaq(t){
   const s=t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(), has=(...a)=>a.some(x=>s.includes(x));
@@ -6272,7 +6381,7 @@ function blocoMotor(v){
   const m=v.motor; if(!m) return '';
   const cor={APROVAR:'green',REPROVAR:'red',MANUAL:'amber'}[m.resultado], tit={APROVAR:'Motor de crédito: APROVAR',REPROVAR:'Motor de crédito: REPROVAR',MANUAL:'Motor de crédito: precisa da sua análise'}[m.resultado];
   return `<div class="msg mt" style="border-left:4px solid var(--${cor==='green'?'ok':cor==='red'?'bad':'warn'},#D97706)"><b>${tit}</b> · nota ${m.score} (${esc(m.faixa)}) · limite sugerido ${brl(m.limite)}
-    ${m.reprova?.length?`<div class="small" style="color:var(--bad)">✗ ${m.reprova.map(esc).join('<br>✗ ')}</div>`:''}${m.manual?.length?`<div class="small">⚠ ${m.manual.map(esc).join('<br>⚠ ')}</div>`:''}${m.ok?.length?`<div class="small muted">✓ ${m.ok.map(esc).join(' · ')}</div>`:''}</div>`;
+    ${m.reprova?.length?`<div class="small" style="color:var(--bad)">✗ ${m.reprova.map(esc).join('<br>✗ ')}</div>`:''}${m.manual?.length?`<div class="small">${ic8('alerta')}${m.manual.map(esc).join('<br>'+ic8('alerta')+'')}</div>`:''}${m.ok?.length?`<div class="small muted">✓ ${m.ok.map(esc).join(' · ')}</div>`:''}</div>`;
 }
 async function fraudeEntreLojas(v){
   const R={...MOTOR_PADRAO,...(S.cfg.motor||{})}, desde=Date.now()-(+R.fraudeDias||7)*86400000, c=v.cliente||{}, tels=new Set(c.telefones||[]), em=String(c.email||'').trim().toLowerCase();
@@ -6291,7 +6400,14 @@ async function regrasCredito(){
     <h3 class="mt">Aprova sozinho quando</h3><div class="grid g4">${n('scoreAprovar','Nota interna a partir de')}${n('fatorRendaNovo','Limite do cliente novo = renda ×','step="0.1"')}${n('limiteMaxNovo','Teto do cliente novo (R$)')}${n('maxContratosAtivos','Máx. de contratos em andamento')}</div>
     <h3 class="mt">Manda para a sua análise quando</h3><div class="grid g4">${sn('exigirDocOriginal','Documento parece cópia')}${sn('exigirRosto','Rosto não confere 100%')}<label>Dados do documento editados<select id="mt_aceitarEditados"><option value="" ${R.aceitarEditados?'':'selected'}>Analisar</option><option value="1" ${R.aceitarEditados?'selected':''}>Aceitar</option></select></label>${n('fraudeDias','Fraude: procurar nos últimos (dias)')}</div>
     <div class="grid g2 mt"><label>Cidades atendidas (separadas por vírgula; vazio = todas)<input id="mt_cidades" value="${esc(R.cidades)}" placeholder="Foz do Iguaçu, Santa Terezinha de Itaipu"></label><div class="grid g2">${sn('fraudeReprova','Fraude entre lojas reprova direto')}${sn('serasaAuto','Consultar Serasa (pago) do cliente novo')}</div></div>
+    <h3 class="mt">Decisão de crédito, alçadas e birôs</h3>
+    ${(()=>{ const C={peloServidor:false,alcadaFinanceiro:0,faixasSegunda:[],segundaComFraude:true,biroAuto:false,biroFonte:'',datavalidAuto:false,guardarConsultasDias:1825,...(S.cfg.credito||{})}; const sim=(k,l)=>`<label>${l}<select id="cr_${k}"><option value="1" ${C[k]?'selected':''}>Sim</option><option value="" ${C[k]?'':'selected'}>Não</option></select></label>`;
+      return `<div class="grid g3">${sim('peloServidor','Aprovar e reprovar só pelo servidor (liga as alçadas)')}<label>Financeiro aprova sozinho até (R$, 0 = sem alçada)<input id="cr_alcadaFinanceiro" type="number" min="0" step="50" value="${Number(C.alcadaFinanceiro)||0}"></label>${sim('segundaComFraude','Alerta de fraude pede 2ª aprovação')}</div>
+      <div class="row mt" style="gap:12px;flex-wrap:wrap"><span class="small">Pontuações que pedem 2ª aprovação:</span>${['MA','AL','ME','BA','MB'].map(k=>`<label class="chk"><input type="checkbox" class="cr_fx" value="${k}" ${(C.faixasSegunda||[]).includes(k)?'checked':''}> ${k}</label>`).join('')}</div>
+      <div class="grid g4 mt">${sim('biroAuto','Motor consulta o birô do cliente novo')}<label>Birô<select id="cr_biroFonte"><option value="" ${!C.biroFonte?'selected':''}>Nenhum</option><option value="serasa" ${C.biroFonte==='serasa'?'selected':''}>Serasa Experian</option><option value="spc" ${C.biroFonte==='spc'?'selected':''}>SPC Brasil</option><option value="boavista" ${C.biroFonte==='boavista'?'selected':''}>Boa Vista (Equifax)</option></select></label>${sim('datavalidAuto','Motor confere a selfie no Datavalid (Serpro)')}<label>Histórico de consultas guardado por (dias)<input id="cr_guardarConsultasDias" type="number" min="30" value="${Number(C.guardarConsultasDias)||1825}"></label></div>
+      <p class="small muted">O birô só confere identidade e mostra o score como informação: nunca reprova sozinho. Birô e Datavalid só entram no motor depois de contratados e homologados.</p><div id="crSt" class="small muted"></div>`; })()}
     <div class="row mt" style="justify-content:flex-end"><button class="btn gold" id="mtOk">Salvar regras</button></div>`,true);
+  if(credApi()) apiServ('credito',{acao:'status'}).then(st=>{ const nome={LIGADO:'ligado',EM_HOMOLOGACAO:'em homologação',NAO_CONFIGURADO:'não contratado'}; const el=$('#crSt'); if(el) el.innerHTML=[...st.biros,st.datavalid].map(x=>`<b>${esc(x.nome)}:</b> ${nome[x.situacao]||x.situacao}${x.falta?.length?` · falta ${esc(x.falta.join(', '))}`:''}`).join('<br>'); }).catch(()=>{});
   $('#mtOk').onclick=async()=>{ const g=k=>$('#mt_'+k).value, m={modo:g('modo'),cidades:g('cidades').trim()};
     ['idadeMin','idadeMax','rendaMin','scoreReprovar','scoreAprovar','fatorRendaNovo','limiteMaxNovo','maxContratosAtivos','fraudeDias'].forEach(k=>m[k]=+g(k)||0);
     ['exigirDocOriginal','exigirRosto','aceitarEditados','fraudeReprova','serasaAuto'].forEach(k=>m[k]=!!g(k));
@@ -6299,7 +6415,8 @@ async function regrasCredito(){
       ['diasNovaAnalise','docMaxAnos'].forEach(k=>m[k]=Math.max(0,+g(k)||0));
       m.faixas={}; ['MA','AL','ME','BA','MB'].forEach(k=>{ m.faixas[k]={}; ['min','entradaPct','limite','parcelas'].forEach(c=>m.faixas[k][c]=Math.max(0,+$(`#fx_${k}_${c}`).value||0)); }); m.faixas.MB.min=0; }
     else ['faixasLigado','rgExigeCpf','exigirTelConfirmado','exigirEmailConfirmado','diasNovaAnalise','docMaxAnos','faixas'].forEach(k=>{ if(S.cfg.motor?.[k]!==undefined) m[k]=S.cfg.motor[k]; });
-    await DB.set('config','sistema',{motor:m}); S.cfg.motor=m; await log('Regras de crédito alteradas','config',m.modo); closeModal(); toast('Regras salvas','ok'); render(); };
+    const cr={peloServidor:!!$('#cr_peloServidor').value,alcadaFinanceiro:Math.max(0,+$('#cr_alcadaFinanceiro').value||0),faixasSegunda:[...document.querySelectorAll('.cr_fx:checked')].map(x=>x.value),segundaComFraude:!!$('#cr_segundaComFraude').value,biroAuto:!!$('#cr_biroAuto').value,biroFonte:$('#cr_biroFonte').value,datavalidAuto:!!$('#cr_datavalidAuto').value,guardarConsultasDias:Math.max(30,+$('#cr_guardarConsultasDias').value||1825)};
+    await DB.set('config','sistema',{motor:m,credito:cr}); S.cfg.motor=m; S.cfg.credito=cr; await log('Regras de crédito alteradas','config',m.modo); closeModal(); toast('Regras salvas','ok'); render(); };
 }
 Object.assign(ACT,{ regrasCredito:()=>regrasCredito() });
 
@@ -6433,13 +6550,13 @@ Object.assign(ACT,{ recMarcar:d=>recMarcar(d.id), recStatus:d=>recStatus(d.id,d.
 
 /* ======================= CENTRAL DE AJUDA E STATUS DO SISTEMA ======================= */
 const AJUDA_PADRAO=[
-  {t:'Como fazer uma venda do começo ao fim',p:['VENDEDOR','GERENTE'],x:'1. Nova venda → fotografe o documento (frente e verso) e confira os campos em amarelo.\n2. Faça a selfie do cliente (biometria com prova de vida).\n3. Preencha contato, endereço e renda e envie para a análise.\n4. Aprovado: escolha o aparelho, leia o IMEI pela câmera (📷 Ler), a entrada e o dia de pagamento.\n5. Gere o contrato, o cliente assina na tela, receba a entrada.\n6. Instale a trava pelo QR code e confirme a entrega com a foto.'},
+  {t:'Como fazer uma venda do começo ao fim',p:['VENDEDOR','GERENTE'],x:'1. Nova venda → fotografe o documento (frente e verso) e confira os campos em amarelo.\n2. Faça a selfie do cliente (biometria com prova de vida).\n3. Preencha contato, endereço e renda e envie para a análise.\n4. Aprovado: escolha o aparelho, leia o IMEI pela câmera (Ler), a entrada e o dia de pagamento.\n5. Gere o contrato, o cliente assina na tela, receba a entrada.\n6. Instale a trava pelo QR code e confirme a entrega com a foto.'},
   {t:'Como instalar a trava pelo QR code',p:['VENDEDOR','GERENTE','SUPORTE'],x:'1. O celular precisa estar restaurado de fábrica, sem conta Google.\n2. Na tela de boas-vindas, toque 6 vezes no mesmo lugar vazio: abre o leitor de QR.\n3. Leia o QR da venda e conecte no Wi-Fi.\n4. Aguarde: o celular baixa e instala o app sozinho. A tela da venda confirma.\nSe o leitor não abrir: confira se é Android 7 ou mais novo e se a restauração foi feita.'},
   {t:'Enviar a simulação pelo WhatsApp',p:['VENDEDOR','GERENTE'],x:'Simulador de balcão → escolha o aparelho e a entrada → “Enviar simulação pelo WhatsApp”. O cliente recebe as parcelas e um link para a pré-análise; quem fizer pelo seu link aparece no seu Início.'},
   {t:'Cliente pagou e o aparelho continua travado',p:['VENDEDOR','GERENTE','SUPORTE','DONO'],x:'Peça ao cliente para ligar o Wi-Fi ou os dados e tocar em “Já paguei — verificar agora” na tela de bloqueio. Se estiver sem internet, peça um código pelo chat (botão Aparelho bloqueado): o suporte gera o código de liberação.'},
   {t:'Comissões: como pagar e confirmar',p:['VENDEDOR','GERENTE','DONO'],x:'O gerente paga a comissão e registra em Comissões com o comprovante (PIX, transferência ou recibo assinado). O vendedor toca em “Recebi” ou “Não recebi”. A NexumCell acompanha tudo.'},
   {t:'Cadastrar vendedor novo',p:['GERENTE'],x:'Equipe → Cadastrar vendedor (nome, CPF, e-mail e WhatsApp). A NexumCell aprova e manda o ID e a senha para o e-mail do vendedor.'},
-  {t:'Estoque: cadastrar aparelhos pela câmera',p:['GERENTE','DONO','FINANCEIRO'],x:'Estoque por IMEI → Cadastrar aparelhos → “📷 Ler IMEIs pela câmera”. Aponte para cada etiqueta da caixa: cada leitura entra na lista. Na venda, o IMEI é baixado do estoque sozinho.'},
+  {t:'Estoque: cadastrar aparelhos pela câmera',p:['GERENTE','DONO','FINANCEIRO'],x:'Estoque por IMEI → Cadastrar aparelhos → “Ler IMEIs pela câmera”. Aponte para cada etiqueta da caixa: cada leitura entra na lista. Na venda, o IMEI é baixado do estoque sozinho.'},
   {t:'Régua de cobrança e motor de crédito',p:['DONO','FINANCEIRO'],x:'Parcelas e cobrança → Régua de cobrança: defina os avisos antes e depois do vencimento (app, SMS, WhatsApp, e-mail). Análise → Regras de crédito: o motor aprova e reprova sozinho os casos claros.'},
   {t:'Recolher aparelho de cliente inadimplente',p:['DONO','FINANCEIRO','SUPORTE'],x:'Recolhimento → marque o aparelho, monte a rota com os marcados, registre as tentativas e, com o aparelho na loja, toque em “Recolhido → retomar”. A trava sai e o aparelho vai para seminovos.'},
   {t:'Esqueci a senha',p:['VENDEDOR','GERENTE','SUPORTE','FINANCEIRO','DONO'],x:'Na tela de login, toque em “Esqueci minha senha”: o link para criar uma nova chega no seu e-mail.'},
@@ -6466,7 +6583,7 @@ PAGES.ajuda = async () => {
   $('#topActions').innerHTML=can('DONO')?'<button class="btn" data-act="ajudaNovo">Novo artigo</button>':'';
   $('#view').innerHTML=`<div class="grid g2" style="align-items:start"><div>
       <input id="ajq" placeholder="Buscar na ajuda (ex.: trava, comissão, senha)" value="${esc(S.filtro.ajq||'')}" style="width:100%;margin-bottom:12px">
-      ${vis.map(a=>`<details class="card mb" style="padding:12px 16px"><summary style="font-weight:700;cursor:pointer">${esc(a.t)}${a.v?' 🎬':''}</summary><div style="white-space:pre-wrap;margin-top:8px">${esc(a.x)}</div>
+      ${vis.map(a=>`<details class="card mb" style="padding:12px 16px"><summary style="font-weight:700;cursor:pointer">${esc(a.t)}${a.v?'':''}</summary><div style="white-space:pre-wrap;margin-top:8px">${esc(a.x)}</div>
         ${yt(a.v)?`<div style="position:relative;padding-top:56%;margin-top:10px"><iframe src="https://www.youtube-nocookie.com/embed/${yt(a.v)}" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:10px" allowfullscreen loading="lazy" title="${esc(a.t)}"></iframe></div>`:a.v?`<a href="${esc(a.v)}" target="_blank" rel="noopener">Ver vídeo</a>`:''}
         ${a.id&&can('DONO')?`<div class="row mt"><button class="btn sm" data-act="ajudaNovo" data-id="${a.id}">Editar</button></div>`:''}</details>`).join('')||'<p class="empty">Nada encontrado. Tente outra palavra ou fale com o suporte.</p>'}
       ${['VENDEDOR','GERENTE'].includes(S.me.role)?'<div class="card"><b>Não achou?</b> Abra o chat de atendimento no botão azul do canto da tela: o assistente responde na hora.</div>':''}
@@ -6476,7 +6593,7 @@ PAGES.ajuda = async () => {
   desenharStatus();
 };
 async function desenharStatus(){ const b=$('#stBox'); if(!b) return; b.innerHTML='Conferindo…'; const l=await statusSistema();
-  b.innerHTML=`<table style="width:100%">${l.map(([n,ok,d])=>`<tr><td>${ok?'🟢':'🔴'} <b>${esc(n)}</b></td><td class="right small muted">${esc(d)}</td></tr>`).join('')}</table><p class="small muted">Conferido ${new Date().toLocaleTimeString('pt-BR')}</p>`; }
+  b.innerHTML=`<table style="width:100%">${l.map(([n,ok,d])=>`<tr><td>${ok?ic8('ponto ok'):ic8('ponto bad')} <b>${esc(n)}</b></td><td class="right small muted">${esc(d)}</td></tr>`).join('')}</table><p class="small muted">Conferido ${new Date().toLocaleTimeString('pt-BR')}</p>`; }
 async function ajudaNovo(id){
   const a=id?await DB.get('ajuda',id):{titulo:'',texto:'',video:'',perfis:[]};
   openModal(`<h2>${id?'Editar':'Novo'} artigo de ajuda</h2><label>Título<input id="ajT" value="${esc(a.titulo)}"></label><label class="mt">Texto<textarea id="ajX" rows="8">${esc(a.texto)}</textarea></label>
@@ -6541,7 +6658,7 @@ async function ligarCodigo(btn){
   }catch(e){ toast(e.message,'err'); btn.disabled=false; }
 }
 { const _pc=PAGES.config; PAGES.config=async()=>{ await _pc(); if(!can('DONO')||!$('#view')) return;
-  $('#view').insertAdjacentHTML('afterbegin',`<div class="card mb" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:240px"><b>🔐 Código por e-mail na entrada</b><br><span class="small muted">Dono e Financeiro digitam um código enviado ao e-mail a cada 12 horas. Protege o sistema mesmo se alguém descobrir a senha.</span></div>
+  $('#view').insertAdjacentHTML('afterbegin',`<div class="card mb" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:240px"><b>${ic8('cadeado')}Código por e-mail na entrada</b><br><span class="small muted">Dono e Financeiro digitam um código enviado ao e-mail a cada 12 horas. Protege o sistema mesmo se alguém descobrir a senha.</span></div>
     ${badge(S.cfg.exigirCodigoEmail==='sim'?'ligado':'desligado',S.cfg.exigirCodigoEmail==='sim'?'green':'gray')}<button class="btn sm" data-act="ligarCodigo">${S.cfg.exigirCodigoEmail==='sim'?'Desligar':'Ligar (faz um teste)'}</button></div>`); }; }
 Object.assign(ACT,{ ligarCodigo:(d,b)=>ligarCodigo(b) });
 
@@ -6767,14 +6884,14 @@ function assistenteHtml(renda,preco,entrada,j,n,ops,minEnt,cat){
   if(!(renda>0)) return '';
   const teto=r2(renda*ASSIST_PCT()/100), p=parcelaPlano(preco,entrada,j,n), pct=Math.round(p/renda*100), nMax=Math.max(...ops);
   const dicas=[];
-  if(p<=teto) dicas.push(`✅ A parcela de <b>${brl(p)}</b> é ${pct}% da renda (${brl(renda)}). Cabe no orçamento.`);
+  if(p<=teto) dicas.push(`A parcela de <b>${brl(p)}</b> é ${pct}% da renda (${brl(renda)}). Cabe no orçamento.`);
   else{
-    dicas.push(`⚠️ A parcela de <b>${brl(p)}</b> é ${pct}% da renda. O ideal é até ${ASSIST_PCT()}% (${brl(teto)}). Risco maior de atraso.`);
+    dicas.push(`A parcela de <b>${brl(p)}</b> é ${pct}% da renda. O ideal é até ${ASSIST_PCT()}% (${brl(teto)}). Risco maior de atraso.`);
     const nOk=ops.filter(x=>x>n&&parcelaPlano(preco,entrada,j,x)<=teto)[0];
-    if(nOk) dicas.push(`💡 Em <b>${nOk}x</b> a parcela fica ${brl(parcelaPlano(preco,entrada,j,nOk))}.`);
-    let lo=entrada, hi=preco; if(parcelaPlano(preco,hi,j,nMax)<=teto){ for(let i=0;i<30;i++){ const m=(lo+hi)/2; if(parcelaPlano(preco,m,j,nMax)<=teto) hi=m; else lo=m; } const e=Math.ceil(hi/10)*10; if(e<preco) dicas.push(`💡 Com entrada de <b>${brl(e)}</b> em ${nMax}x a parcela fica ${brl(parcelaPlano(preco,e,j,nMax))}.`); }
+    if(nOk) dicas.push(`Em <b>${nOk}x</b> a parcela fica ${brl(parcelaPlano(preco,entrada,j,nOk))}.`);
+    let lo=entrada, hi=preco; if(parcelaPlano(preco,hi,j,nMax)<=teto){ for(let i=0;i<30;i++){ const m=(lo+hi)/2; if(parcelaPlano(preco,m,j,nMax)<=teto) hi=m; else lo=m; } const e=Math.ceil(hi/10)*10; if(e<preco) dicas.push(`Com entrada de <b>${brl(e)}</b> em ${nMax}x a parcela fica ${brl(parcelaPlano(preco,e,j,nMax))}.`); }
     const alt=(cat||[]).filter(x=>x.preco<preco).map(x=>{ const e=r2(x.preco*minEnt); return {x,p:parcelaPlano(x.preco,e,jurosDo(x),nMax)}; }).filter(o=>o.p<=teto).sort((a,b)=>b.x.preco-a.x.preco).slice(0,3);
-    if(alt.length) dicas.push(`💡 Aparelhos que cabem: ${alt.map(o=>`<b>${esc(o.x.marca+' '+o.x.modelo+' '+(o.x.capacidade||''))}</b> (${nMax}x ${brl(o.p)})`).join(' · ')}`);
+    if(alt.length) dicas.push(`Aparelhos que cabem: ${alt.map(o=>`<b>${esc(o.x.marca+' '+o.x.modelo+' '+(o.x.capacidade||''))}</b> (${nMax}x ${brl(o.p)})`).join(' · ')}`);
   }
   return `<div class="card mt" id="assist" style="border-left:4px solid ${p<=teto?'var(--ok)':'#D97706'}"><h3 style="margin:0 0 6px">Assistente da venda</h3>${dicas.map(d=>`<p class="small" style="margin:4px 0">${d}</p>`).join('')}</div>`;
 }
@@ -6820,7 +6937,7 @@ function saudeHtml(s){
   const sn=on?(await DB.list('seminovos')).filter(s=>s.status==='DISPONIVEL'&&s.analise&&s.precoVenda>0&&s.online!==false).map(s=>({id:s.id,marca:s.marca||'',modelo:s.modelo||'',capacidade:s.capacidade||'',estado:s.estado||'',preco:s.precoVenda,lojaId:s.lojaId||'',lojaNome:s.lojaNome||''})).slice(0,60):[];
   await DB.set('publico','vitrine',{seminovos:sn,seminovosEm:Date.now(),apkUrl:S.cfg.apkUrl||'https://github.com/nexumrh/trava/releases/latest/download/nexumcell-trava.apk',instalacaoLink:S.cfg.instalacaoLink!=='nao'}); }catch(e){ console.warn('vitrine seminovos',e); } },2500); }; }
 { const _ps=PAGES.seminovos; PAGES.seminovos=async()=>{ await _ps(); if(!$('#view')) return;
-  $('#view').insertAdjacentHTML('afterbegin',`<div class="card mb small">🌐 Os seminovos <b>analisados pelo gerente, no estoque e com preço</b> aparecem no site do cliente (pré-análise), com as parcelas. ${can('DONO')?`<label class="check" style="display:inline-flex;margin-left:8px"><input type="checkbox" id="snOnline" ${S.cfg.seminovosOnline!=='nao'?'checked':''}> Mostrar no site</label>`:'O site é atualizado quando o Dono abre esta tela.'}</div>`);
+  $('#view').insertAdjacentHTML('afterbegin',`<div class="card mb small">${ic8('mundo')}Os seminovos <b>analisados pelo gerente, no estoque e com preço</b> aparecem no site do cliente (pré-análise), com as parcelas. ${can('DONO')?`<label class="check" style="display:inline-flex;margin-left:8px"><input type="checkbox" id="snOnline" ${S.cfg.seminovosOnline!=='nao'?'checked':''}> Mostrar no site</label>`:'O site é atualizado quando o Dono abre esta tela.'}</div>`);
   $('#snOnline')?.addEventListener('change',async e=>{ S.cfg.seminovosOnline=e.target.checked?'sim':'nao'; await DB.set('config','sistema',{seminovosOnline:S.cfg.seminovosOnline}); publicarVitrine(); toast('Salvo','ok'); });
   publicarVitrine(); }; }
 { const _sv=snVender; snVender=async(...a)=>{ const r=await _sv(...a); publicarVitrine(); return r; }; }
@@ -6846,7 +6963,7 @@ async function repAsaas(btn){
 { const _pr=PAGES.repasses; PAGES.repasses=async()=>{ await _pr(); if(!can('DONO','FINANCEIRO')||!$('#view')) return;
   const bt=document.querySelector('[data-act="repPagar"]'); if(bt&&asaasLigado()) bt.insertAdjacentHTML('beforebegin','<button class="btn green" data-act="repAsaas">Pagar selecionados pelo Asaas (PIX)</button>');
   const semPix=S.lojas.filter(l=>!l.pixChave).length;
-  $('#view').insertAdjacentHTML('afterbegin',`<div class="card mb small" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">⚡ <b>Repasse automático</b>: todas as noites o sistema manda por PIX (Asaas) o repasse das vendas ativas para a chave PIX de cada loja.
+  $('#view').insertAdjacentHTML('afterbegin',`<div class="card mb small" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">${ic8('raio')}<b>Repasse automático</b>: todas as noites o sistema manda por PIX (Asaas) o repasse das vendas ativas para a chave PIX de cada loja.
     ${can('DONO')?`<label class="check" style="display:inline-flex"><input type="checkbox" id="repAuto" ${S.cfg.repasseAuto==='sim'?'checked':''} ${asaasLigado()?'':'disabled'}> Ligado</label>`:badge(S.cfg.repasseAuto==='sim'?'ligado':'desligado',S.cfg.repasseAuto==='sim'?'green':'gray')}
     ${!asaasLigado()?'<span class="muted">(configure o Asaas primeiro)</span>':''}${semPix?` <span style="color:var(--bad)">${semPix} loja(s) sem chave PIX</span>`:''}</div>`);
   $('#repAuto')?.addEventListener('change',async e=>{ if(e.target.checked&&!confirm('Ligar o repasse automático? O sistema vai transferir dinheiro da conta Asaas para as lojas sem pedir confirmação.')){ e.target.checked=false; return; }
@@ -6877,7 +6994,7 @@ async function vendedoresRisco(){
   if(!S._vitSn){ S._vitSn=1; publicarVitrine(); }
   if(!S._ctrPub){ S._ctrPub=1; setTimeout(async()=>{ try{ const vs=(await loadVendas()).filter(v=>['ATIVA','INSTALANDO','QUITADA'].includes(v.status)&&v.aparelhoToken&&v.assinadoEm).slice(0,40); for(const v of vs) await publicarContrato(v); }catch(e){} },4000); }
   try{ const r=await vendedoresRisco(); if(!r.length) return;
-    $('#view').insertAdjacentHTML('afterbegin',`<div class="card mb" style="border-left:4px solid var(--bad)"><h2>⚠ Vendedores de risco (últimos 6 meses)</h2><p class="small muted" style="margin-top:-6px">Índices muito acima da média das lojas podem indicar venda forçada, cliente laranja ou fraude. Confira as vendas antes de agir.</p>
+    $('#view').insertAdjacentHTML('afterbegin',`<div class="card mb" style="border-left:4px solid var(--bad)"><h2>${ic8('alerta')}Vendedores de risco (últimos 6 meses)</h2><p class="small muted" style="margin-top:-6px">Índices muito acima da média das lojas podem indicar venda forçada, cliente laranja ou fraude. Confira as vendas antes de agir.</p>
     <div class="tablewrap"><table><tr><th>Vendedor</th><th>Loja</th><th>Vendas</th><th>Alerta</th><th></th></tr>${r.map(x=>`<tr><td><b>${esc(x.nome)}</b></td><td>${esc(x.loja||'')}</td><td>${x.vend} de ${x.prop} propostas</td><td>${x.mot.map(m=>badge(m,'red')).join(' ')}</td>
       <td class="right">${x.ativo?`<button class="btn sm red" data-act="bloquearVendedor" data-id="${x.uid}" data-n="${esc(x.nome)}">Bloquear acesso</button>`:badge('bloqueado','gray')}</td></tr>`).join('')}</table></div></div>`); }catch(e){ console.warn('risco',e); } }; }
 async function bloquearVendedor(d){
@@ -6956,10 +7073,10 @@ function abrirCurso(id){
     <div class="tv-palco"><div class="tv-apres"><div class="tv-robo" id="tvRobo">${roboSvg()}</div><div class="tv-nome"><b>Ana</b><span>Instrutora NexumCell</span></div></div><div class="tv-cena" id="tvCena"></div></div>
     <div class="tv-legenda" id="tvLeg"></div>
     <div class="tv-barra"><i id="tvProg"></i></div>
-    <div class="tv-ctrl"><button id="tvAnt" title="Voltar">⏮</button><button id="tvPlay" title="Pausar">⏸</button><button id="tvProx" title="Avançar">⏭</button><button id="tvMudo" title="Som">🔊</button><span id="tvCont"></span></div></div></div>`);
+    <div class="tv-ctrl"><button id="tvAnt" title="Voltar" aria-label="Voltar">${ic8('voltar')}</button><button id="tvPlay" title="Pausar" aria-label="Pausar">${ic8('pausar')}</button><button id="tvProx" title="Avançar" aria-label="Avançar">${ic8('avancar')}</button><button id="tvMudo" title="Som" aria-label="Som">${ic8('som')}</button><span id="tvCont"></span></div></div></div>`);
   $('#tvX').onclick=fecharCurso; $('#tvAnt').onclick=()=>irCena(_tv.i-1); $('#tvProx').onclick=()=>irCena(_tv.i+1);
-  $('#tvPlay').onclick=()=>{ _tv.tocando=!_tv.tocando; $('#tvPlay').textContent=_tv.tocando?'⏸':'▶'; if(_tv.tocando) irCena(_tv.i); else { speechSynthesis.cancel(); pararAudio(); clearTimeout(_tv.tm); falando(false); } };
-  $('#tvMudo').onclick=()=>{ _tv.mudo=!_tv.mudo; $('#tvMudo').textContent=_tv.mudo?'🔇':'🔊'; irCena(_tv.i); };
+  $('#tvPlay').onclick=()=>{ _tv.tocando=!_tv.tocando; $('#tvPlay').innerHTML=ic8(_tv.tocando?'pausar':'tocar'); if(_tv.tocando) irCena(_tv.i); else { speechSynthesis.cancel(); pararAudio(); clearTimeout(_tv.tm); falando(false); } };
+  $('#tvMudo').onclick=()=>{ _tv.mudo=!_tv.mudo; $('#tvMudo').innerHTML=ic8(_tv.mudo?'mudo':'som'); irCena(_tv.i); };
   carregarAudios().then(()=>{ if(_tv&&!_tv.iniciou) irCena(0); });
 }
 function irCena(i){
@@ -7279,7 +7396,7 @@ function relHtmlPdf(R,titulo,linhas,extra=''){
     @media print{body{background:#fff}.fl{margin:0;max-width:none;box-shadow:none;border-radius:0}.bt{display:none}thead{display:table-header-group}tr{break-inside:avoid}}</style></head>
     <body><div class="fl"><div class="top"><img src="data:image/webp;base64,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" alt="NEXUM"><span class="sep"></span><span class="cell">CELL</span><div class="emp"><b>${esc(S.cfg.empresa||'NexumCell')}</b>${S.cfg.cnpj?'CNPJ '+esc(S.cfg.cnpj):''}</div></div>
     <div class="in"><h1>${esc(titulo)}</h1><div class="sub">${esc(filtros)} · gerado em ${fmtDT(Date.now())} por ${esc(S.me.nome)}</div>${extra}
-    <table><thead><tr>${R.cab.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${linhas.map(l=>`<tr>${l.map((x,i)=>`<td${typeof x==='number'?' class="r"':''}>${celRel(x,i,R)}</td>`).join('')}</tr>`).join('')||`<tr class="vazio"><td colspan="${R.cab.length}">Nenhum registro com esses filtros. 🎉</td></tr>`}
+    <table><thead><tr>${R.cab.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${linhas.map(l=>`<tr>${l.map((x,i)=>`<td${typeof x==='number'?' class="r"':''}>${celRel(x,i,R)}</td>`).join('')}</tr>`).join('')||`<tr class="vazio"><td colspan="${R.cab.length}">Nenhum registro com esses filtros.</td></tr>`}
     ${tot!=null&&linhas.length?`<tr class="tot">${R.cab.map((c,i)=>`<td${i===R.totCol?' class="r"':''}>${i===0?`Total · ${linhas.length} registro(s)`:i===R.totCol?brl(tot):''}</td>`).join('')}</tr>`:''}</tbody></table>
     <div class="pe"><span>${esc(S.cfg.empresa||'NexumCell')} · documento interno, uso exclusivo da equipe</span><span>${linhas.length} registro(s) · ${fmtDT(Date.now())}</span></div></div></div>
     <div class="bt"><button onclick="print()">Imprimir / salvar em PDF</button></div></body></html>`; }
@@ -7728,7 +7845,7 @@ async function verFotosLoja(solId,i){
       <h3 class="mt">Detalhes de cada loja</h3>
       ${u.map((l,i)=>`<div class="lc-loja"><div class="row" style="justify-content:space-between"><b>${esc(l.nome)} ${badge(l.tipo==='FILIAL'||i>0||s.tipo==='FILIAL'?'Filial':'Matriz','navy')}</b>
           ${l.fotos?`<button class="btn sm" data-act="verFotosLoja" data-id="${id}" data-i="${i}">Ver fotos (${Object.values(l.fotos).reduce((a,n)=>a+(+n||0),0)})</button>`:''}</div>
-        <div class="small">${esc(l.endereco||'')} · ${esc(l.cidade||'')}/${esc(l.uf||'')}${l.cep?' · CEP '+esc(l.cep):''}${l.cnpj?' · CNPJ '+esc(fmtCnpj(l.cnpj)):''}${l.geo?` · <a href="${mapaLink(l.geo)}" target="_blank" rel="noopener">📍 mapa (${l.geo.via==='GPS'?'GPS':'link'})</a>`:' · '+badge('sem GPS','amber')}</div>
+        <div class="small">${esc(l.endereco||'')} · ${esc(l.cidade||'')}/${esc(l.uf||'')}${l.cep?' · CEP '+esc(l.cep):''}${l.cnpj?' · CNPJ '+esc(fmtCnpj(l.cnpj)):''}${l.geo?` · <a href="${mapaLink(l.geo)}" target="_blank" rel="noopener">${ic8('mapa')}mapa (${l.geo.via==='GPS'?'GPS':'link'})</a>`:' · '+badge('sem GPS','amber')}</div>
         ${l.marcas?`<div class="small mt">Marcas: ${l.marcas.map(m=>badge(m,'gray')).join(' ')}</div>`:''}
         ${l.fotos?`<div class="small mt">Fotos: ${Object.keys(FOTOS_NOMES).map(t=>badge(FOTOS_NOMES[t],(+l.fotos[t]||0)>0?'green':'red')).join(' ')}</div>`:''}
         <div class="small mt">Gerente: <b>${esc(l.gerente?.nome||'')}</b> · ${esc(l.gerente?.cargo||'Gerente')}</div>
@@ -8025,7 +8142,7 @@ PAGES.recompra=async()=>{
         <td class="right" style="white-space:nowrap">${c.tel?`<button class="btn sm green" data-act="rcWa" data-cpf="${c.cpf}">WhatsApp</button> `:''}<button class="btn sm" data-act="rcMarcar" data-cpf="${c.cpf}">Registrar</button></td></tr>`).join('')||'<tr><td colspan="5" class="empty">Nenhum cliente nesta lista ainda. Eles aparecem aqui quando quitam o contrato sem atrasos grandes.</td></tr>'}</table></div>
     <p class="hint">* Sugestão pelo histórico (último valor financiado × 1,5 para excelente, × 1,25 para bom). A venda nova passa pela análise normal. Cliente que já pagou um contrato inteiro em dia é o cliente mais barato e seguro de vender de novo.</p>`;
 };
-function rcMsg(c){ return `Olá, ${primeiroNome(c.nome)}! Aqui é da ${c.loja||S.cfg.empresa||MARCA}. Você quitou seu celular com a gente${c.nivel[0]==='Excelente'?' certinho, sem atrasos':''} — obrigado pela confiança! 🎉\n\nPor isso você já tem crédito pré-aprovado${c.credito?` de até ${brl(c.credito)}`:''} para trocar de aparelho, sem cartão. Quer ver os modelos novos? É só responder aqui ou passar na loja.`; }
+function rcMsg(c){ return `Olá, ${primeiroNome(c.nome)}! Aqui é da ${c.loja||S.cfg.empresa||MARCA}. Você quitou seu celular com a gente${c.nivel[0]==='Excelente'?' certinho, sem atrasos':''} — obrigado pela confiança! \n\nPor isso você já tem crédito pré-aprovado${c.credito?` de até ${brl(c.credito)}`:''} para trocar de aparelho, sem cartão. Quer ver os modelos novos? É só responder aqui ou passar na loja.`; }
 async function rcMarcar(cpf,res){ const c=S._rc?.find(x=>x.cpf===cpf); if(!c) return;
   if(!res){ openModal(`<h2>Contato com ${esc(c.nome)}</h2><div class="grid g2">${['Chamado, aguardando','Tem interesse','Não quer agora','Comprou de novo','Número errado'].map(t=>`<button class="btn" data-act="rcRes" data-cpf="${cpf}" data-r="${t}">${t}</button>`).join('')}</div>`); return; }
   await DB.set('clientes',cpf,{recompraContato:{em:Date.now(),por:S.me.nome,resultado:res}}); await log('Recompra: contato registrado',cpf,`${c.nome} · ${res}`); closeModal(); toast('Contato registrado','ok'); render(); }
@@ -8634,7 +8751,7 @@ async function marcarMensagem(id,canal){
   if(can('DONO','FINANCEIRO','SUPORTE','GERENTE')){ const it=(S._fila||[]).find(i=>i.v.id===id); if(it){ const co=it.c||{}; await DB.set('cobrancas',id,{vendaId:id,numero:it.v.numero,clienteNome:it.v.clienteNome,lojaId:it.v.lojaId,contatos:[...(co.contatos||[]),{em:agora,por:S.me.nome,canal,resultado:'Mensagem enviada',obs:''}],promessas:co.promessas||[],atualizadoEm:agora}).catch(()=>{}); } }
   await log('Cobrança: mensagem enviada',id,canal); return true;
 }
-const lockHtml=fd=>`<span class="gx-lock">🔒 ${esc(primeiroNome(fd.travaMsg.por))} ${fd.travaMsg.canal==='Ligação'?'ligou':'mandou mensagem'} ${relT(fd.travaMsg.em)} · libera em ${gxHoras(fd.travaMsg.ate-Date.now())}</span>`;
+const lockHtml=fd=>`<span class="gx-lock">${ic8('cadeado')}${esc(primeiroNome(fd.travaMsg.por))} ${fd.travaMsg.canal==='Ligação'?'ligou':'mandou mensagem'} ${relT(fd.travaMsg.em)} · libera em ${gxHoras(fd.travaMsg.ate-Date.now())}</span>`;
 function msgFilaVend(fd){ const n=primeiroNome(fd.clienteNome), loja=lojaNome(S.me.lojaId)||S.cfg.empresa||MARCA;
   return fd.lembrete?`Olá, ${n}! Aqui é ${primeiroNome(S.me.nome)}, da ${loja}. Passando para lembrar que a parcela do seu ${fd.aparelho||'celular'} (contrato nº ${fd.numero}) vence ${fd.venc===hoje()?'hoje':'amanhã'}: ${brl(fd.valor)}. Pagando até o vencimento você ganha desconto. É só abrir o app NexumCell no celular, aba Parcelas. Qualquer dúvida, estou aqui!`
     :`Olá, ${n}! Aqui é ${primeiroNome(S.me.nome)}, da ${loja}. Consta em aberto a parcela do seu ${fd.aparelho||'celular'} (contrato nº ${fd.numero}), com ${fd.dias} dia(s) de atraso: ${brl(fd.valor)} (fora multa e juros). Para não ter o aparelho bloqueado, pague pelo app NexumCell, aba Parcelas → PIX. Se já pagou, desconsidere. Posso ajudar em algo?`; }
@@ -8648,7 +8765,7 @@ async function filaVendedor(){
     <div class="card" style="padding:0">${l.map((d,n)=>`<div class="fila-item"><div><div><span class="prio">${f==='cobrar'?n+1:'•'}</span><b>${esc(d.clienteNome)}</b> <span class="small muted">nº ${d.numero} · ${esc(d.aparelho||'')}</span></div>
       <div class="meta">${d.lembrete?`Vence ${d.venc===hoje()?'hoje':'amanhã'} · ${brl(d.valor)}`:`<b style="color:var(--bad)">${d.dias} dia(s) de atraso · ${brl(d.valor)}</b>`}</div>
       <div class="meta">${(d.contatos||[]).length?`Último contato: ${esc((d.contatos.slice(-1)[0]).por)} ${relT(d.contatos.slice(-1)[0].em)} (${esc(d.contatos.slice(-1)[0].canal)})`:'Ninguém falou com este cliente ainda'}</div></div>
-      <div class="row" style="gap:6px;justify-content:flex-end">${travaAtiva(d)&&d.travaMsg.porUid!==S.me.uid?lockHtml(d):`${travaAtiva(d)?lockHtml(d):''}<a class="btn sm green" target="_blank" rel="noopener" data-gxmsg="${d.id}" data-canal="WhatsApp" href="https://wa.me/${telWa(d.tel)}?text=${encodeURIComponent(msgFilaVend(d))}">WhatsApp</a><a class="btn sm" data-gxmsg="${d.id}" data-canal="Ligação" href="tel:${onlyDig(d.tel)}">Ligar</a>`}</div></div>`).join('')||'<p class="empty" style="padding:24px">Nenhum cliente nesta lista agora. 👏</p>'}</div>
+      <div class="row" style="gap:6px;justify-content:flex-end">${travaAtiva(d)&&d.travaMsg.porUid!==S.me.uid?lockHtml(d):`${travaAtiva(d)?lockHtml(d):''}<a class="btn sm green" target="_blank" rel="noopener" data-gxmsg="${d.id}" data-canal="WhatsApp" href="https://wa.me/${telWa(d.tel)}?text=${encodeURIComponent(msgFilaVend(d))}">WhatsApp</a><a class="btn sm" data-gxmsg="${d.id}" data-canal="Ligação" href="tel:${onlyDig(d.tel)}">Ligar</a>`}</div></div>`).join('')||'<p class="empty" style="padding:24px">Nenhum cliente nesta lista agora.</p>'}</div>
     <p class="hint">A lista é atualizada pela ${MARCA} ao longo do dia. Se o cliente disser que já pagou, avise o gerente.</p>`;
 }
 document.addEventListener('click',e=>{ const a=e.target.closest('[data-gxmsg]'); if(!a) return; const id=a.dataset.gxmsg, canal=a.dataset.canal||'WhatsApp';
@@ -8713,7 +8830,7 @@ function gxRcProposta(cpf){
       <label>Entrada a partir de (%)<input id="rcE" type="number" min="0" max="90" value="${cd.entradaPct}"></label><label>Desconto nos juros (pontos %)<input id="rcD" type="number" min="0" max="50" value="${cd.descontoPct}"></label></div>
     <label class="mt">Mensagem<textarea id="rcMsgT" rows="6"></textarea></label>
     <div class="row mt" style="justify-content:flex-end"><button class="btn" data-act="closeModal">Cancelar</button><button class="btn green" id="rcEnv">Enviar no WhatsApp</button></div>`);
-  const msg=()=>`Olá, ${primeiroNome(c.nome)}! Aqui é da ${MARCA}. ${c.fase==='ULTIMA'?'Você está quase quitando o seu celular e pagou tudo em dia':c.fase==='QUITOU'?'Você quitou o seu celular com a gente':'Recebemos o seu pedido de celular novo'} — obrigado pela confiança! 🎉\n\nPor isso preparamos uma condição especial para você trocar de aparelho:\n• Crédito pré-aprovado de até ${brl(+$('#rcV').value||0)}\n• Entrada a partir de ${+$('#rcE').value||0}%\n• Juros menores (${+$('#rcD').value||0} ponto(s) de desconto)\n\nVálido até ${fmtD($('#rcAte').value)}. Quer ver os modelos? É só responder aqui.`;
+  const msg=()=>`Olá, ${primeiroNome(c.nome)}! Aqui é da ${MARCA}. ${c.fase==='ULTIMA'?'Você está quase quitando o seu celular e pagou tudo em dia':c.fase==='QUITOU'?'Você quitou o seu celular com a gente':'Recebemos o seu pedido de celular novo'} — obrigado pela confiança! \n\nPor isso preparamos uma condição especial para você trocar de aparelho:\n• Crédito pré-aprovado de até ${brl(+$('#rcV').value||0)}\n• Entrada a partir de ${+$('#rcE').value||0}%\n• Juros menores (${+$('#rcD').value||0} ponto(s) de desconto)\n\nVálido até ${fmtD($('#rcAte').value)}. Quer ver os modelos? É só responder aqui.`;
   const upd=()=>{ $('#rcMsgT').value=msg(); }; upd(); ['rcV','rcE','rcD','rcAte'].forEach(i=>$('#'+i).addEventListener('input',upd));
   $('#rcEnv').onclick=async()=>{ const valor=+$('#rcV').value||0, entradaPct=+$('#rcE').value||0, descontoPct=+$('#rcD').value||0, ate=$('#rcAte').value;
     window.open(`https://wa.me/${telWa(c.tel)}?text=${encodeURIComponent($('#rcMsgT').value)}`,'_blank','noopener');
@@ -9528,6 +9645,7 @@ function empModal(prod){
     ${prod!=='cartao'&&!simulacao?`<h3 style="margin:0 0 6px">Onde é feita a análise</h3><div class="em-modo">${[['LOJA','Na loja','Biometria facial agora, com o documento e a câmera daqui'],['VIRTUAL','Virtual','O cliente recebe um link no WhatsApp, faz a biometria facial e aceita pelo celular']].map(([k,t,s])=>`<button type="button" class="em-prod ${S._empModo===k?'on':''}" data-act="empModo" data-m="${k}"><div class="ic">${svg(k==='LOJA'?'<path d="M3 9 5 4h14l2 5"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/>':'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/>')}</div><div><b>${t}</b><span>${s}</span></div></button>`).join('')}</div>`:''}
     ${cli}${extra[prod]}
     ${prod!=='cartao'&&!simulacao&&S._empModo==='LOJA'?`<h3 class="mt" style="margin-bottom:6px">Biometria facial</h3><p class="small muted" style="margin:0 0 8px">Foto do documento com foto (RG ou CNH) e duas selfies ao vivo do cliente: de frente e virando um pouco o rosto. A IA confere se é a mesma pessoa do documento e se não é foto de tela ou papel.</p>
+      <label class="check" style="margin:0 0 8px"><input type="checkbox" id="epBioOk" ${S._empBio.consentimento?'checked':''}> O cliente autorizou o uso da biometria facial para confirmar a identidade e evitar fraude (LGPD)</label>
       <div class="em-bio"><div id="bioDoc"><small>Documento com foto</small><label class="btn sm">Fotografar documento<input type="file" accept="image/*" capture="environment" hidden id="bioDocF"></label></div><div id="bioS1"><small>Selfie de frente</small><button type="button" class="btn sm" data-act="empCam" data-n="1">Abrir câmera</button></div><div id="bioS2"><small>Selfie virando o rosto</small><button type="button" class="btn sm" data-act="empCam" data-n="2">Abrir câmera</button></div></div>`:''}
     <h3 class="mt" style="margin-bottom:6px">${prod==='cartao'?'Valor do aparelho':'Valor e prazo'}</h3><div class="grid g3"><label>${prod==='cartao'?'Preço à vista (R$)':'Valor que o cliente recebe (R$)'}<input id="epV" type="number" step="0.01" min="0"></label><label>Parcelas<select id="epP">${Array.from({length:parc},(_,i)=>i+1).filter(n=>prod==='cartao'||n>=2).map(n=>`<option ${n===Math.min(parc,prod==='cartao'?12:Math.min(12,parc))?'selected':''}>${n}</option>`).join('')}</select></label><label>&nbsp;<button class="btn" type="button" data-act="empMelhor">${prod==='cartao'?'Maior aparelho no limite':prod==='clt'?'Maior valor na margem':'Maior valor na renda'}</button></label></div>
     <div class="em-sim mt" id="epSim"></div>
@@ -9535,6 +9653,7 @@ function empModal(prod){
   empAll('#mbody input,#mbody select').forEach(x=>x.addEventListener('input',empPintarSim)); empPintarSim();
   const df=$('#bioDocF'); if(df) df.onchange=async()=>{ const f=df.files[0]; if(!f) return; const img=await carregarImg(await lerArquivo(f)); S._empBio.documento=redimensionar(img,900,0.78); empBioPintar(); };
   empBioPintar();
+  const bo=$('#epBioOk'); if(bo) bo.onchange=()=>{ S._empBio.consentimento=bo.checked; };
 }
 function empBioPintar(){
   const b=S._empBio||{}, set=(id,url,t)=>{ const el=$('#'+id); if(!el||!url) return; el.classList.add('ok'); el.innerHTML=`<img src="${url}" alt="${t}"><small>${t}</small><button type="button" class="btn sm" ${id==='bioDoc'?'onclick="document.getElementById(\'bioDocF2\').click()"':`data-act="empCam" data-n="${id.slice(-1)}"`}>Refazer</button>${id==='bioDoc'?'<input type="file" accept="image/*" capture="environment" hidden id="bioDocF2">':''}`; };
@@ -9579,7 +9698,7 @@ async function empLerForm(){
     if(prod==='pessoal') d.renda={mensal:+$('#epRen').value||0,ocupacao:$('#epOc').value.trim(),pix:$('#epPix').value.trim()};
     d.status=EMP_PROD[prod].legal&&!empAutorizada(c)?'SIMULACAO':'EM_ANALISE';
     if(d.status==='EM_ANALISE'){ d.analiseModo=S._empModo;
-      if(S._empModo==='LOJA'){ const b=S._empBio||{}; if(!b.documento||!b.selfie||!b.selfie2) throw new Error('Faça a biometria facial: documento e as duas selfies.'); }
+      if(S._empModo==='LOJA'){ const b=S._empBio||{}; if(!b.documento||!b.selfie||!b.selfie2) throw new Error('Faça a biometria facial: documento e as duas selfies.'); if(!b.consentimento) throw new Error('Marque que o cliente autorizou o uso da biometria facial.'); }
       else { if(onlyDig(d.cliente.telefone).length<10) throw new Error('Para a análise virtual, informe o WhatsApp do cliente.'); d.status='AGUARDANDO_CLIENTE'; d.linkToken=Array.from(crypto.getRandomValues(new Uint8Array(18)),x=>x.toString(16).padStart(2,'0')).join(''); d.linkExpira=Date.now()+48*3600e3; } } }
   return d;
 }
@@ -10146,10 +10265,10 @@ const esperandoAt = d => d && d.status === 'HUMANO' && !(d.msgs || []).some(m =>
   const d = CH.doc, n = (d.fluxo?.ia || 0) + 1; CH.dig = true; atRender(); let r = null;
   try { r = await apiServ('atendimento', { acao: 'ia', id: d.id }); } catch (e) { console.warn('IA do atendimento', e.message); }
   CH.dig = false;
-  if (!r || !r.texto) { const cods = codigosNoTextoAt(t); if (cods.length) return atBot(cods.map(resolucaoAt).join('\n\n'), [{ id: 'resolvido', t: '✅ Resolveu' }, { id: 'atendente', t: 'Falar com atendente' }, ...VOLTAR], { fluxo: { passo: 'ia', ia: n } });
-    return n >= 2 ? atHumano('Dúvida: ' + t.slice(0, 200)) : atBot(atFaq(t), [{ id: 'resolvido', t: '✅ Resolveu' }, { id: 'atendente', t: 'Não resolveu' }, ...VOLTAR], { fluxo: { passo: 'ia', ia: n } }); }
+  if (!r || !r.texto) { const cods = codigosNoTextoAt(t); if (cods.length) return atBot(cods.map(resolucaoAt).join('\n\n'), [{ id: 'resolvido', t: 'Resolveu' }, { id: 'atendente', t: 'Falar com atendente' }, ...VOLTAR], { fluxo: { passo: 'ia', ia: n } });
+    return n >= 2 ? atHumano('Dúvida: ' + t.slice(0, 200)) : atBot(atFaq(t), [{ id: 'resolvido', t: 'Resolveu' }, { id: 'atendente', t: 'Não resolveu' }, ...VOLTAR], { fluxo: { passo: 'ia', ia: n } }); }
   if (r.atendente) return atHumano(r.resumo || t.slice(0, 200));
-  return atBot(r.texto, [{ id: 'resolvido', t: '✅ Resolveu' }, ...(n >= 2 ? [{ id: 'atendente', t: 'Ainda não resolveu' }] : [{ id: 'atendente', t: 'Falar com atendente' }]), ...VOLTAR], { fluxo: { passo: 'ia', ia: n } });
+  return atBot(r.texto, [{ id: 'resolvido', t: 'Resolveu' }, ...(n >= 2 ? [{ id: 'atendente', t: 'Ainda não resolveu' }] : [{ id: 'atendente', t: 'Falar com atendente' }]), ...VOLTAR], { fluxo: { passo: 'ia', ia: n } });
 }; }
 
 // 3) fila com previsão e cronômetro
@@ -10721,14 +10840,15 @@ async function analisadas(){
       else if(atrasoCpf.has(v.clienteCpf)) acao=`<span class="small muted">Com parcela em atraso:<br>sem 2º celular</span>`;
       else acao=`<button class="btn sm gold" data-act="an2" data-id="${v.id}">Liberar 2º celular</button>`; }
     if(r==='REPROVADA'&&v.status==='REPROVADA') acao=podeRev?`<button class="btn sm green" data-act="anRev" data-id="${v.id}">Aprovar</button>`:'<span class="small muted">Só o dono aprova</span>';
+    if(r==='REPROVADA'&&v.status==='REPROVADA'){ const rv=v.revisaoCredito; acao+=rv?.status==='PENDENTE'?`<br>${badge('Revisão pedida','amber')} <button class="btn sm" data-act="credRev" data-id="${v.id}" style="margin-top:4px">Revisar</button>`:rv?.status?'<br>'+badge(rv.status==='MANTIDA'?'Revisada: mantida':'Revisada: aprovada','gray'):(pode2?`<br><button class="btn sm" data-act="credPedirRev" data-id="${v.id}" style="margin-top:4px">Registrar pedido de revisão</button>`:''); }
     return `<tr><td class="mono"><a href="#" data-act="verVenda" data-id="${v.id}">${v.numero}</a></td><td>${a.em?fmtD(isoDate(new Date(a.em))):'—'}<br><span class="small muted">${esc(quem)}</span></td>
       <td><b>${esc(v.clienteNome||'')}</b><br><span class="small muted">${fmtCpf(v.clienteCpf||'')}</span></td><td>${esc(v.lojaNome||'')}<br><span class="small muted">${esc(v.vendedorNome||'')}</span></td>
-      <td>${badge(r==='APROVADA'?(a.revisao?'Aprovada na revisão':'Aprovada'):'Reprovada',r==='APROVADA'?'green':'red')}${v.status!==r?'<br>'+badge(st[0],st[1]):''}${a.obs?`<div class="small muted" style="max-width:260px;margin-top:3px">${esc(String(a.obs).slice(0,120))}</div>`:''}</td>
+      <td>${badge(r==='APROVADA'?(a.revisao?'Aprovada na revisão':'Aprovada'):'Reprovada',r==='APROVADA'?'green':'red')}${v.status!==r?'<br>'+badge(st[0],st[1]):''}${a.motivoNome?`<div class="small" style="margin-top:3px">${esc(a.motivoNome)}</div>`:''}${a.obs?`<div class="small muted" style="max-width:260px;margin-top:3px">${esc(String(a.obs).slice(0,120))}</div>`:''}</td>
       <td class="right">${acao}</td></tr>`; };
   const chip=(k,t)=>`<button class="btn sm ${f===k?'gold':''}" data-act="anF" data-f="${k}">${t}</button>`;
   $('#view').insertAdjacentHTML('beforeend',`<div class="card mt" id="anFeitas"><div class="row" style="justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
     <div><h2 style="margin:0">Propostas já analisadas</h2><p class="small muted" style="margin:2px 0 0">Aprovada: libere o 2º celular, que é aprovado sozinho na próxima proposta. Reprovada: o dono pode aprovar e o cliente recebe no WhatsApp.</p></div>
-    <div class="row" style="gap:6px">${chip('todas','Todas ('+(nAp+nRe)+')')}${chip('APROVADA','Aprovadas ('+nAp+')')}${chip('REPROVADA','Reprovadas ('+nRe+')')}<input id="anQ" placeholder="Buscar nome, CPF ou nº" value="${esc(S.filtro.anQ||'')}" style="width:220px"></div></div>
+    <div class="row" style="gap:6px">${credApi()?'<button class="btn sm" data-act="credPend">Pendências de crédito</button><button class="btn sm" data-act="credRel">Relatório de crédito</button>':''}${chip('todas','Todas ('+(nAp+nRe)+')')}${chip('APROVADA','Aprovadas ('+nAp+')')}${chip('REPROVADA','Reprovadas ('+nRe+')')}<input id="anQ" placeholder="Buscar nome, CPF ou nº" value="${esc(S.filtro.anQ||'')}" style="width:220px"></div></div>
     <div class="tablewrap mt"><table><tr><th>Nº</th><th>Decidida</th><th>Cliente</th><th>Loja</th><th>Resultado</th><th></th></tr>
     ${pag.map(linha).join('')||'<tr><td colspan="6" class="empty">Nenhuma proposta analisada'+(q||f!=='todas'?' com esse filtro':'')+'</td></tr>'}</table></div>
     ${vs.length>lim?`<div class="row mt" style="justify-content:center"><button class="btn" data-act="anMais">Ver mais (${vs.length-lim})</button></div>`:''}</div>`);
@@ -10765,6 +10885,9 @@ async function aprovarReprovada(id){
     <div class="row mt" style="justify-content:flex-end"><button class="btn" data-act="closeModal">Cancelar</button><button class="btn green" id="rvOk">Aprovar</button></div>`);
   $('#rvOk').onclick=async()=>{ const ep=Math.min(90,Math.max(pctBase,Math.round(+$('#rvE').value||pctBase))), lm=+$('#rvL').value||0, obs=$('#rvO').value.trim();
     $('#rvOk').disabled=true;
+    if(credServ()){ try{ const zap=$('#rvZ').checked; await apiServ('credito',{acao:'revisar',vendaId:id,resultado:'APROVAR',obs:obs||'Aprovada pelo dono depois da reprovação.',entradaPct:ep,limite:lm});
+        if(zap) await zapCliente(v,`Olá, ${primeiroNome(v.clienteNome||'')}! Aqui é da ${MARCA}. Revisamos a sua proposta nº ${v.numero} e o seu crédito foi *APROVADO*${ep>pctBase?`, com entrada a partir de ${ep}%`:''}. Procure a loja ${v.lojaNome||MARCA}${lojaTel(v.lojaId)?' ('+lojaTel(v.lojaId)+')':''} com o seu documento para escolher o celular e concluir a compra.`);
+        closeModal(); toast('Proposta aprovada: o vendedor já está vendo','ok'); render(); }catch(e){ $('#rvOk').disabled=false; toast(e.message,'err'); } return; }
     const contra=ep>pctBase||lm?{entradaPct:ep,limite:lm||null}:null;
     const analise={resultado:'APROVADA',por:S.me.uid,porNome:S.me.nome,em:Date.now(),obs:'Aprovada pelo dono depois da reprovação'+(obs?': '+obs:'.'),checklist:{cpf:true,bio:true,doc:true},limite:lm||null,
       revisao:{de:'REPROVADA',em:Date.now(),por:S.me.nome,anterior:{por:a.porNome||a.por||'',em:a.em||null,obs:a.obs||''}},...(contra?{contraproposta:contra}:{contraproposta:null})};
@@ -11718,7 +11841,7 @@ PAGES.relAparelhos=async()=>{
   $('#view').innerHTML=`<div class="kpis">${Object.entries(ST).map(([k,[t,c]])=>`<div class="kpi" style="cursor:pointer" data-act="raF" data-k="${k}"><small>${t}</small><b>${cont(k)}</b><span>${RA.f===k?'filtrando':'ver lista'}</span></div>`).join('')}<div class="kpi" style="cursor:pointer" data-act="raF" data-k="SEM_SINAL"><small>Sem sinal há 5+ dias</small><b>${linhas.filter(x=>x.semSinal).length}</b><span>possível reset ou chip</span></div></div>
     <div class="row mt" style="gap:8px;flex-wrap:wrap"><button class="btn sm ${RA.f==='todos'?'gold':''}" data-act="raF" data-k="todos">Todos (${linhas.length})</button><span style="flex:1"></span><button class="btn" data-act="raCsv">Planilha (CSV)</button><button class="btn" onclick="window.print()">Imprimir</button></div>
     <div class="card tablewrap mt"><table><tr><th>Contrato</th><th>Cliente</th><th>Aparelho</th><th>Loja</th><th>Situação</th><th class="right">Dias de atraso</th><th class="right">Em aberto</th><th>Último sinal</th></tr>
-    ${l.slice(0,500).map(x=>`<tr><td>nº ${x.v.numero}</td><td>${esc(x.v.clienteNome||'')}</td><td>${esc(apNome(x.v))}<br><span class="small muted">${esc(x.v.aparelho?.imei||'')}</span></td><td>${esc(x.v.lojaNome||'')}</td><td>${badge(ST[x.sit][0],ST[x.sit][1])}</td><td class="right">${x.dias||'—'}</td><td class="right">${brl(x.aberto)}</td><td class="small">${x.a.checkin?.em?fmtDT(x.a.checkin.em):'—'}${x.semSinal?' ⚠️':''}</td></tr>`).join('')||'<tr><td colspan="8" class="muted">Nada aqui.</td></tr>'}</table></div>`;
+    ${l.slice(0,500).map(x=>`<tr><td>nº ${x.v.numero}</td><td>${esc(x.v.clienteNome||'')}</td><td>${esc(apNome(x.v))}<br><span class="small muted">${esc(x.v.aparelho?.imei||'')}</span></td><td>${esc(x.v.lojaNome||'')}</td><td>${badge(ST[x.sit][0],ST[x.sit][1])}</td><td class="right">${x.dias||'—'}</td><td class="right">${brl(x.aberto)}</td><td class="small">${x.a.checkin?.em?fmtDT(x.a.checkin.em):'—'}${x.semSinal?'':''}</td></tr>`).join('')||'<tr><td colspan="8" class="muted">Nada aqui.</td></tr>'}</table></div>`;
 };
 Object.assign(ACT,{ raF:d=>{ RA.f=RA.f===d.k?'todos':d.k; render(); },
   raCsv:()=>{ const l=S._relAp||[], cab=['Contrato','Cliente','CPF','Aparelho','IMEI','Loja','Situação','Dias de atraso','Em aberto','Último sinal'];
@@ -11848,7 +11971,7 @@ PAGES.desempenhoSol=async()=>{
 const metaDia=()=>Math.max(0,+S.cfg?.metaDiaVendedor||0);
 { const _in=PAGES.inicio; if(_in) PAGES.inicio=async(...a)=>{ await _in(...a); const v=$('#view'); if(!v||!can('VENDEDOR')||!metaDia()) return;
   const h=hoje(), feitas=(await loadVendas().catch(()=>[])).filter(x=>x.vendedorUid===S.me.uid&&['ATIVA','QUITADA'].includes(x.status)&&isoDate(new Date(x.ativadaEm||x.entradaPaga?.em||x.atualizadoEm||0))===h).length, m=metaDia(), pc=Math.min(100,Math.round(feitas/m*100));
-  v.insertAdjacentHTML('afterbegin',`<div class="card mb" style="border-left:4px solid ${feitas>=m?'#15803D':'#1D4ED8'}"><div class="row" style="justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><h2 style="margin:0">Meta do dia: ${feitas} de ${m}</h2><div class="small muted">${feitas>=m?'Meta batida! 🎉 Cada venda a mais conta.':`Faltam ${m-feitas} venda(s) concluída(s) hoje.`}</div></div><b style="font-size:26px;color:${feitas>=m?'#15803D':'#1D4ED8'}">${pc}%</b></div>
+  v.insertAdjacentHTML('afterbegin',`<div class="card mb" style="border-left:4px solid ${feitas>=m?'#15803D':'#1D4ED8'}"><div class="row" style="justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><h2 style="margin:0">Meta do dia: ${feitas} de ${m}</h2><div class="small muted">${feitas>=m?'Meta batida! Cada venda a mais conta.':`Faltam ${m-feitas} venda(s) concluída(s) hoje.`}</div></div><b style="font-size:26px;color:${feitas>=m?'#15803D':'#1D4ED8'}">${pc}%</b></div>
     <div style="height:10px;border-radius:10px;background:#EEF2F8;margin-top:10px"><div style="height:100%;width:${pc}%;border-radius:10px;background:${feitas>=m?'#15803D':'#1D4ED8'}"></div></div></div>`); }; }
 { const _cf11=PAGES.config; PAGES.config=async(...a)=>{ await _cf11(...a); const v=$('#view'); if(!v||!can('DONO')||$('#cfgMetaDia')) return;
   ($('#cfgMetas')||v.querySelector('.card')||v).insertAdjacentHTML('afterend',`<div class="card mt" id="cfgMetaDia"><div class="row" style="justify-content:space-between;gap:12px;align-items:flex-end;flex-wrap:wrap"><div style="flex:1;min-width:240px"><h2 style="margin:0 0 4px">Meta do dia do vendedor</h2><p class="small muted" style="margin:0">Aparece no Início de cada vendedor: vendas concluídas hoje (trava instalada) contra a meta. 0 = não mostra.</p></div>
@@ -11882,8 +12005,8 @@ const metaDia=()=>Math.max(0,+S.cfg?.metaDiaVendedor||0);
     ['Baixas do Asaas (webhook)', !al.webhook&&!al.asaasErro, `último aviso ${ago(s.webhook?.em)}`]];
   const ruim=itens.filter(i=>!i[1]).length;
   v.insertAdjacentHTML('afterbegin',`<div class="card" id="cardSaude" style="margin-bottom:14px;border-color:${ruim?'#FECACA':'#BBF7D0'}"><div class="row" style="justify-content:space-between;align-items:center"><h2 style="margin:0">Saúde dos sistemas</h2>${badge(ruim?`${ruim} com problema`:'Tudo funcionando',ruim?'red':'green')}</div>
-    <div class="grid g3 mt">${itens.map(([n,ok,d])=>`<div style="border:1px solid var(--line);border-radius:12px;padding:10px 12px"><b>${ok?'🟢':'🔴'} ${esc(n)}</b><div class="small muted">${esc(d)}</div></div>`).join('')}</div>
-    ${Object.values(al).map(x=>`<div class="small mt" style="color:#B91C1C">⚠ ${esc(x.texto||'')}</div>`).join('')}
+    <div class="grid g3 mt">${itens.map(([n,ok,d])=>`<div style="border:1px solid var(--line);border-radius:12px;padding:10px 12px"><b>${ok?ic8('ponto ok'):ic8('ponto bad')} ${esc(n)}</b><div class="small muted">${esc(d)}</div></div>`).join('')}</div>
+    ${Object.values(al).map(x=>`<div class="small mt" style="color:#B91C1C">${ic8('alerta')}${esc(x.texto||'')}</div>`).join('')}
     <p class="small muted" style="margin:8px 0 0">Conferido ${ago(s.conferidoEm)}. Se algo parar, você recebe aviso aqui e por e-mail.</p></div>`); }; }
 
 /* ---- Inadimplência por safra (mês da venda) e por modelo: o termômetro de risco de financeira ---- */
